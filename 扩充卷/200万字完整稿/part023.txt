@@ -1,0 +1,1205 @@
+ any amount treated as an employer contribution under section 414(h)(2) where the pickup referred to in such section is pursuant to a salary reduction agreement (whether evidenced by a written instrument or otherwise).
+
+(2) Treatment of certain nonqualified deferred compensation plans
+
+(A) In generalAny amount deferred under a nonqualified deferred compensation plan shall be taken into account for purposes of this chapter as of the later of—
+
+(i)
+
+ when the services are performed, or
+
+(ii)
+
+ when there is no substantial risk of forfeiture of the rights to such amount.
+
+The preceding sentence shall not apply to any excess parachute payment (as defined in section 280G(b)) or to any specified stock compensation (as defined in section 4985) on which tax is imposed by section 4985.
+
+(B) Taxed only once
+
+Any amount taken into account as wages by reason of subparagraph (A) (and the income attributable thereto) shall not thereafter be treated as wages for purposes of this chapter.
+
+(C) Nonqualified deferred compensation plan
+
+For purposes of this paragraph, the term “nonqualified deferred compensation plan” means any plan or other arrangement for deferral of compensation other than a plan described in subsection (a)(5).
+
+(3) Exempt governmental deferred compensation planFor purposes of subsection (a)(5), the term “exempt governmental deferred compensation plan” means any plan providing for deferral of compensation established and maintained for its employees by the United States, by a State or political subdivision thereof, or by an agency or instrumentality of any of the foregoing. Such term shall not include—
+
+(A)
+
+ any plan to which section 83, 402(b), 403(c), 457(a), or 457(f)(1) applies,
+
+(B)
+
+ any annuity contract described in section 403(b), and
+
+(C)
+
+ the Thrift Savings Fund (within the meaning of subchapter III of chapter 84 of title 5, United States Code).
+
+(w) Exemption of churches and qualified church-controlled organizations
+
+(1) General rule
+
+Any church or qualified church-controlled organization (as defined in paragraph (3)) may make an election within the time period described in paragraph (2), in accordance with such procedures as the Secretary determines to be appropriate, that services performed in the employ of such church or organization shall be excluded from employment for purposes of title II of the Social Security Act and this chapter. An election may be made under this subsection only if the church or qualified church-controlled organization states that such church or organization is opposed for religious reasons to the payment of the tax imposed under section 3111.
+
+(2) Timing and duration of election
+
+An election under this subsection must be made prior to the first date, more than 90 days after July 18, 1984, on which a quarterly employment tax return for the tax imposed under section 3111 is due, or would be due but for the election, from such church or organization. An election under this subsection shall apply to current and future employees, and shall apply to service performed after December 31, 1983. The election may be revoked by the church or organization under regulations prescribed by the Secretary. The election shall be revoked by the Secretary if such church or organization fails to furnish the information required under section 6051 to the Secretary for a period of 2 years or more with respect to remuneration paid for such services by such church or organization, and, upon request by the Secretary, fails to furnish all such previously unfurnished information for the period covered by the election. Any revocation under the preceding sentence shall apply retroactively to the beginning of the 2-year period for which the information was not furnished.
+
+(3) Definitions
+
+(A)
+
+ For purposes of this subsection, the term “church” means a church, a convention or association of churches, or an elementary or secondary school which is controlled, operated, or principally supported by a church or by a convention or association of churches.
+
+(B) For purposes of this subsection, the term “qualified church-controlled organization” means any church-controlled tax-exempt organization described in section 501(c)(3), other than an organization which—
+
+(i)
+
+ offers goods, services, or facilities for sale, other than on an incidental basis, to the general public, other than goods, services, or facilities which are sold at a nominal charge which is substantially less than the cost of providing such goods, services, or facilities; and
+
+(ii)
+
+ normally receives more than 25 percent of its support from either (I) governmental sources, or (II) receipts from admissions, sales of merchandise, performance of services, or furnishing of facilities, in activities which are not unrelated trades or businesses, or both.
+
+(x) Applicable dollar threshold
+
+For purposes of subsection (a)(7)(B), the term “applicable dollar threshold” means $1,000. In the case of calendar years after 1995, the Commissioner of Social Security shall adjust such $1,000 amount at the same time and in the same manner as under section 215(a)(1)(B)(ii) of the Social Security Act with respect to the amounts referred to in section 215(a)(1)(B)(i) of such Act, except that, for purposes of this paragraph, 1993 shall be substituted for the calendar year referred to in section 215(a)(1)(B)(ii)(II) of such Act. If any amount as adjusted under the preceding sentence is not a multiple of $100, such amount shall be rounded to the next lowest multiple of $100.
+
+(y) Service in the employ of international organizations by certain transferred Federal employees
+
+(1) In generalFor purposes of this chapter, service performed in the employ of an international organization by an individual pursuant to a transfer of such individual to such international organization pursuant to section 3582 of title 5, United States Code, shall constitute “employment” if—
+
+(A)
+
+ immediately before such transfer, such individual performed service with a Federal agency which constituted “employment” under subsection (b) for purposes of the taxes imposed by sections 3101(a) and 3111(a), and
+
+(B)
+
+ such individual would be entitled, upon separation from such international organization and proper application, to reemployment with such Federal agency under such section 3582.
+
+(2) DefinitionsFor purposes of this subsection—
+
+(A) Federal agency
+
+The term “Federal agency” means an agency, as defined in section 3581(1) of title 5, United States Code.
+
+(B) International organization
+
+The term “international organization” has the meaning provided such term by section 3581(3) of title 5, United States Code.
+
+(z) Treatment of certain foreign persons as American employers
+
+(1) In general
+
+If any employee of a foreign person is performing services in connection with a contract between the United States Government (or any instrumentality thereof) and any member of any domestically controlled group of entities which includes such foreign person, such foreign person shall be treated for purposes of this chapter as an American employer with respect to such services performed by such employee.
+
+(2) Domestically controlled group of entitiesFor purposes of this subsection—
+
+(A) In general
+
+The term “domestically controlled group of entities” means a controlled group of entities the common parent of which is a domestic corporation.
+
+(B) Controlled group of entitiesThe term “controlled group of entities” means a controlled group of corporations as defined in section 1563(a)(1), except that—
+
+(i)
+
+ “more than 50 percent” shall be substituted for “at least 80 percent” each place it appears therein, and
+
+(ii)
+
+ the determination shall be made without regard to subsections (a)(4) and (b)(2) of section 1563.
+
+A partnership or any other entity (other than a corporation) shall be treated as a member of a controlled group of entities if such entity is controlled (within the meaning of section 954(d)(3)) by members of such group (including any entity treated as a member of such group by reason of this sentence).
+
+(3) Liability of common parent
+
+In the case of a foreign person who is a member of any domestically controlled group of entities, the common parent of such group shall be jointly and severally liable for any tax under this chapter for which such foreign person is liable by reason of this subsection, and for any penalty imposed on such person by this title with respect to any failure to pay such tax or to file any return or statement with respect to such tax or wages subject to such tax. No deduction shall be allowed under this title for any liability imposed by the preceding sentence.
+
+(4) Provisions preventing double taxation
+
+(A) Agreements
+
+Paragraph (1) shall not apply to any services which are covered by an agreement under subsection (l).
+
+(B) Equivalent foreign taxation
+
+Paragraph (1) shall not apply to any services if the employer establishes to the satisfaction of the Secretary that the remuneration paid by such employer for such services is subject to a tax imposed by a foreign country which is substantially equivalent to the taxes imposed by this chapter.
+
+(5) Cross reference
+
+For relief from taxes in cases covered by certain international agreements, see sections 3101(c) and 3111(c).
+
+(Aug. 16, 1954, ch. 736, 68A Stat. 417; Sept. 1, 1954, ch. 1206, title II, §§ 204(a), (b), 205(a)–(e), 206(a), 207, 209, 68 Stat. 1091–1094; Aug. 1, 1956, ch. 836, title I, §§ 103(j), 121(d), title II, §§ 201(b)–(d), (e)(1), (h)(1), (2), (j)–(l), 70 Stat. 824, 839–841, 843; Aug. 1, 1956, ch. 837, title IV, §§ 410, 411(a), 70 Stat. 878; Pub. L. 85–840, title IV, §§ 402(b), 404(a), 405(a), (b), Aug. 28, 1958, 72 Stat. 1042, 1044–1046; Pub. L. 85–866, title I, § 69, Sept. 2, 1958, 72 Stat. 1659; Pub. L. 86–70, § 22(a), June 25, 1959, 73 Stat. 146; Pub. L. 86–168, title I, § 104(h), title II, § 202(a), Aug. 18, 1959, 73 Stat. 387, 389; Pub. L. 86–624, § 18(c), July 12, 1960, 74 Stat. 416; Pub. L. 86–778, title I, §§ 103(n)–(p), 104(b), 105(a), Sept. 13, 1960, 74 Stat. 938, 939, 942; Pub. L. 87–256, § 110(e)(1), Sept. 21, 1961, 75 Stat. 536; Pub. L. 87–293, title II, § 202(a)(1), (2), Sept. 22, 1961, 75 Stat. 626; Pub. L. 88–272, title II, § 220(c)(2), Feb. 26, 1964, 78 Stat. 62; Pub. L. 88–650, § 4(b), Oct. 13, 1964, 78 Stat. 1077; Pub. L. 89–97, title III, §§ 311(b)(4), (5), 313(c)(3), (4), 316(a)(1), (b), 317(b), 320(b)(2), July 30, 1965, 79 Stat. 381, 383, 386, 388, 393; Pub. L. 90–248, title I, §§ 108(b)(2), 123(b), title IV, § 403(i), title V, § 504(a), Jan. 2, 1968, 81 Stat. 835, 845, 932, 934; Pub. L. 91–172, title IX, § 943(c)(1)–(3), Dec. 30, 1969, 83 Stat. 728; Pub. L. 92–5, title II, § 203(b)(2), Mar. 17, 1971, 85 Stat. 11; Pub. L. 92–336, title II, § 203(b)(2), July 1, 1972, 86 Stat. 419; Pub. L. 92–603, title I, §§ 104(i), 122(b), 123(a)(2), (b), (c)(2), 128(b), 129(a)(2), 138(b), Oct. 30, 1972, 86 Stat. 1341, 1354, 1356, 1358, 1359, 1365; Pub. L. 93–66, title II, § 203(b)(2), (d), July 9, 1973, 87 Stat. 153; Pub. L. 93–233, § 5(b)(2), (d), Dec. 31, 1973, 87 Stat. 954; Pub. L. 94–455, title XII, § 1207(e)(1)(A), title XIX, §§ 1903(a)(3), 1906(b)(13)(A), (C), Oct. 4, 1976, 90 Stat. 1706, 1807, 1834; Pub. L. 94–563, § 1(b), (c), Oct. 19, 1976, 90 Stat. 2655; Pub. L. 95–216, title III, §§ 312(a), (b), (d), (f), (g), 314(a), 315(a), 356(a)–(d), Dec. 20, 1977, 91 Stat. 1532–1536, 1555; Pub. L. 95–472, § 3(b), Oct. 17, 1978, 92 Stat. 1333; Pub. L. 95–600, title I, § 164(b)(3), Nov. 6, 1978, 92 Stat. 2814; Pub. L. 96–222, title I, § 101(a)(10)(B)(i), Apr. 1, 1980, 94 Stat. 201; Pub. L. 96–499, title XI, § 1141(a)(1), Dec. 5, 1980, 94 Stat. 2693; Pub. L. 97–34, title I, § 124(e)(2)(A), Aug. 13, 1981, 95 Stat. 200; Pub. L. 97–123, § 3(b), Dec. 29, 1981, 95 Stat. 1662; Pub. L. 97–248, title II, § 278(a)(1), Sept. 3, 1982, 96 Stat. 559; Pub. L. 98–21, title I, §§ 101(b), (c)(2), 102(b), title III, §§ 321(a), (e)(1), 322(a)(2), 323(a)(1), 324(a), 327(a)(1), (b)(1), 328(a), Apr. 20, 1983, 97 Stat. 69, 70, 118, 119, 121, 122, 126–128; Pub. L. 98–369, div. A, title I, § 67(c), title IV, § 491(d)(36), title V, § 531(d)(1)(A), div. B, title VI, §§ 2601(b), 2603(a)(2), (b), 2661(o)(3), 2663(i), (j)(5)(C), July 18, 1984, 98 Stat. 587, 851, 884, 1124, 1128, 1159, 1169, 1171; Pub. L. 99–221, § 3(b), Dec. 26, 1985, 99 Stat. 1735; Pub. L. 99–272, title XII, § 12112(b), title XIII, §§ 13205(a)(1), 13303(c)(2), Apr. 7, 1986, 100 Stat. 288, 313, 327; Pub. L. 99–335, title III, § 304(b), June 6, 1986, 100 Stat. 606; Pub. L. 99–509, title IX, § 9002(b)(1)(A), (2)(A), Oct. 21, 1986, 100 Stat. 1971; Pub. L. 99–514, title I, § 122(e)(1), title XI, §§ 1108(g)(7), 1147(b), 1151(d)(2)(A), title XVIII, §§ 1882(c), 1883(a)(11)(B), 1895(b)(18)(A), 1899A(38)–(40), Oct. 22, 1986, 100 Stat. 2112, 2435, 2494, 2505, 2915, 2916, 2935, 2960; Pub. L. 100–203, title IX, §§ 9001(b), 9002(b), 9003(a)(2), 9004(b), 9005(b), 9006(a), (b)(2), 9023(d), Dec. 22, 1987, 101 Stat. 1330–286 to 1330–289, 1330–296; Pub. L. 100–647, title I, §§ 1001(d)(2)(C)(i), (g)(4)(B)(i), 1011(e)(8), 1011B(a)(22)(A), (23)(A), 1018(r)(2)(A), (u)(35), title III, § 3043(c)(2), title VIII, §§ 8015(b)(2), (c)(2), 8016(a)(3)(A), (4)(A), (C), 8017(b), Nov. 10, 1988, 102 Stat. 3351, 3352, 3461, 3485, 3486, 3586, 3592, 3642, 3791–3793; Pub. L. 101–140, title II, § 203(a)(2), Nov. 8, 1989, 103 Stat. 830; Pub. L. 101–239, title X, § 10201(a), (b)(3), Dec. 19, 1989, 103 Stat. 2472; Pub. L. 101–508, title XI, §§ 11331(a), 11332(b), Nov. 5, 1990, 104 Stat. 1388–467, 1388–469; Pub. L. 101–650, title III, § 321, Dec. 1, 1990, 104 Stat. 5117; Pub. L. 102–318, title V, § 521(b)(34), July 3, 1992, 106 Stat. 312; Pub. L. 103–66, title XIII, § 13207(a), Aug. 10, 1993, 107 Stat. 467; Pub. L. 103–178, title II, § 204(c), Dec. 3, 1993, 107 Stat. 2033; Pub. L. 103–296, title I, § 108(h)(2), title III, §§ 303(a)(2), (b)(2), 319(a)(1), (5), 320(a)(1)(C), Aug. 15, 1994, 108 Stat. 1487, 1519, 1533–1535; Pub. L. 103–387, § 2(a)(1)(A)–(C), Oct. 22, 1994, 108 Stat. 4071; Pub. L. 104–188, title I, §§ 1116(a)(1)(A), (B), 1421(b)(8)(A), 1458(b)(1), Aug. 20, 1996, 110 Stat. 1762, 1798, 1819; Pub. L. 105–33, title XI, § 11246(b)(2)(A), as added Pub. L. 105–277, div. A, § 101(h) [title VIII, § 802(a)(2)], Oct. 21, 1998, 112 Stat. 2681–480, 2681–532; Pub. L. 105–61, title VI, § 642(d)(2), Oct. 10, 1997, 111 Stat. 1319; Pub. L. 105–206, title VI, § 6023(13), July 22, 1998, 112 Stat. 825; Pub. L. 106–554, § 1(a)(7) [title III, § 319(15)], Dec. 21, 2000, 114 Stat. 2763, 2763A–647; Pub. L. 108–121, title I, § 106(b)(2), Nov. 11, 2003, 117 Stat. 1339; Pub. L. 108–203, title IV, § 423(a), (c), Mar. 2, 2004, 118 Stat. 536; Pub. L. 108–357, title II, § 251(a)(1)(A), title III, § 320(b)(1), title VIII, § 802(c)(1), Oct. 22, 2004, 118 Stat. 1458, 1473, 1568; Pub. L. 108–375, div. A, title V, § 585(b)(2)(B), Oct. 28, 2004, 118 Stat. 1932; Pub. L. 109–280, title VIII, § 854(c)(8), Aug. 17, 2006, 120 Stat. 1018; Pub. L. 110–172, § 8(a)(2), Dec. 29, 2007, 121 Stat. 2483; Pub. L. 110–245, title I, § 115(a)(1), title III, § 302(a), June 17, 2008, 122 Stat. 1636, 1647; Pub. L. 110–458, title I, § 108(k)(1), Dec. 23, 2008, 122 Stat. 5110; Pub. L. 113–295, div. A, title II, § 221(a)(19)(B)(iv), (99)(C)(i), Dec. 19, 2014, 128 Stat. 4040, 4052; Pub. L. 115–141, div. U, title IV, § 401(a)(209), (210), (325)(A), Mar. 23, 2018, 132 Stat. 1194, 1199; Pub. L. 115–243, § 2(b)(2), Sept. 20, 2018, 132 Stat. 2895; Pub. L. 116–94, div. O, title III, § 301(c), Dec. 20, 2019, 133 Stat. 3175; Pub. L. 117–328, div. T, title VII, § 702(b)(1), Dec. 29, 2022, 136 Stat. 5404.)
+
+【中文全译（节译）】
+
+§ 3121（工资）
+  （a）工资的定义
+    「工资」包括雇主为雇员提供的、因雇佣关系而支付的一切
+    报酬，包括工资、薪金、佣金、奖金、 fringe benefits 等。
+  （b）排除项
+    条文列举了一系列不计入「工资」的项目，例如：
+      · 某些退休计划缴款；
+      · 某些健康保险费用；
+      · 某些教育援助；
+      · 某些差旅报销。
+  （c）特殊规则
+    条文还规定了农业劳动、家政劳动、非营利组织、州与地方
+    政府雇员等的特殊规则。
+  （d）「雇主」与「雇员」的定义
+    条文用「普通法上的控制测试」来判断雇佣关系，这对
+    零工经济、独立承包商的认定至关重要。
+
+【逐款分析】
+
+1. OASDI 的工资上限
+   OASDI 税只对「工资上限」（wage base）以下的工资征收。
+   2024 年的上限约为 $168,600（估计，具体以 SSA 公布为准）。
+   超过上限的部分不再缴 OASDI。这意味着：
+     · 低收入者的每一美元工资都要缴 6.2%；
+     · 高收入者超过上限后的边际 OASDI 税率为 0%。
+   这就是 FICA 的「累退」结构：税率对低收入者是「全额」，
+   对高收入者是「封顶」。
+
+2. Medicare 税的无上限
+   HI 税（1.45%）没有工资上限，因此对高收入者也是「全额」。
+   但 HI 税的税率低于 OASDI，且高收入者还适用 0.9% 的
+   附加税。整体来看，FICA 的累退性主要来自 OASDI 的上限。
+
+3. 「双边」税率的实际负担
+   雇员看到的是 7.65% 的扣款，但雇主还要缴纳 7.65%。
+   经济学上，雇主税部分可能通过降低工资转嫁给雇员。
+   对自雇者，SECA 税率为 15.3%（OASDI 12.4% + HI 2.9%），
+   全部由自己承担。这使自雇的低收入者面临更高的实际
+   工资税。
+
+4. 「工资」定义的排除项
+   § 3121 的排除项（健康保险、退休缴款等），主要惠及
+   有雇主提供福利的正规雇员。零工、家政、农业工人往往
+   没有这些福利，其全部报酬都可能计入「工资」，从而
+   承担更高的 FICA 税。
+
+5. 雇佣关系认定与「独立承包商」
+   零工经济平台常把工作者归类为「独立承包商」，从而
+   不缴雇主部分的 FICA，也不代扣雇员部分。工作者在
+   报税时才发现要缴 15.3% 的 SECA，且没有雇主配套。
+   这是「分类」带来的税负转移。
+
+【压榨机制】
+
+  机制一：工资上限的「累退」。
+    OASDI 的上限使高收入者的边际税率下降，低收入者的
+    税率不变。这是「名义统一、实际累退」的典型。
+
+  机制二：劳动所得的「不可规避」。
+    工资税由雇主代扣，几乎无法通过扣除、递延、离岸
+    结构规避。资本所得则可以通过实现时点、税基重置
+    等方式降低税负。
+
+  机制三：自雇与零工的「双重负担」。
+    自雇者承担全部 15.3% 的 SECA，且没有雇主配套的
+    福利。平台把「雇主责任」转嫁给工作者。
+
+  机制四：福利与缴费的「不对称」。
+    FICA 缴费记录决定 OASDI 资格，但低薪、间断就业者
+    的缴费记录不足，退休后只能领取较低福利或进入 SSI。
+    缴费的「累退」与福利的「低替代率」相互强化。
+
+【判例与实证】
+
+  · 关于 FICA 税基上限的合宪性，法院一般尊重国会的
+    裁量（待核实）。
+  · 关于零工工作者「雇员 vs. 独立承包商」的认定，
+    各州与联邦机构（IRS、DOL、NLRB）采用不同测试，
+    判例与行政裁定众多（待核实）。
+  · 公开数据：SSA 的《OASDI Trustees Report》显示，
+    OASDI 税基上限每年调整；CBO 的分布分析显示，
+    FICA 对最低收入五分位的有效税率高于最高五分位
+    （估计）。
+
+【改革建议】
+
+  1. 取消或大幅提高 OASDI 的工资上限，使高收入者也
+     按同一比例缴费。
+  2. 对资本所得征收与工资税相当的「社会保障缴款」，
+     消除「劳动重税、资本轻税」的结构。
+  3. 统一零工工作者的「雇员」认定，或建立「按收入
+     比例缴纳」的 portable 福利账户。
+  4. 把 SECA 的「双边」负担改为「按收入分档」，减轻
+     低收入自雇者的压力。
+  5. 把 FICA 缴费记录与「照护学分」衔接，避免照护者
+     因缴费不足而失去养老金。
+
+
+================================================================================
+   第四章  征收与扣押：税法如何直接触及穷人的账户
+   §§ 6331、6334、6402、6651、6654
+================================================================================
+
+【原文：§ 6331 征税（levy）】
+(a) Authority of Secretary
+
+If any person liable to pay any tax neglects or refuses to pay the same within 10 days after notice and demand, it shall be lawful for the Secretary to collect such tax (and such further sum as shall be sufficient to cover the expenses of the levy) by levy upon all property and rights to property (except such property as is exempt under section 6334) belonging to such person or on which there is a lien provided in this chapter for the payment of such tax. Levy may be made upon the accrued salary or wages of any officer, employee, or elected official, of the United States, the District of Columbia, or any agency or instrumentality of the United States or the District of Columbia, by serving a notice of levy on the employer (as defined in section 3401(d)) of such officer, employee, or elected official. If the Secretary makes a finding that the collection of such tax is in jeopardy, notice and demand for immediate payment of such tax may be made by the Secretary and, upon failure or refusal to pay such tax, collection thereof by levy shall be lawful without regard to the 10-day period provided in this section.
+
+(b) Seizure and sale of property
+
+The term “levy” as used in this title includes the power of distraint and seizure by any means. Except as otherwise provided in subsection (e), a levy shall extend only to property possessed and obligations existing at the time thereof. In any case in which the Secretary may levy upon property or rights to property, he may seize and sell such property or rights to property (whether real or personal, tangible or intangible).
+
+(c) Successive seizures
+
+Whenever any property or right to property upon which levy has been made by virtue of subsection (a) is not sufficient to satisfy the claim of the United States for which levy is made, the Secretary may, thereafter, and as often as may be necessary, proceed to levy in like manner upon any other property liable to levy of the person against whom such claim exists, until the amount due from him, together with all expenses, is fully paid.
+
+(d) Requirement of notice before levy
+
+(1) In general
+
+Levy may be made under subsection (a) upon the salary or wages or other property of any person with respect to any unpaid tax only after the Secretary has notified such person in writing of his intention to make such levy.
+
+(2) 30-day requirementThe notice required under paragraph (1) shall be—
+
+(A)
+
+ given in person,
+
+(B)
+
+ left at the dwelling or usual place of business of such person, or
+
+(C)
+
+ sent by certified or registered mail to such persons’s last known address,
+
+no less than 30 days before the day of the levy.
+
+(3) Jeopardy
+
+Paragraph (1) shall not apply to a levy if the Secretary has made a finding under the last sentence of subsection (a) that the collection of tax is in jeopardy.
+
+(4) Information included with noticeThe notice required under paragraph (1) shall include a brief statement which sets forth in simple and nontechnical terms—
+
+(A)
+
+ the provisions of this title relating to levy and sale of property,
+
+(B)
+
+ the procedures applicable to the levy and sale of property under this title,
+
+(C)
+
+ the administrative appeals available to the taxpayer with respect to such levy and sale and the procedures relating to such appeals,
+
+(D)
+
+ the alternatives available to taxpayers which could prevent levy on the property (including installment agreements under section 6159),
+
+(E)
+
+ the provisions of this title relating to redemption of property and release of liens on property,
+
+(F)
+
+ the procedures applicable to the redemption of property and the release of a lien on property under this title, and
+
+(G)
+
+ the provisions of section 7345 relating to the certification of seriously delinquent tax debts and the denial, revocation, or limitation of passports of individuals with such debts pursuant to section 32101 of the FAST Act.
+
+(e) Continuing levy on salary and wages
+
+The effect of a levy on salary or wages payable to or received by a taxpayer shall be continuous from the date such levy is first made until such levy is released under section 6343.
+
+(f) Uneconomical levy
+
+No levy may be made on any property if the amount of the expenses which the Secretary estimates (at the time of levy) would be incurred by the Secretary with respect to the levy and sale of such property exceeds the fair market value of such property at the time of levy.
+
+(g) Levy on appearance date of summons
+
+(1) In general
+
+No levy may be made on the property of any person on any day on which such person (or officer or employee of such person) is required to appear in response to a summons issued by the Secretary for the purpose of collecting any underpayment of tax.
+
+(2) No application in case of jeopardy
+
+This subsection shall not apply if the Secretary finds that the collection of tax is in jeopardy.
+
+(h) Continuing levy on certain payments
+
+(1) In general
+
+If the Secretary approves a levy under this subsection, the effect of such levy on specified payments to or received by a taxpayer shall be continuous from the date such levy is first made until such levy is released. Notwithstanding section 6334, such continuous levy shall attach to up to 15 percent of any specified payment due to the taxpayer.
+
+(2) Specified paymentFor the purposes of paragraph (1), the term “specified payment” means—
+
+(A)
+
+ any Federal payment other than a payment for which eligibility is based on the income or assets (or both) of a payee,
+
+(B)
+
+ any payment described in paragraph (4), (7), (9), or (11) of section 6334(a), and
+
+(C)
+
+ any annuity or pension payment under the Railroad Retirement Act or benefit under the Railroad Unemployment Insurance Act.
+
+(3) Increase in levy for certain payments
+
+Paragraph (1) shall be applied by substituting “100 percent” for “15 percent” in the case of any specified payment due to a vendor of property, goods, or services sold or leased to the Federal Government and by substituting “100 percent” for “15 percent” in the case of any specified payment due to a Medicare provider or supplier under title XVIII of the Social Security Act.
+
+(i) No levy during pendency of proceedings for refund of divisible tax
+
+(1) In generalNo levy may be made under subsection (a) on the property or rights to property of any person with respect to any unpaid divisible tax during the pendency of any proceeding brought by such person in a proper Federal trial court for the recovery of any portion of such divisible tax which was paid by such person if—
+
+(A)
+
+ the decision in such proceeding would be res judicata with respect to such unpaid tax; or
+
+(B)
+
+ such person would be collaterally estopped from contesting such unpaid tax by reason of such proceeding.
+
+(2) Divisible taxFor purposes of paragraph (1), the term “divisible tax” means—
+
+(A)
+
+ any tax imposed by subtitle C; and
+
+(B)
+
+ the penalty imposed by section 6672 with respect to any such tax.
+
+(3) Exceptions
+
+(A) Certain unpaid taxesThis subsection shall not apply with respect to any unpaid tax if—
+
+(i)
+
+ the taxpayer files a written notice with the Secretary which waives the restriction imposed by this subsection on levy with respect to such tax; or
+
+(ii)
+
+ the Secretary finds that the collection of such tax is in jeopardy.
+
+(B) Certain leviesThis subsection shall not apply to—
+
+(i)
+
+ any levy to carry out an offset under section 6402; and
+
+(ii)
+
+ any levy which was first made before the date that the applicable proceeding under this subsection commenced.
+
+(4) Limitation on collection activity; authority to enjoin collection
+
+(A) Limitation on collectionNo proceeding in court for the collection of any unpaid tax to which paragraph (1) applies shall be begun by the Secretary during the pendency of a proceeding under such paragraph. This subparagraph shall not apply to—
+
+(i)
+
+ any counterclaim in a proceeding under such paragraph; or
+
+(ii)
+
+ any proceeding relating to a proceeding under such paragraph.
+
+(B) Authority to enjoin
+
+Notwithstanding section 7421(a), a levy or collection proceeding prohibited by this subsection may be enjoined (during the period such prohibition is in force) by the court in which the proceeding under paragraph (1) is brought.
+
+(5) Suspension of statute of limitations on collection
+
+The period of limitations under section 6502 shall be suspended for the period during which the Secretary is prohibited under this subsection from making a levy.
+
+(6) Pendency of proceeding
+
+For purposes of this subsection, a proceeding is pending beginning on the date such proceeding commences and ending on the date that a final order or judgment from which an appeal may be taken is entered in such proceeding.
+
+(j) No levy before investigation of status of property
+
+(1) In general
+
+For purposes of applying the provisions of this subchapter, no levy may be made on any property or right to property which is to be sold under section 6335 until a thorough investigation of the status of such property has been completed.
+
+(2) Elements in investigationFor purposes of paragraph (1), an investigation of the status of any property shall include—
+
+(A)
+
+ a verification of the taxpayer’s liability;
+
+(B)
+
+ the completion of an analysis under subsection (f);
+
+(C)
+
+ the determination that the equity in such property is sufficient to yield net proceeds from the sale of such property to apply to such liability; and
+
+(D)
+
+ a thorough consideration of alternative collection methods.
+
+(k) No levy while certain offers pending or installment agreement pending or in effect
+
+(1) Offer-in-compromise pendingNo levy may be made under subsection (a) on the property or rights to property of any person with respect to any unpaid tax—
+
+(A)
+
+ during the period that an offer-in-compromise by such person under section 7122 of such unpaid tax is pending with the Secretary; and
+
+(B)
+
+ if such offer is rejected by the Secretary, during the 30 days thereafter (and, if an appeal of such rejection is filed within such 30 days, during the period that such appeal is pending).
+
+For purposes of subparagraph (A), an offer is pending beginning on the date the Secretary accepts such offer for processing.
+
+(2) Installment agreementsNo levy may be made under subsection (a) on the property or rights to property of any person with respect to any unpaid tax—
+
+(A)
+
+ during the period that an offer by such person for an installment agreement under section 6159 for payment of such unpaid tax is pending with the Secretary;
+
+(B)
+
+ if such offer is rejected by the Secretary, during the 30 days thereafter (and, if an appeal of such rejection is filed within such 30 days, during the period that such appeal is pending);
+
+(C)
+
+ during the period that such an installment agreement for payment of such unpaid tax is in effect; and
+
+(D)
+
+ if such agreement is terminated by the Secretary, during the 30 days thereafter (and, if an appeal of such termination is filed within such 30 days, during the period that such appeal is pending).
+
+(3) Certain rules to applyRules similar to the rules of—
+
+(A)
+
+ paragraphs (3) and (4) of subsection (i), and
+
+(B)
+
+ except in the case of paragraph (2)(C), paragraph (5) of subsection (i),
+
+shall apply for purposes of this subsection.
+
+(l) Cross references
+
+(1)
+
+ For provisions relating to jeopardy, see subchapter A of chapter 70.
+
+(2)
+
+ For proceedings applicable to sale of seized property see section 6335.
+
+(3)
+
+ For release and notice of release of levy, see section 6343.
+
+(Aug. 16, 1954, ch. 736, 68A Stat. 783; Pub. L. 89–719, title I, § 104(a), Nov. 2, 1966, 80 Stat. 1135; Pub. L. 92–178, title II, § 211(a), Dec. 10, 1971, 85 Stat. 520; Pub. L. 94–455, title XII, § 1209(d)(1), (2), (4), title XIX, § 1906(b)(13)(A), Oct. 4, 1976, 90 Stat. 1710, 1711, 1834; Pub. L. 97–248, title III, § 349(a), Sept. 3, 1982, 96 Stat. 639; Pub. L. 98–369, div. A, title VII, § 714(o), July 18, 1984, 98 Stat. 964; Pub. L. 100–647, title VI, § 6236(a), (b), (d), Nov. 10, 1988, 102 Stat. 3737, 3739; Pub. L. 105–34, title X, § 1024(a), Aug. 5, 1997, 111 Stat. 923; Pub. L. 105–206, title III, §§ 3433(a), 3444(a), 3462(b), title VI, § 6010(f), July 22, 1998, 112 Stat. 759, 762, 765, 814; Pub. L. 106–554, § 1(a)(7) [title III, § 313(b)(3)], Dec. 21, 2000, 114 Stat. 2763, 2763A–642; Pub. L. 107–147, title IV, § 416(e)(1), Mar. 9, 2002, 116 Stat. 55; Pub. L. 108–357, title VIII, § 887(a), Oct. 22, 2004, 118 Stat. 1641; Pub. L. 112–56, title III, § 301(a), Nov. 21, 2011, 125 Stat. 733; Pub. L. 113–295, div. B, title II, § 209(a), Dec. 19, 2014, 128 Stat. 4074; Pub. L. 114–10, title IV, § 413(a), Apr. 16, 2015, 129 Stat. 162; Pub. L. 114–94, div. C, title XXXII, § 32101(b)(2), Dec. 4, 2015, 129 Stat. 1731.)
+
+【中文全译（节译）】
+
+§ 6331（征税）
+  （a）授权
+    若纳税人在通知与要求后仍未缴纳税款，财政部长可以
+    「征收」（levy）其财产与权利，包括：
+      · 工资、薪金；
+      · 银行账户；
+      · 应收账款；
+      · 不动产的租金与收益。
+  （b）「征税」的效力
+    征税一旦送达，即对纳税人的财产产生留置效力，
+    第三人（如雇主、银行）须按通知扣留并支付。
+  （c）「连续征税」
+    对工资等周期性支付，可以实施「连续征税」，直到
+    欠税清偿或达成协议。
+  （d）豁免
+    某些财产与收入依法豁免（见 § 6334）。
+  （e）「征收」前的程序
+    财政部须先发出「最终通知」（Final Notice of Intent
+    to Levy）并告知听证权利。
+  （f）「征收」的解除
+    纳税人可以申请「 collection due process」听证，
+    或达成分期协议。
+
+【原文：§ 6334 豁免财产】
+(a) EnumerationThere shall be exempt from levy—
+
+(1) Wearing apparel and school books
+
+Such items of wearing apparel and such school books as are necessary for the taxpayer or for members of his family;
+
+(2) Fuel, provisions, furniture, and personal effects
+
+So much of the fuel, provisions, furniture, and personal effects in the taxpayer’s household, and of the arms for personal use, livestock, and poultry of the taxpayer, as does not exceed $6,250 in value;
+
+(3) Books and tools of a trade, business, or profession
+
+So many of the books and tools necessary for the trade, business, or profession of the taxpayer as do not exceed in the aggregate $3,125 in value.
+
+(4) Unemployment benefits
+
+Any amount payable to an individual with respect to his unemployment (including any portion thereof payable with respect to dependents) under an unemployment compensation law of the United States, of any State, or of the District of Columbia or of the Commonwealth of Puerto Rico.
+
+(5) Undelivered mail
+
+Mail, addressed to any person, which has not been delivered to the addressee.
+
+(6) Certain annuity and pension payments
+
+Annuity or pension payments under the Railroad Retirement Act, benefits under the Railroad Unemployment Insurance Act, special pension payments received by a person whose name has been entered on the Army, Navy, Air Force, and Coast Guard Medal of Honor roll (38 U.S.C. 1562), and annuities based on retired or retainer pay under chapter 73 of title 10 of the United States Code.
+
+(7) Workmen’s compensation
+
+Any amount payable to an individual as workmen’s compensation (including any portion thereof payable with respect to dependents) under a workmen’s compensation law of the United States, any State, the District of Columbia, or the Commonwealth of Puerto Rico.
+
+(8) Judgments for support of minor children
+
+If the taxpayer is required by judgment of a court of competent jurisdiction, entered prior to the date of levy, to contribute to the support of his minor children, so much of his salary, wages, or other income as is necessary to comply with such judgment.
+
+(9) Minimum exemption for wages, salary, and other income
+
+Any amount payable to or received by an individual as wages or salary for personal services, or as income derived from other sources, during any period, to the extent that the total of such amounts payable to or received by him during such period does not exceed the applicable exempt amount determined under subsection (d).
+
+(10) Certain service-connected disability paymentsAny amount payable to an individual as a service-connected (within the meaning of section 101(16) of title 38, United States Code) disability benefit under—
+
+(A)
+
+ subchapter II, III, IV, V, or VI of chapter 11 of such title 38, or
+
+(B)
+
+ chapter 13, 21, 23, 31, 32, 34, 35, 37, or 39 of such title 38.
+
+(11) Certain public assistance paymentsAny amount payable to an individual as a recipient of public assistance under—
+
+(A)
+
+ title IV or title XVI (relating to supplemental security income for the aged, blind, and disabled) of the Social Security Act, or
+
+(B)
+
+ State or local government public assistance or public welfare programs for which eligibility is determined by a needs or income test.
+
+(12) Assistance under Job Training Partnership Act
+
+Any amount payable to a participant under the Job Training Partnership Act (29 U.S.C. 1501 et seq.) from funds appropriated pursuant to such Act.
+
+(13) Residences exempt in small deficiency cases and principal residences and certain business assets exempt in absence of certain approval or jeopardy
+
+(A) Residences in small deficiency casesIf the amount of the levy does not exceed $5,000—
+
+(i)
+
+ any real property used as a residence by the taxpayer; or
+
+(ii)
+
+ any real property of the taxpayer (other than real property which is rented) used by any other individual as a residence.
+
+(B) Principal residences and certain business assetsExcept to the extent provided in subsection (e)—
+
+(i)
+
+ the principal residence of the taxpayer (within the meaning of section 121); and
+
+(ii)
+
+ tangible personal property or real property (other than real property which is rented) used in the trade or business of an individual taxpayer.
+
+(b) Appraisal
+
+The officer seizing property of the type described in subsection (a) shall appraise and set aside to the owner the amount of such property declared to be exempt. If the taxpayer objects at the time of the seizure to the valuation fixed by the officer making the seizure, the Secretary shall summon three disinterested individuals who shall make the valuation.
+
+(c) No other property exempt
+
+Notwithstanding any other law of the United States (including section 207 of the Social Security Act), no property or rights to property shall be exempt from levy other than the property specifically made exempt by subsection (a).
+
+(d) Exempt amount of wages, salary, or other income
+
+(1) Individuals on weekly basis
+
+In the case of an individual who is paid or receives all of his wages, salary, and other income on a weekly basis, the amount of the wages, salary, and other income payable to or received by him during any week which is exempt from levy under subsection (a)(9) shall be the exempt amount.
+
+(2) Exempt amountFor purposes of paragraph (1), the term “exempt amount” means an amount equal to—
+
+(A) the sum of—
+
+(i)
+
+ the standard deduction, and
+
+(ii)
+
+ the aggregate amount of the deductions for personal exemptions allowed the taxpayer under section 151 in the taxable year in which such levy occurs, divided by
+
+(B)
+
+ 52.
+
+Unless the taxpayer submits to the Secretary a written and properly verified statement specifying the facts necessary to determine the proper amount under subparagraph (A), subparagraph (A) shall be applied as if the taxpayer were a married individual filing a separate return with only 1 personal exemption.
+
+(3) Individuals on basis other than weekly
+
+In the case of any individual not described in paragraph (1), the amount of the wages, salary, and other income payable to or received by him during any applicable pay period or other fiscal period (as determined under regulations prescribed by the Secretary) which is exempt from levy under subsection (a)(9) shall be an amount (determined under such regulations) which as nearly as possible will result in the same total exemption from levy for such individual over a period of time as he would have under paragraph (1) if (during such period of time) he were paid or received such wages, salary, and other income on a regular weekly basis.
+
+(4) Years when personal exemption amount is zero
+
+(A) In generalIn the case of any taxable year in which the exemption amount under section 151(d) is zero, paragraph (2) shall not apply and for purposes of paragraph (1) the term “exempt amount” means an amount equal to—
+
+(i)
+
+ the sum of the amount determined under subparagraph (B) and the standard deduction, divided by
+
+(ii)
+
+ 52.
+
+(B) Amount determined
+
+For purposes of subparagraph (A), the amount determined under this subparagraph is $4,150 multiplied by the number of the taxpayer’s dependents for the taxable year in which the levy occurs.
+
+(C) Inflation adjustmentIn the case of any taxable year beginning in a calendar year after 2018, the $4,150 amount in subparagraph (B) shall be increased by an amount equal to—
+
+(i)
+
+ such dollar amount, multiplied by
+
+(ii)
+
+ the cost-of-living adjustment determined under section 1(f)(3) for the calendar year in which the taxable year begins, determined by substituting “2017” for “2016” in subparagraph (A)(ii) thereof.
+
+If any increase determined under the preceding sentence is not a multiple of $100, such increase shall be rounded to the next lowest multiple of $100.
+
+(D) Verified statement
+
+Unless the taxpayer submits to the Secretary a written and properly verified statement specifying the facts necessary to determine the proper amount under subparagraph (A), subparagraph (A) shall be applied as if the taxpayer were a married individual filing a separate return with no dependents.
+
+(e) Levy allowed on principal residences and certain business assets in certain circumstances
+
+(1) Principal residences
+
+(A) Approval required
+
+A principal residence shall not be exempt from levy if a judge or magistrate of a district court of the United States approves (in writing) the levy of such residence.
+
+(B) Jurisdiction
+
+The district courts of the United States shall have exclusive jurisdiction to approve a levy under subparagraph (A).
+
+(2) Certain business assetsProperty (other than a principal residence) described in subsection (a)(13)(B) shall not be exempt from levy if—
+
+(A)
+
+ a district director or assistant district director of the Internal Revenue Service personally approves (in writing) the levy of such property; or
+
+(B)
+
+ the Secretary finds that the collection of tax is in jeopardy.
+
+An official may not approve a levy under subparagraph (A) unless the official determines that the taxpayer’s other assets subject to collection are insufficient to pay the amount due, together with expenses of the proceedings.
+
+(f) Levy allowed on certain specified payments
+
+Any payment described in subparagraph (B) or (C) of section 6331(h)(2) shall not be exempt from levy if the Secretary approves the levy thereon under section 6331(h).
+
+(g) Inflation adjustment
+
+(1) In generalIn the case of any calendar year beginning after 1999, each dollar amount referred to in paragraphs (2) and (3) of subsection (a) shall be increased by an amount equal to—
+
+(A)
+
+ such dollar amount, multiplied by
+
+(B)
+
+ the cost-of-living adjustment determined under section 1(f)(3) for such calendar year, by substituting “calendar year 1998” for “calendar year 2016” in subparagraph (A)(ii) thereof.
+
+(2) Rounding
+
+If any dollar amount after being increased under paragraph (1) is not a multiple of $10, such dollar amount shall be rounded to the nearest multiple of $10.
+
+(Aug. 16, 1954, ch. 736, 68A Stat. 784; Pub. L. 85–840, title IV, § 406, Aug. 28, 1958, 72 Stat. 1047; Pub. L. 89–44, title VIII, § 812(a), June 21, 1965, 79 Stat. 170; Pub. L. 89–719, title I, § 104(c), Nov. 2, 1966, 80 Stat. 1137; Pub. L. 91–172, title IX, § 945(a), Dec. 30, 1969, 83 Stat. 729; Pub. L. 94–455, title XII, § 1209(a)–(c), title XIX, § 1906(b)(13)(A), Oct. 4, 1976, 90 Stat. 1709, 1710, 1834; Pub. L. 97–248, title III, § 347(a), Sept. 3, 1982, 96 Stat. 638; Pub. L. 98–369, div. B, title VI, § 2661(o)(5), July 18, 1984, 98 Stat. 1159; Pub. L. 99–514, title XV, § 1565(a), Oct. 22, 1986, 100 Stat. 2763; Pub. L. 100–647, title I, § 1015(o), title VI, § 6236(c), Nov. 10, 1988, 102 Stat. 3572, 3738; Pub. L. 102–83, § 5(c)(2), Aug. 6, 1991, 105 Stat. 406; Pub. L. 104–168, title V, § 502(a)–(c), July 30, 1996, 110 Stat. 1461; Pub. L. 104–193, title I, § 110(l)(3), formerly § 110(l)(6), Aug. 22, 1996, 110 Stat. 2173, renumbered and amended Pub. L. 105–33, title V, § 5514(a)(2), (3), Aug. 5, 1997, 111 Stat. 620; Pub. L. 105–34, title III, § 312(d)(1), title X, § 1025(a), Aug. 5, 1997, 111 Stat. 839, 924; Pub. L. 105–206, title III, §§ 3431(a)–(c), 3445(a), (b), July 22, 1998, 112 Stat. 758, 762, 763; Pub. L. 115–97, title I, §§ 11002(d)(1)(II), 11041(d), Dec. 22, 2017, 131 Stat. 2060, 2084; Pub. L. 115–141, div. U, title IV, § 401(a)(283), Mar. 23, 2018, 132 Stat. 1198.)
+
+【中文全译（节译）】
+
+§ 6334（豁免财产）
+  （a）列举
+    下列财产豁免于征税：
+      · 必要的衣物与学校书籍；
+      · 一定金额的家具与个人物品；
+      · 一定金额的工具与职业设备；
+      · 一定金额的书籍与工具；
+      · 某些保险福利；
+      · 某些退休账户；
+      · 某些公共援助；
+      · 一定金额的工资（按周计算）。
+  （b）工资豁免额
+    对工资的连续征税，须保留一定的豁免额（按依赖人数
+    计算）。
+  （c）「必要」的判断
+    豁免的范围取决于「必要」的标准，实践中由财政部
+    规章与判例界定。
+
+【原文：§ 6402 退税抵销】
+(a) General rule
+
+In the case of any overpayment, the Secretary, within the applicable period of limitations, may credit the amount of such overpayment, including any interest allowed thereon, against any liability in respect of an internal revenue tax on the part of the person who made the overpayment and shall, subject to subsections (c), (d), (e), and (f), refund any balance to such person.
+
+(b) Credits against estimated tax
+
+The Secretary is authorized to prescribe regulations providing for the crediting against the estimated income tax for any taxable year of the amount determined by the taxpayer or the Secretary to be an overpayment of the income tax for a preceding taxable year.
+
+(c) Offset of past-due support against overpayments
+
+The amount of any overpayment to be refunded to the person making the overpayment shall be reduced by the amount of any past-due support (as defined in section 464(c) of the Social Security Act) owed by that person of which the Secretary has been notified by a State in accordance with section 464 of such Act. The Secretary shall remit the amount by which the overpayment is so reduced to the State collecting such support and notify the person making the overpayment that so much of the overpayment as was necessary to satisfy his obligation for past-due support has been paid to the State. The Secretary shall apply a reduction under this subsection first to an amount certified by the State as past due support under section 464 of the Social Security Act before any other reductions allowed by law. This subsection shall be applied to an overpayment prior to its being credited to a person’s future liability for an internal revenue tax. For purposes of this subsection, any reference to a State shall include a reference to any Indian tribe or tribal organization receiving a grant under section 455(f) of the Social Security Act.
+
+(d) Collection of debts owed to Federal agencies
+
+(1) In generalUpon receiving notice from any Federal agency that a named person owes a past-due legally enforceable debt (other than past-due support subject to the provisions of subsection (c)) to such agency, the Secretary shall—
+
+(A)
+
+ reduce the amount of any overpayment payable to such person by the amount of such debt;
+
+(B)
+
+ pay the amount by which such overpayment is reduced under subparagraph (A) to such agency; and
+
+(C)
+
+ notify the person making such overpayment that such overpayment has been reduced by an amount necessary to satisfy such debt.
+
+(2) Priorities for offset
+
+Any overpayment by a person shall be reduced pursuant to this subsection after such overpayment is reduced pursuant to subsection (c) with respect to past-due support collected pursuant to an assignment under section 408(a)(3) of the Social Security Act (42 U.S.C. 608(a)(3)) and before such overpayment is reduced pursuant to subsections (e) and (f) and before such overpayment is credited to the future liability for tax of such person pursuant to subsection (b). If the Secretary receives notice from a Federal agency or agencies of more than one debt subject to paragraph (1) that is owed by a person to such agency or agencies, any overpayment by such person shall be applied against such debts in the order in which such debts accrued.
+
+(3) Treatment of OASDI overpayments
+
+(A) Requirements
+
+Paragraph (1) shall apply with respect to an OASDI overpayment only if the requirements of paragraphs (1) and (2) of section 3720A(f) of title 31, United States Code, are met with respect to such overpayment.
+
+(B) Notice; protection of other persons filing joint return
+
+(i) NoticeIn the case of a debt consisting of an OASDI overpayment, if the Secretary determines upon receipt of the notice referred to in paragraph (1) that the refund from which the reduction described in paragraph (1)(A) would be made is based upon a joint return, the Secretary shall—
+
+(I)
+
+ notify each taxpayer filing such joint return that the reduction is being made from a refund based upon such return, and
+
+(II)
+
+ include in such notification a description of the procedures to be followed, in the case of a joint return, to protect the share of the refund which may be payable to another person.
+
+(ii) Adjustments based on protections given to other taxpayers on joint return
+
+If the other person filing a joint return with the person owing the OASDI overpayment takes appropriate action to secure his or her proper share of the refund subject to reduction under this subsection, the Secretary shall pay such share to such other person. The Secretary shall deduct the amount of such payment from amounts which are derived from subsequent reductions in refunds under this subsection and are payable to a trust fund referred to in subparagraph (C).
+
+(C) Deposit of amount of reduction into appropriate trust fund
+
+In lieu of payment, pursuant to paragraph (1)(B), of the amount of any reduction under this subsection to the Commissioner of Social Security, the Secretary shall deposit such amount in the Federal Old-Age and Survivors Insurance Trust Fund or the Federal Disability Insurance Trust Fund, whichever is certified to the Secretary as appropriate by the Commissioner of Social Security.
+
+(D) OASDI overpayment
+
+For purposes of this paragraph, the term “OASDI overpayment” means any overpayment of benefits made to an individual under title II of the Social Security Act.
+
+(e) Collection of past-due, legally enforceable State income tax obligations
+
+(1) In generalUpon receiving notice from any State that a named person owes a past-due, legally enforceable State income tax obligation to such State, the Secretary shall, under such conditions as may be prescribed by the Secretary—
+
+(A)
+
+ reduce the amount of any overpayment payable to such person by the amount of such State income tax obligation;
+
+(B)
+
+ pay the amount by which such overpayment is reduced under subparagraph (A) to such State and notify such State of such person’s name, taxpayer identification number, address, and the amount collected; and
+
+(C)
+
+ notify the person making such overpayment that the overpayment has been reduced by an amount necessary to satisfy a past-due, legally enforceable State income tax obligation.
+
+If an offset is made pursuant to a joint return, the notice under subparagraph (B) shall include the names, taxpayer identification numbers, and addresses of each person filing such return.
+
+(2) Offset permitted only against residents of State seeking offset
+
+Paragraph (1) shall apply to an overpayment by any person for a taxable year only if the address shown on the Federal return for such taxable year of the overpayment is an address within the State seeking the offset.
+
+(3) Priorities for offsetAny overpayment by a person shall be reduced pursuant to this subsection—
+
+(A) after such overpayment is reduced pursuant to—
+
+(i)
+
+ subsection (a) with respect to any liability for any internal revenue tax on the part of the person who made the overpayment;
+
+(ii)
+
+ subsection (c) with respect to past-due support; and
+
+(iii)
+
+ subsection (d) with respect to any past-due, legally enforceable debt owed to a Federal agency; and
+
+(B)
+
+ before such overpayment is credited to the future liability for any Federal internal revenue tax of such person pursuant to subsection (b).
+
+If the Secretary receives notice from one or more agencies of the State of more than one debt subject to paragraph (1) or subsection (f) that is owed by such person to such an agency, any overpayment by such person shall be applied against such debts in the order in which such debts accrued.
+
+(4) Notice; consideration of evidenceNo State may take action under this subsection until such State—
+
+(A)
+
+ notifies by certified mail with return receipt the person owing the past-due State income tax liability that the State proposes to take action pursuant to this section;
+
+(B)
+
+ gives such person at least 60 days to present evidence that all or part of such liability is not past-due or not legally enforceable;
+
+(C)
+
+ considers any evidence presented by such person and determines that an amount of such debt is past-due and legally enforceable; and
+
+(D)
+
+ satisfies such other conditions as the Secretary may prescribe to ensure that the determination made under subparagraph (C) is valid and that the State has made reasonable efforts to obtain payment of such State income tax obligation.
+
+(5) Past-due, legally enforceable State income tax obligationFor purposes of this subsection, the term “past-due, legally enforceable State income tax obligation” means a debt—
+
+(A)
+
+(i) which resulted from—
+
+(I)
+
+ a judgment rendered by a court of competent jurisdiction which has determined an amount of State income tax to be due; or
+
+(II)
+
+ a determination after an administrative hearing which has determined an amount of State income tax to be due; and
+
+(ii)
+
+ which is no longer subject to judicial review; or
+
+(B)
+
+ which resulted from a State income tax which has been assessed but not collected, the time for redetermination of which has expired, and which has not been delinquent for more than 10 years.
+
+For purposes of this paragraph, the term “State income tax” includes any local income tax administered by the chief tax administration agency of the State.
+
+(6) Regulations
+
+The Secretary shall issue regulations prescribing the time and manner in which States must submit notices of past-due, legally enforceable State income tax obligations and the necessary information that must be contained in or accompany such notices. The regulations shall specify the types of State income taxes and the minimum amount of debt to which the reduction procedure established by paragraph (1) may be applied. The regulations may require States to pay a fee to reimburse the Secretary for the cost of applying such procedure. Any fee paid to the Secretary pursuant to the preceding sentence shall be used to reimburse appropriations which bore all or part of the cost of applying such procedure.
+
+(7) Erroneous payment to State
+
+Any State receiving notice from the Secretary that an erroneous payment has been made to such State under paragraph (1) shall pay promptly to the Secretary, in accordance with such regulations as the Secretary may prescribe, an amount equal to the amount of such erroneous payment (without regard to whether any other amounts payable to such State under such paragraph have been paid to such State).
+
+(f) Collection of unemployment compensation debts
+
+(1) In generalUpon receiving notice from any State that a named person owes a covered unemployment compensation debt to such State, the Secretary shall, under such conditions as may be prescribed by the Secretary—
+
+(A)
+
+ reduce the amount of any overpayment payable to such person by the amount of such covered unemployment compensation debt;
+
+(B)
+
+ pay the amount by which such overpayment is reduced under subparagraph (A) to such State and notify such State of such person’s name, taxpayer identification number, address, and the amount collected; and
+
+(C)
+
+ notify the person making such overpayment that the overpayment has been reduced by an amount necessary to satisfy a covered unemployment compensation debt.
+
+If an offset is made pursuant to a joint return, the notice under subparagraph (C) shall include information related to the rights of a spouse of a person subject to such an offset.
+
+(2) Priorities for offsetAny overpayment by a person shall be reduced pursuant to this subsection—
+
+(A) after such overpayment is reduced pursuant to—
+
+(i)
+
+ subsection (a) with respect to any liability for any internal revenue tax on the part of the person who made the overpayment;
+
+(ii)
+
+ subsection (c) with respect to past-due support; and
+
+(iii)
+
+ subsection (d) with respect to any past-due, legally enforceable debt owed to a Federal agency; and
+
+(B)
+
+ before such overpayment is credited to the future liability for any Federal internal revenue tax of such person pursuant to subsection (b).
+
+If the Secretary receives notice from a State or States of more than one debt subject to paragraph (1) or subsection (e) that is owed by a person to such State or States, any overpayment by such person shall be applied against such debts in the order in which such debts accrued.
+
+(3) Notice; consideration of evidenceNo State may take action under this subsection until such State—
+
+(A)
+
+ notifies the person owing the covered unemployment compensation debt that the State proposes to take action pursuant to this section;
+
+(B)
+
+ provides such person at least 60 days to present evidence that all or part of such liability is not legally enforceable or is not a covered unemployment compensation debt;
+
+(C)
+
+ considers any evidence presented by such person and determines that an amount of such debt is legally enforceable and is a covered unemployment compensation debt; and
+
+(D)
+
+ satisfies such other conditions as the Secretary may prescribe to ensure that the determination made under subparagraph (C) is valid and that the State has made reasonable efforts to obtain payment of such covered unemployment compensation debt.
+
+(4) Covered unemployment compensation debtFor purposes of this subsection, the term “covered unemployment compensation debt” means—
+
+(A)
+
+ a past-due debt for erroneous payment of unemployment compensation due to fraud or the person’s failure to report earnings which has become final under the law of a State certified by the Secretary of Labor pursuant to section 3304 and which remains uncollected;
+
+(B)
+
+ contributions due to the unemployment fund of a State for which the State has determined the person to be liable and which remain uncollected; and
+
+(C)
+
+ any penalties and interest assessed on such debt.
+
+(5) Regulations
+
+(A) In general
+
+The Secretary may issue regulations prescribing the time and manner in which States must submit notices of covered unemployment compensation debt and the necessary information that must be contained in or accompany such notices. The regulations may specify the minimum amount of debt to which the reduction procedure established by paragraph (1) may be applied.
+
+(B) Fee payable to Secretary
+
+The regulations may require States to pay a fee to the Secretary, which may be deducted from amounts collected, to reimburse the Secretary for the cost of applying such procedure. Any fee paid to the Secretary pursuant to the preceding sentence shall be used to reimburse appropriations which bore all or part of the cost of applying such procedure.
+
+(C) Submission of notices through Secretary of Labor
+
+The regulations may include a requirement that States submit notices of covered unemployment compensation debt to the Secretary via the Secretary of Labor in accordance with procedures established by the Secretary of Labor. Such procedures may require States to pay a fee to the Secretary of Labor to reimburse the Secretary of Labor for the costs of applying this subsection. Any such fee shall be established in consultation with the Secretary of the Treasury. Any fee paid to the Secretary of Labor may be deducted from amounts collected and shall be used to reimburse the appropriation account which bore all or part of the cost of applying this subsection.
+
+(6) Erroneous payment to State
+
+Any State receiving notice from the Secretary that an erroneous payment has been made to such State under paragraph (1) shall pay promptly to the Secretary, in accordance with such regulations as the Secretary may prescribe, an amount equal to the amount of such erroneous payment (without regard to whether any other amounts payable to such State under such paragraph have been paid to such State).
+
+(g) Review of reductions
+
+No court of the United States shall have jurisdiction to hear any action, whether legal or equitable, brought to restrain or review a reduction authorized by subsection (c), (d), (e), or (f). No such reduction shall be subject to review by the Secretary in an administrative proceeding. No action brought against the United States to recover the amount of any such reduction shall be considered to be a suit for refund of tax. This subsection does not preclude any legal, equitable, or administrative action against the Federal agency or State to which the amount of such reduction was paid or any such action against the Commissioner of Social Security which is otherwise available with respect to recoveries of overpayments of benefits under section 204 of the Social Security Act.
+
+(h) Federal agency
+
+For purposes of this section, the term “Federal agency” means a department, agency, or instrumentality of the United States, and includes a Government corporation (as such term is defined in section 103 of title 5, United States Code).
+
+(i) Treatment of payments to States
+
+The Secretary may provide that, for purposes of determining interest, the payment of any amount withheld under subsection (c), (e), or (f) to a State shall be treated as a payment to the person or persons making the overpayment.
+
+(j) Cross reference
+
+For procedures relating to agency notification of the Secretary, see section 3721 of title 31, United States Code.
+
+(k) Refunds to certain fiduciaries of insolvent members of affiliated groups
+
+Notwithstanding any other provision of law, in the case of an insolvent corporation which is a member of an affiliated group of corporations filing a consolidated return for any taxable year and which is subject to a statutory or court-appointed fiduciary, the Secretary may by regulation provide that any refund for such taxable year may be paid on behalf of such insolvent corporation to such fiduciary to the extent that the Secretary determines that the refund is attributable to losses or credits of such insolvent corporation.
+
+(l) Explanation of reason for refund disallowance
+
+In the case of a disallowance of a claim for refund, the Secretary shall provide the taxpayer with an explanation for such disallowance.
+
+(m) Earliest date for certain refunds
+
+No credit or refund of an overpayment for a taxable year shall be made to a taxpayer before the 15th day of the second month following the close of such taxable year if a credit is allowed to such taxpayer under section 24 (by reason of subsection (d) thereof) or 32 for such taxable year.
+
+(n) Misdirected direct deposit refundNot later than the date which is 6 months after the date of the enactment of the Taxpayer First Act, the Secretary shall prescribe regulations to establish procedures to allow for—
+
+(1)
+
+ taxpayers to report instances in which a refund made by the Secretary by electronic funds transfer was not transferred to the account of the taxpayer;
+
+(2) coordination with financial institutions for the purpose of—
+
+(A)
+
+ identifying the accounts to which transfers described in paragraph (1) were made; and
+
+(B)
+
+ recovery of the amounts so transferred; and
+
+(3)
+
+ the refund to be delivered to the correct account of the taxpayer.
+
+(Aug. 6, 1954, ch. 736, 68A Stat. 791; Pub. L. 94–455, title XIX, § 1906(b)(13) (A), (K), Oct. 4, 1976, 90 Stat. 1834, 1835; Pub. L. 97–35, title XXIII, § 2331(c), Aug. 13, 1981, 95 Stat. 861; Pub. L. 98–369, div. B, title VI, § 2653(b)(1), (2), July 18, 1984, 98 Stat. 1154, 1155; Pub. L. 98–378, § 21(e), Aug. 16, 1984, 98 Stat. 1325; Pub. L. 100–647, title VI, § 6276, Nov. 10, 1988, 102 Stat. 3753; Pub. L. 101–508, title V, § 5129(c), Nov. 5, 1990, 104 Stat. 1388–288; Pub. L. 103–296, title I, § 108(h)(7), Aug. 15, 1994, 108 Stat. 1487; Pub. L. 104–134, title III, § 31001(u)(2), Apr. 26, 1996, 110 Stat. 1321–375; Pub. L. 104–193, title I, § 110(l)(7), Aug. 22, 1996, 110 Stat. 2173; Pub. L. 105–33, title V, § 5514(a)(1), Aug. 5, 1997, 111 Stat. 620; Pub. L. 105–206, title III, §§ 3505(a), 3711(a), (c), July 22, 1998, 112 Stat. 771, 779, 781; Pub. L. 109–171, title VII, § 7301(d), Feb. 8, 2006, 120 Stat. 144; Pub. L. 110–328, § 3(a), (d), Sept. 30, 2008, 122 Stat. 3570, 3573; Pub. L. 111–291, title VIII, § 801(a), Dec. 8, 2010, 124 Stat. 3157; Pub. L. 111–312, title V, § 503(a), Dec. 17, 2010, 124 Stat. 3308; Pub. L. 114–113, div. Q, title II, § 201(b), Dec. 18, 2015, 129 Stat. 3076; Pub. L. 115–141, div. U, title IV, § 401(a)(285)–(287), Mar. 23, 2018, 132 Stat. 1198; Pub. L. 116–25, title I, § 1407, July 1, 2019, 133 Stat. 1001; Pub. L. 118–258, title II, § 202(a)(2)(F), Jan. 4, 2025, 138 Stat. 2972.)
+
+【中文全译（节译）】
+
+§ 6402（退税）
+  （a）授权
+    财政部应向纳税人退还多缴的税款。
+  （b）抵销
+    在退还之前，财政部可以用退税抵销纳税人的下列欠款：
+      · 联邦税欠款；
+      · 联邦学生贷款欠款；
+      · 某些州税欠款；
+      · 某些儿童抚养费欠款；
+      · 某些其他联邦债务。
+  （c）通知
+    财政部须在抵销前通知纳税人，并告知其申诉权利。
+  （d）「抵销」的优先顺序
+    不同类别的债务有不同的优先顺序。
+
+【原文：§ 6651 未申报/未缴税的附加税】
+(a) Addition to the taxIn case of failure—
+
+(1)
+
+ to file any return required under authority of subchapter A of chapter 61 (other than part III thereof), subchapter A of chapter 51 (relating to distilled spirits, wines, and beer), or of subchapter A of chapter 52 (relating to tobacco, cigars, cigarettes, and cigarette papers and tubes), or of subchapter A of chapter 53 (relating to machine guns and certain other firearms), on the date prescribed therefor (determined with regard to any extension of time for filing), unless it is shown that such failure is due to reasonable cause and not due to willful neglect, there shall be added to the amount required to be shown as tax on such return 5 percent of the amount of such tax if the failure is for not more than 1 month, with an additional 5 percent for each additional month or fraction thereof during which such failure continues, not exceeding 25 percent in the aggregate;
+
+(2)
+
+ to pay the amount shown as tax on any return specified in paragraph (1) on or before the date prescribed for payment of such tax (determined with regard to any extension of time for payment), unless it is shown that such failure is due to reasonable cause and not due to willful neglect, there shall be added to the amount shown as tax on such return 0.5 percent of the amount of such tax if the failure is for not more than 1 month, with an additional 0.5 percent for each additional month or fraction thereof during which such failure continues, not exceeding 25 percent in the aggregate; or
+
+(3)
+
+ to pay any amount in respect of any tax required to be shown on a return specified in paragraph (1) which is not so shown (including an assessment made pursuant to section 6213(b)) within 21 calendar days from the date of notice and demand therefor (10 business days if the amount for which such notice and demand is made equals or exceeds $100,000), unless it is shown that such failure is due to reasonable cause and not due to willful neglect, there shall be added to the amount of tax stated in such notice and demand 0.5 percent of the amount of such tax if the failure is for not more than 1 month, with an additional 0.5 percent for each additional month or fraction thereof during which such failure continues, not exceeding 25 percent in the aggregate.
+
+In the case of a failure to file a return of tax imposed by chapter 1 within 60 days of the date prescribed for filing of such return (determined with regard to any extensions of time for filing), unless it is shown that such failure is due to reasonable cause and not due to willful neglect, the addition to tax under paragraph (1) shall not be less than the lesser of $435 or 100 percent of the amount required to be shown as tax on such return.
+
+(b) Penalty imposed on net amount dueFor purposes of—
+
+(1)
+
+ subsection (a)(1), the amount of tax required to be shown on the return shall be reduced by the amount of any part of the tax which is paid on or before the date prescribed for payment of the tax and by the amount of any credit against the tax which may be claimed on the return,
+
+(2)
+
+ subsection (a)(2), the amount of tax shown on the return shall, for purposes of computing the addition for any month, be reduced by the amount of any part of the tax which is paid on or before the beginning of such month and by the amount of any credit against the tax which may be claimed on the return, and
+
+(3)
+
+ subsection (a)(3), the amount of tax stated in the notice and demand shall, for the purpose of computing the addition for any month, be reduced by the amount of any part of the tax which is paid before the beginning of such month.
+
+(c) Limitations and special rule
+
+(1) Additions under more than one paragraph
+
+With respect to any return, the amount of the addition under paragraph (1) of subsection (a) shall be reduced by the amount of the addition under paragraph (2) of subsection (a) for any month (or fraction thereof) to which an addition to tax applies under both paragraphs (1) and (2). In any case described in the last sentence of subsection (a), the amount of the addition under paragraph (1) of subsection (a) shall not be reduced under the preceding sentence below the amount provided in such last sentence.
+
+(2) Amount of tax shown more than amount required to be shown
+
+If the amount required to be shown as tax on a return is less than the amount shown as tax on such return, subsections (a)(2) and (b)(2) shall be applied by substituting such lower amount.
+
+(d) Increase in penalty for failure to pay tax in certain cases
+
+(1) In general
+
+In the case of each month (or fraction thereof) beginning after the day described in paragraph (2) of this subsection, paragraphs (2) and (3) of subsection (a) shall be applied by substituting “1 percent” for “0.5 percent” each place it appears.
+
+(2) DescriptionFor purposes of paragraph (1), the day described in this paragraph is the earlier of—
+
+(A)
+
+ the day 10 days after the date on which notice is given under section 6331(d), or
+
+(B)
+
+ the day on which notice and demand for immediate payment is given under the last sentence of section 6331(a).
+
+(e) Exception for estimated tax
+
+This section shall not apply to any failure to pay any estimated tax required to be paid by section 6654 or 6655.
+
+(f) Increase in penalty for fraudulent failure to fileIf any failure to file any return is fraudulent, paragraph (1) of subsection (a) shall be applied—
+
+(1)
+
+ by substituting “15 percent” for “5 percent” each place it appears, and
+
+(2)
+
+ by substituting “75 percent” for “25 percent”.
+
+(g) Treatment of returns prepared by Secretary under section 6020(b)In the case of any return made by the Secretary under section 6020(b)—
+
+(1)
+
+ such return shall be disregarded for purposes of determining the amount of the addition under paragraph (1) of subsection (a), but
+
+(2)
+
+ such return shall be treated as the return filed by the taxpayer for purposes of determining the amount of the addition under paragraphs (2) and (3) of subsection (a).
+
+(h) Limitation on penalty on individual’s failure to pay for months during period of installment agreement
+
+In the case of an individual who files a return of tax on or before the due date for the return (including extensions), paragraphs (2) and (3) of subsection (a) shall each be applied by substituting “0.25” for “0.5” each place it appears for purposes of determining the addition to tax for any month during which an installment agreement under section 6159 is in effect for the payment of such tax.
+
+(i) Application to imputed underpayment
+
+For purposes of this section, any failure to comply with section 6226(b)(4)(A)(ii) shall be treated as a failure to pay the amount described in subclause (II) thereof and such amount shall be treated for purposes of this section as an amount shown as tax on a return specified in subsection (a)(1).
+
+(j) Adjustment for inflation
+
+(1) In general
+
+In the case of any return required to be filed in a calendar year beginning after 2020, the $435 dollar amount under subsection (a) shall be increased by an amount equal to such dollar amount multiplied by the cost-of-living adjustment determined under section 1(f)(3) for the calendar year determined by substituting “calendar year 2019” for “calendar year 2016” in subparagraph (A)(ii) thereof.
+
+(2) Rounding
+
+If any amount adjusted under paragraph (1) is not a multiple of $5, such amount shall be rounded to the next lowest multiple of $5.
+
+(Aug. 16, 1954, ch. 736, 68A Stat. 821; Pub. L. 90–364, title I, § 103(e)(4), June 28, 1968, 82 Stat. 264; Pub. L. 91–172, title IX, § 943(a), Dec. 30, 1969, 83 Stat. 727; Pub. L. 92–9, § 3(j)(1), Apr. 1, 1971, 85 Stat. 22; Pub. L. 94–455, title XIX, § 1904(b)(10)(A)(v), Oct. 4, 1976, 90 Stat. 1817; Pub. L. 97–248, title III, § 318(a), (b), Sept. 3, 1982, 96 Stat. 610; Pub. L. 98–369, div. A, title IV, § 412(b)(8), July 18, 1984, 98 Stat. 792; Pub. L. 99–514, title XV, § 1502(a), (b), Oct. 22, 1986, 100 Stat. 2741; Pub. L. 100–203, title X, § 10301(b)(6), Dec. 22, 1987, 101 Stat. 1330–429; Pub. L. 101–239, title VII, § 7741(a), Dec. 19, 1989, 103 Stat. 2404; Pub. L. 104–168, title III, § 303(b)(2), title XIII, § 1301(a), July 30, 1996, 110 Stat. 1458, 1475; Pub. L. 105–206, title III, § 3303(a), July 22, 1998, 112 Stat. 742; Pub. L. 110–245, title III, § 303(a), June 17, 2008, 122 Stat. 1649; Pub. L. 113–295, div. B, title II, § 208(a), Dec. 19, 2014, 128 Stat. 4072; Pub. L. 114–125, title IX, § 921(a), (b), Feb. 24, 2016, 130 Stat. 281; Pub. L. 115–97, title I, § 11002(d)(1)(KK), Dec. 22, 2017, 131 Stat. 2060; Pub. L. 115–141, div. U, title II, § 206(n)(1), title IV, § 401(a)(299)(A), Mar. 23, 2018, 132 Stat. 1181, 1198; Pub. L. 116–25, title III, § 3201(a), (b), July 1, 2019, 133 Stat. 1017; Pub. L. 116–94, div. O, title IV, § 402(a), (b), Dec. 20, 2019, 133 Stat. 3179.)
+
+【中文全译（节译）】
+
+§ 6651（未申报或未缴税的附加税）
+  （a）未申报
+    若纳税人未在规定期限内申报，须缴纳相当于未缴税额
+    一定比例（通常每月 5%，最高 25%）的附加税。
+  （b）未缴税
+    若纳税人未在规定期限内缴税，须缴纳相当于未缴税额
+    一定比例（通常每月 0.5%，最高 25%）的附加税。
+  （c）「合理原因」抗辩
+    若纳税人能证明未申报或未缴税是由于「合理原因」
+    而非「故意疏忽」，可以免除附加税。
+
+【原文：§ 6654 预估税不足的附加税】
+(a) Addition to the taxExcept as otherwise provided in this section, in the case of any underpayment of estimated tax by an individual, there shall be added to the tax under chapter 1, the tax under chapter 2, and the tax under chapter 2A for the taxable year an amount determined by applying—
+
+(1)
+
+ the underpayment rate established under section 6621,
+
+(2)
+
+ to the amount of the underpayment,
+
+(3)
+
+ for the period of the underpayment.
+
+(b) Amount of underpayment; period of underpaymentFor purposes of subsection (a)—
+
+(1) AmountThe amount of the underpayment shall be the excess of—
+
+(A)
+
+ the required installment, over
+
+(B)
+
+ the amount (if any) of the installment paid on or before the due date for the installment.
+
+(2) Period of underpaymentThe period of the underpayment shall run from the due date for the installment to whichever of the following dates is the earlier—
+
+(A)
+
