@@ -5,6 +5,7 @@ import os
 import re
 import html
 import sys
+from collections import defaultdict
 
 SRC = 'usc_html'
 OUT = '美国法典全文'
@@ -43,12 +44,19 @@ for root, _dirs, fs in os.walk(SRC):
             files.append(os.path.join(root, f))
 files.sort()
 
-total = 0
-index = []
+groups = defaultdict(list)
 for path in files:
-    body = strip_html(decode(open(path, 'rb').read()))
     m = re.search(r'usc(\d+)', os.path.basename(path), re.I)
     num = m.group(1) if m else 'XX'
+    groups[num].append(path)
+
+total = 0
+index = []
+for num in sorted(groups):
+    bodies = []
+    for path in sorted(groups[num]):
+        bodies.append(strip_html(decode(open(path, 'rb').read())))
+    body = '\n\n'.join(bodies)
     header = (
         '=' * 80 + '\n'
         + f'United States Code — Title {num}\n'
@@ -57,7 +65,6 @@ for path in files:
         + '=' * 80 + '\n\n'
     )
     text = header + body + '\n'
-    # 单文件过大时按字符切分
     if len(text) > MAX_FILE_CHARS:
         part = 1
         for i in range(0, len(text), MAX_FILE_CHARS):
