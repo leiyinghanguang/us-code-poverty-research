@@ -1,0 +1,1448 @@
+   可能触发福利征税。对依赖免税利息的
+   老年人，这是一种「隐形税」。
+
+3. 「85% 上限」的争议
+   最多 85% 的福利计入应税收入，而不是
+   100%。这一上限反映了「福利中雇主
+   缴费部分」的「已税」性质。但对
+   低收入者，即使是 50% 的计入，也可能
+   增加税负。
+
+4. 「门槛不指数化」的后果
+   第一、第二门槛在历史上长期未随通胀
+   调整，导致「名义收入上升」的老年人
+   被纳入征税范围。这是「 bracket creep」
+   的福利版。
+
+【压榨机制】
+
+  机制一：门槛不指数化的「隐性增税」。
+    门槛不随通胀调整，等于每年自动
+    扩大征税范围。
+
+  机制二：「暂定收入」的「隐形税」。
+    免税利息、福利的一半，被计入暂定
+    收入，使「免税」不再「免税」。
+
+  机制三：老年人的「税务复杂性」。
+    福利征税的计算复杂，老年人可能需要
+    专业帮助。对低收入老年人，这是一道
+    「合规门槛」。
+
+【改革建议】
+
+  1. 把门槛与通胀挂钩，避免「 bracket
+     creep」。
+  2. 取消「免税利息」计入暂定收入。
+  3. 简化福利征税的计算，提供「预填
+     申报表」。
+  4. 对低收入老年人，完全豁免福利征税。
+
+
+
+================================================================================
+   卷二十三  横向专题（一）
+   贫困的十环节闭环：从工资到选票的结构性锁定
+================================================================================
+
+【本卷说明】
+
+前二十二卷按 Title 逐条分析。本卷跳出「单一条文」的视角，
+把分散在不同 Title 中的机制放在同一张图上，回答一个整体性
+问题：为什么单项改革往往无法打破贫困？
+
+答案是：这些机制不是孤立的「障碍」，而是一个「闭环」
+（closed loop）。每一个环节都把穷人推向下一环节，下一环节
+又把穷人推回上一环节。改革若只触及一个环节，其他环节会
+把效果抵消。
+
+本卷先给出「十环节闭环」的总图，再逐一展开每个环节的
+法律依据、作用路径与相互强化关系。最后给出「闭环的数学」
+——边际税率、资产限额、行政负担如何共同作用。
+
+
+================================================================================
+   第一章  十环节闭环总图
+================================================================================
+
+【总图】
+
+  ┌─────────────────────────────────────────────────────────┐
+  │                    ① 税收环节                            │
+  │  FICA 累退、资本利得优惠、工资税不可规避                  │
+  └───────────────┬─────────────────────────────────────────┘
+                  ↓ 可支配收入减少
+  ┌─────────────────────────────────────────────────────────┐
+  │                    ② 债务环节                            │
+  │  学生贷款不可解除、医疗债务、发薪日贷款                    │
+  └───────────────┬─────────────────────────────────────────┘
+                  ↓ 信用受损、现金流紧张
+  ┌─────────────────────────────────────────────────────────┐
+  │                    ③ 仲裁环节                            │
+  │  强制仲裁、集体诉讼豁免、法院门槛                          │
+  └───────────────┬─────────────────────────────────────────┘
+                  ↓ 维权渠道被堵
+  ┌─────────────────────────────────────────────────────────┐
+  │                    ④ 福利环节                            │
+  │  资产限额、收入忽略、工作要求、制裁                        │
+  └───────────────┬─────────────────────────────────────────┘
+                  ↓ 储蓄被禁止、工作不划算
+  ┌─────────────────────────────────────────────────────────┐
+  │                    ⑤ 罚没环节                            │
+  │  刑事罚金、行政抵销、退税抵销、工资扣押                    │
+  └───────────────┬─────────────────────────────────────────┘
+                  ↓ 现金被直接拿走
+  ┌─────────────────────────────────────────────────────────┐
+  │                    ⑥ 就业环节                            │
+  │  最低工资停滞、白领豁免、独立承包商分类                    │
+  └───────────────┬─────────────────────────────────────────┘
+                  ↓ 工资低、无加班费、无福利
+  ┌─────────────────────────────────────────────────────────┐
+  │                    ⑦ 诉讼环节                            │
+  │  IFP 门槛、三振出局、律师费、筛查                         │
+  └───────────────┬─────────────────────────────────────────┘
+                  ↓ 司法救济不可得
+  ┌─────────────────────────────────────────────────────────┐
+  │                    ⑧ 健康环节                            │
+  │  Medicaid 缺口、遗产追偿、保费悬崖、医疗债务              │
+  └───────────────┬─────────────────────────────────────────┘
+                  ↓ 因病致贫、因病返贫
+  ┌─────────────────────────────────────────────────────────┐
+  │                    ⑨ 住房环节                            │
+  │  收入来源歧视、住房券市场依赖、重新认证                    │
+  └───────────────┬─────────────────────────────────────────┘
+                  ↓ 居住不稳定、通勤成本上升
+  ┌─────────────────────────────────────────────────────────┐
+  │                    ⑩ 政治环节                            │
+  │  选民身份证、名单清理、投票站减少、预审废除                │
+  └───────────────┬─────────────────────────────────────────┘
+                  ↓ 政治影响力弱、改革难以推进
+                  └──────────────→ 回到 ①
+
+【闭环的含义】
+
+  这不是一个「线性」的贫困原因链，而是一个「反馈回路」。
+  每个环节都在削弱下一个环节的抵抗能力，而最后一个环节
+  （政治）又决定了第一个环节（税收）是否可能被改革。
+
+  举例：
+    · 税收环节让低收入者可支配收入减少；
+    · 债务环节让其为应急而借高利贷；
+    · 仲裁环节让其在被高利贷侵害时无法起诉；
+    · 福利环节让其为符合资产限额而不敢储蓄；
+    · 罚没环节让其退税被抵销；
+    · 就业环节让其工资低、无加班费；
+    · 诉讼环节让其无法挑战雇主；
+    · 健康环节让其因病负债；
+    · 住房环节让其因无固定住所而难以求职；
+    · 政治环节让其无法选出支持改革的代表。
+
+  十个环节相互强化，形成「贫困的自我实现」。
+
+
+================================================================================
+   第二章  环节①：税收
+================================================================================
+
+【法律依据】
+  · 26 U.S.C. § 3101、§ 3111、§ 3121（FICA）
+  · 26 U.S.C. § 1、§ 1(h)（所得税率、资本利得）
+  · 26 U.S.C. § 63（标准扣除）
+  · 26 U.S.C. § 32、§ 24（EITC、儿童抵免）
+
+【作用路径】
+
+  第一步：工资税（FICA）在发薪时即扣除，低收入者的
+    边际 OASDI 税率为 6.2%，高收入者在工资上限以上
+    为 0%。这是「累退」的第一层。
+
+  第二步：所得税的名义累进，被资本利得优惠、扣除项目、
+    递延与税基重置削弱。劳动所得「全额、即时」征税，
+    资本所得「优惠、可递延」征税。这是「二元税制」的
+    第二层。
+
+  第三步：EITC 与儿童抵免在年末结算，低收入家庭在
+    全年中缺乏现金流，可能转向高息贷款。这是「补贴
+    延迟」的第三层。
+
+【与其他环节的耦合】
+  · 与②债务：现金流紧张 → 发薪日贷款 → 债务循环。
+  · 与④福利：EITC 计入收入 → 影响 SNAP/Medicaid 资格。
+  · 与⑤罚没：退税被抵销 → EITC 的实际收益被削弱。
+  · 与⑥就业：工资税提高雇主的用工成本 → 可能减少
+    低薪岗位（争议）。
+
+【改革的关键点】
+  税收环节的改革，若只提高最高边际税率，而不触及
+  「工资税上限」「资本利得优惠」「EITC 预付」，对
+  低收入者的实际负担影响有限。真正的改革需要
+  「劳动与资本同等征税」+「工资税累进化」+
+  「补贴按月发放」。
+
+
+================================================================================
+   第三章  环节②：债务
+================================================================================
+
+【法律依据】
+  · 11 U.S.C. § 523(a)(8)（学生贷款不可解除）
+  · 11 U.S.C. § 707(b)（means test）
+  · 15 U.S.C. § 1601 et seq.（TILA）
+  · 12 U.S.C. § 2601 et seq.（RESPA）
+  · 州级发薪日贷款法（利率上限因州而异）
+
+【作用路径】
+
+  第一步：低收入家庭缺乏应急储蓄（因④资产限额），
+    一次修车、一次医疗自付、一次失业，就需要借贷。
+
+  第二步：传统银行的服务门槛（最低余额、信用评分、
+    开户证件）把低收入者推向「替代金融服务」
+    （发薪日贷款、车贷、典当、租赁买断）。
+
+  第三步：这些产品的年化利率极高（发薪日贷款
+    常达 300% 以上，估计），且设计为「滚动续借」，
+    债务迅速膨胀。
+
+  第四步：学生贷款不可通过破产解除，年轻债务人
+    带着债务进入成年，影响购房、结婚、生育、
+    职业选择。
+
+  第五步：医疗债务是破产的主要原因之一（估计）。
+    即使有保险，高自付额、网络外费用、拒赔，
+    也可能导致债务。
+
+【与其他环节的耦合】
+  · 与①税收：债务利息不能全额扣除（对低收入者），
+    但资本利息可以享受优惠。
+  · 与③仲裁：消费合同中的强制仲裁条款，使债务人
+    难以起诉高利贷。
+  · 与④福利：债务不影响福利资格，但还款影响
+    实际可支配收入。
+  · 与⑤罚没：欠税、欠学生贷款 → 退税抵销。
+  · 与⑧健康：医疗债务 → 信用受损 → 更高利率。
+
+【改革的关键点】
+  · 联邦层面的发薪日贷款利率上限（如 36%）。
+  · 学生贷款纳入破产可解除范围。
+  · 医疗债务的信用报告限制。
+  · 建立「公共选项」的低成本小额信贷。
+
+
+================================================================================
+   第四章  环节③：仲裁
+================================================================================
+
+【法律依据】
+  · 9 U.S.C. § 2、§ 3、§ 4（《联邦仲裁法》）
+  · 消费者合同中的「强制仲裁条款」
+  · 集体诉讼豁免（class action waiver）
+
+【作用路径】
+
+  第一步：信用卡、手机、租房、 employment、甚至
+    宠物服务合同，常包含「强制仲裁条款」。
+
+  第二步：条款要求消费者在「私人仲裁」中解决争议，
+    放弃法院诉讼与集体诉讼。
+
+  第三步：仲裁的费用、程序、保密性，对消费者不利。
+    单个消费者的索赔金额小，仲裁成本可能高于
+    索赔金额，导致「理性放弃」。
+
+  第四步：集体诉讼豁免，使「小额、分散」的侵害
+    无法被聚合。企业可以「每个消费者少收几美元」，
+    而不必担心集体诉讼。
+
+【与其他环节的耦合】
+  · 与②债务：高利贷、欺诈性贷款，因仲裁条款
+    难以起诉。
+  · 与⑥就业：雇主的工资盗窃、歧视，因仲裁条款
+    难以维权。
+  · 与⑦诉讼：仲裁与诉讼的双重门槛，使穷人
+    「无路可走」。
+
+【改革的关键点】
+  · 立法禁止消费合同与 employment 合同中的
+    强制仲裁条款。
+  · 允许集体诉讼豁免无效。
+  · 建立「公共仲裁」或「小额法庭」的低成本
+    替代。
+
+
+================================================================================
+   第五章  环节④：福利
+================================================================================
+
+【法律依据】
+  · 42 U.S.C. § 1382a、§ 1382b（SSI 收入与资产）
+  · 7 U.S.C. § 2014（SNAP 资格）
+  · 42 U.S.C. § 602-608（TANF）
+  · 42 U.S.C. § 1396a、§ 1396p（Medicaid）
+  · 42 U.S.C. § 1437（住房）
+
+【作用路径】
+
+  第一步：资产限额（SSI $2,000/$3,000；SNAP 类似）
+    禁止穷人积累储蓄。一次意外就耗尽资源。
+
+  第二步：收入忽略规则（SSI 劳动收入 50% 计入；
+    SNAP 30% 净收入扣减）构成隐含的高边际税率。
+    「多工作」的净收益极低。
+
+  第三步：工作要求与制裁（TANF、SNAP ABAWD）
+    把「是否服从」作为福利条件。制裁可能波及
+    子女。
+
+  第四步：重新认证与行政负担（Medicaid、住房、
+    SNAP）要求定期提交文件、收入证明。一次延误
+    就可能导致福利中断。
+
+  第五步：遗产追偿（Medicaid）在受益人去世后
+    追回房产，削弱代际保障。
+
+【与其他环节的耦合】
+  · 与①税收：EITC、儿童抵免计入收入，影响
+    福利资格。
+  · 与②债务：无储蓄 → 借贷 → 债务。
+  · 与⑤罚没：福利被抵销（某些情况下）。
+  · 与⑥就业：工作 → 福利减少 → 净收益低。
+  · 与⑧健康：Medicaid 缺口 → 无保险 → 医疗债务。
+  · 与⑨住房：住房券 → 房东拒绝 → 居住不稳定。
+
+【改革的关键点】
+  · 提高并指数化资产限额。
+  · 降低收入忽略的「边际税率」。
+  · 取消「全额家庭制裁」。
+  · 简化重新认证，延长认证周期。
+  · 限制遗产追偿。
+
+【「边际税率陷阱」的数学】
+
+  假设一个单亲家庭，有一名子女，领取 SNAP 与
+  Medicaid，并可能有 EITC。其从「不工作」到
+  「每周工作 20 小时、时薪 $10」的净收益：
+
+    毛收入：20 × $10 × 4.3 ≈ $860/月
+    减去 FICA（7.65%）：≈ $794
+    减去通勤、托儿（估计 $300）：≈ $494
+    SNAP 减少（30% 净收入扣减）：≈ −$150
+    Medicaid 可能仍符合（收入低于门槛）：0
+    EITC 增加（年末）：≈ +$100/月（估算）
+    净收益：≈ $444/月
+
+  这看似「划算」，但若考虑「托儿成本上升」
+  「住房券租金上调」「儿童抵免递减」，净收益
+  可能进一步下降。在某些区间，边际税率
+  可能超过 80%（估计）。
+
+  这不是「懒惰」，而是「算术」：制度在设计上
+  让「多工作」的净收益极低。改革若只提高
+  最低工资，而不调整福利的「递减率」，效果
+  会被「福利减少」抵消。
+
+
+================================================================================
+   第六章  环节⑤：罚没
+================================================================================
+
+【法律依据】
+  · 18 U.S.C. § 3013、§ 3571、§ 3572、§ 3612、§ 3613
+  · 31 U.S.C. § 3716、§ 3720A
+  · 26 U.S.C. § 6331、§ 6334、§ 6402
+
+【作用路径】
+
+  第一步：刑事罚金、特别评估、监督费，构成
+    「刑事债务」。固定金额（$100/$25）对低收入者
+    是「重税」。
+
+  第二步：未付罚金产生利息与罚款，债务迅速膨胀。
+
+  第三步：刑事债务可以像民事判决一样执行，
+    包括工资扣押、账户冻结、退税抵销。
+
+  第四步：行政抵销（§ 3716）允许联邦机构在
+    无法院判决的情况下直接抵扣联邦付款。
+
+  第五步：退税抵销（§ 3720A）在报税季拿走
+    EITC 与儿童抵免，造成「现金流断崖」。
+
+【与其他环节的耦合】
+  · 与①税收：退税被抵销 → EITC 实际收益下降。
+  · 与②债务：刑事债务不可破产解除 → 长期负担。
+  · 与④福利：某些福利被抵销 → 可支配收入下降。
+  · 与⑦诉讼：挑战抵销需要律师与程序知识。
+
+【改革的关键点】
+  · 按收入比例设定罚金（day fine）。
+  · 限制利息与罚款的累积。
+  · 抵销前进行支付能力审查。
+  · 保护 EITC 与儿童抵免不被抵销。
+  · 禁止「因无法支付罚金而监禁」。
+
+
+================================================================================
+   第七章  环节⑥：就业
+================================================================================
+
+【法律依据】
+  · 29 U.S.C. § 206（最低工资）
+  · 29 U.S.C. § 207（加班费）
+  · 29 U.S.C. § 213（白领豁免）
+  · 29 U.S.C. § 201 et seq.（FLSA）
+
+【作用路径】
+
+  第一步：联邦最低工资 $7.25/小时，自 2009 年
+    未提高。全职年收入约 $15,080，仅略高于
+    一人贫困线。
+
+  第二步：白领豁免把低薪主管、助理排除在
+    加班费之外。雇主可以通过「头衔」与
+    「固定薪金」主张豁免。
+
+  第三步：独立承包商分类，使雇主规避最低工资、
+    加班费、FICA、工伤保险。
+
+  第四步：工资盗窃（少付、克扣、不付加班费）
+    普遍存在，执法资源不足，工人不敢投诉。
+
+【与其他环节的耦合】
+  · 与①税收：低工资 → 低 FICA → 低养老金。
+  · 与②债务：低工资 → 借贷 → 债务。
+  · 与④福利：低工资 → 福利补充 → 边际税率陷阱。
+  · 与⑧健康：低工资 → 无保险/高自付 → 医疗债务。
+  · 与⑨住房：低工资 → 住房成本负担 → 居住不稳定。
+
+【改革的关键点】
+  · 提高最低工资并指数化。
+  · 提高白领豁免的工资门槛。
+  · 严格独立承包商认定（ABC 测试）。
+  · 加强工资盗窃执法与刑事化。
+
+
+================================================================================
+   第八章  环节⑦：诉讼
+================================================================================
+
+【法律依据】
+  · 28 U.S.C. § 1915（IFP）
+  · 28 U.S.C. § 1915(g)（三振出局）
+  · 28 U.S.C. § 1915A（筛查）
+  · 42 U.S.C. § 2996f(b)（LSC 限制）
+
+【作用路径】
+
+  第一步：诉讼费、律师费、专家证人费，构成
+    「进入法院」的成本。
+
+  第二步：IFP 允许豁免费用，但须提交 affidavit、
+    证明贫困。程序本身构成门槛。
+
+  第三步：「三振出局」使三次诉讼被驳回的囚犯
+    终身失去 IFP 资格。
+
+  第四步：LSC（法律服务公司）资助的法律援助，
+    受限于「不得提起集体诉讼」「不得代表
+    某些群体」等限制。
+
+第五步：强制仲裁（环节③）进一步把争议
+    移出法院。
+
+【与其他环节的耦合】
+  · 与②债务：无法起诉高利贷。
+  · 与③仲裁：仲裁条款 + 法院门槛 = 双重堵截。
+  · 与⑤罚没：无法挑战抵销。
+  · 与⑥就业：无法起诉工资盗窃。
+  · 与⑩政治：无法通过诉讼挑战歧视性法律。
+
+【改革的关键点】
+  · 简化 IFP 程序。
+  · 取消「三振出局」。
+  · 扩大 LSC 的资助范围，取消集体诉讼限制。
+  · 建立「民事 Gideon」——在涉及基本生活
+    的民事案件中获得律师的权利。
+
+
+================================================================================
+   第九章  环节⑧：健康
+================================================================================
+
+【法律依据】
+  · 42 U.S.C. § 1396a（Medicaid 资格）
+  · 42 U.S.C. § 1396p（遗产追偿）
+  · 42 U.S.C. § 18071（ACA 补贴）
+  · 42 U.S.C. § 18022（基本健康福利）
+
+【作用路径】
+
+  第一步：在未扩张 Medicaid 的州，收入低于
+    100% 贫困线的成年人，既不符合 Medicaid，
+    也不符合 ACA 补贴，形成「缺口」。
+
+  第二步：即使有保险，高自付额、网络外费用、
+    拒赔，可能导致医疗债务。
+
+  第三步：医疗债务是破产的主要原因之一，
+    且会影响信用评分，进而影响租房、就业。
+
+  第四步：55 岁以上的 Medicaid 受益人，
+    去世后房产可能被遗产追偿。
+
+  第五步：ACA 的 400% 补贴悬崖，使收入略高
+    的家庭保费骤增。
+
+【与其他环节的耦合】
+  · 与②债务：医疗债务 → 破产/信用受损。
+  · 与④福利：Medicaid 缺口 → 无保险。
+  · 与⑥就业：健康状况差 → 就业机会少。
+  · 与⑨住房：医疗债务 → 信用差 → 租房难。
+
+【改革的关键点】
+  · 建立联邦兜底，消除 Medicaid 缺口。
+  · 限制遗产追偿。
+  · 取消 ACA 补贴悬崖。
+  · 限制医疗债务的信用报告。
+  · 扩大基本健康福利的覆盖。
+
+
+================================================================================
+   第十章  环节⑨：住房
+================================================================================
+
+【法律依据】
+  · 42 U.S.C. § 3604（公平住房）
+  · 42 U.S.C. § 1437（公共住房/住房券）
+  · 地方「收入来源反歧视法」（部分州/市）
+
+【作用路径】
+
+  第一步：公平住房法不保护「收入来源」，
+    房东可以合法拒绝住房券。
+
+  第二步：住房券的价值取决于当地是否有
+    房东接受。在住房紧张的市场，券的
+    持有者处于议价劣势。
+
+  第三步：公共住房与住房券的重新认证，
+    要求定期提交收入、家庭结构证明。
+    一次延误可能导致租金上调或资格终止。
+
+  第四步：「收入混合」重建可能提高周边
+    租金，把原低收入居民挤出。
+
+【与其他环节的耦合】
+  · 与④福利：住房券 + 重新认证 = 行政负担。
+  · 与⑥就业：居住不稳定 → 通勤成本 → 就业难。
+  · 与⑧健康：无家可归 → 健康恶化。
+  · 与⑩政治：居住不稳定 → 选民登记困难。
+
+【改革的关键点】
+  · 把「收入来源」纳入公平住房保护。
+  · 简化重新认证。
+  · 设置「原住民回迁权」。
+  · 把住房券从「项目制」改为「权利制」。
+
+
+================================================================================
+   第十一章  环节⑩：政治
+================================================================================
+
+【法律依据】
+  · 52 U.S.C. § 10101、§ 10301（VRA）
+  · 52 U.S.C. § 10501（HAVA）
+  · Shelby County v. Holder, 570 U.S. 529 (2013)
+
+【作用路径】
+
+  第一步：选民身份证要求，对低收入者、
+    老年人、少数族裔构成障碍（获取身份证
+    需要出生证明、费用、交通）。
+
+  第二步：选民名单清理，可能错误移除
+    合格选民。
+
+  第三步：投票站减少、投票时间缩短，
+    使低收入社区、少数族裔社区的投票
+    成本上升。
+
+  第四步：Shelby County 废除 § 4(b) 预审
+    公式后，部分州不再需要联邦预审，
+    歧视性做法更难被及时发现。
+
+  第五步：政治影响力弱 → 改革难以推进 →
+    回到环节①。
+
+【与其他环节的耦合】
+  · 与④福利：福利政策由州决定，穷人
+    缺乏政治影响力 → 福利被收紧。
+  · 与⑥就业：劳动法改革依赖政治。
+  · 与⑦诉讼：司法救济依赖法官任命。
+  · 与⑨住房：住房政策依赖地方政治。
+
+【改革的关键点】
+  · 恢复 VRA 预审机制。
+  · 取消身份证明要求，或提供免费身份证。
+  · 规范名单清理。
+  · 保障投票站可及性。
+  · 把投票权纳入「基本权利」保护。
+
+
+================================================================================
+   第十二章  闭环的数学：为什么单项改革会失效
+================================================================================
+
+【模型】
+
+  设一个人的「净可支配收入」为 D，
+  D = 工资 W + 福利 B − 税 T − 债务还款 P − 罚没 F
+      − 住房成本 H − 医疗自付 M − 通勤 C − 托儿 K
+
+  每一项都受不同 Title 的规则约束：
+    W 受 Title 29（最低工资、加班费）约束；
+    B 受 Title 42/7（SSI、SNAP、TANF、Medicaid）约束；
+    T 受 Title 26（所得税、FICA）约束；
+    P 受 Title 11/15（破产、消费信贷）约束；
+    F 受 Title 18/31（罚金、抵销）约束；
+    H 受 Title 42（住房）约束；
+    M 受 Title 42（Medicaid、ACA）约束；
+    C、K 受市场与公共服务约束。
+
+  改革若只提高 W（最低工资），但 B 随收入下降
+  （边际税率陷阱）、T 增加（FICA、所得税）、
+  H 上调（住房券租金）、M 不变（医疗自付），
+  则 D 的净增加可能远小于 W 的增加。
+
+  改革若只提高 B（福利），但资产限额不变
+  （不能储蓄）、工作要求加强（制裁）、
+  行政负担增加（重新认证），则 B 的实际
+  可及性下降。
+
+  改革若只降低 T（减税），但 F（罚没）、
+  P（债务）、H（住房）不变，则减税的
+  收益被其他环节吸收。
+
+【结论】
+
+  贫困不是「一个原因」，而是「十个环节的耦合」。
+  有效的改革必须是「组合拳」：
+    · 提高工资底线（⑥）；
+    · 降低福利的边际税率（④）；
+    · 提高并指数化资产限额（④）；
+    · 限制罚没与抵销（⑤）；
+    · 扩大医疗覆盖（⑧）；
+    · 禁止收入来源歧视（⑨）；
+    · 保护投票权（⑩）；
+    · 加强法律援助（⑦）；
+    · 限制强制仲裁（③）；
+    · 改革税制（①）；
+    · 减轻债务负担（②）。
+
+  任何单项改革，都会被其他环节的「反馈」
+  部分抵消。这就是「闭环」的含义，也是
+  「为什么几十年来的扶贫政策效果有限」
+  的结构性解释。
+
+
+================================================================================
+   第十三章  方法论与局限
+================================================================================
+
+【方法】
+
+  本卷的分析方法，是「法律条文 → 行政规则 →
+  判例 → 实证数据」的四层核对：
+    1. 条文：以 Cornell LII 的 U.S. Code 原文为准；
+    2. 行政规则：以 CFR、联邦机构手册（如 SSA
+       POMS、CMS State Medicaid Manual）为准；
+    3. 判例：以最高法院与巡回法院的判决为准，
+       无法核实的标注「待核实」；
+    4. 实证：以政府统计（Census、BLS、SSA、IRS、
+       HHS、HUD）与学术研究为准，无法核实的
+       标注「估计」。
+
+【局限】
+
+  1. 条文版本：U.S. Code 每年更新，Cornell LII
+     的抓取时点可能滞后于最新修正。具体适用
+     应以现行法为准。
+  2. 州级差异：许多福利（TANF、Medicaid、SNAP
+     的实施细节）由州决定，本卷的「全国平均」
+     描述可能不适用于特定州。
+  3. 判例覆盖：本卷只引用少量代表性判例，
+     不能替代完整的判例检索。
+  4. 数据时效：本卷的数据多为「估计」或
+     「示意」，具体数值应以最新官方报告为准。
+  5. 价值判断：本卷使用「压榨机制」这一
+     框架，带有批判性视角；读者应结合
+     其他视角（如公共选择、联邦主义、
+     行政效率）进行平衡。
+
+【使用建议】
+
+  · 把本卷当作「地图」，而不是「判决书」。
+  · 遇到具体案件，回到条文、CFR、判例。
+  · 遇到具体州，查阅该州的实施计划与法规。
+  · 遇到具体数据，查阅最新官方统计。
+
+
+
+================================================================================
+   卷二十四  Title 42 补编（二）
+   老年与遗属保险给付条款逐条精读：§ 402
+================================================================================
+
+【本卷说明】
+
+§ 402 是第 II 编的「给付总条款」。它规定了谁可以领取、
+领取多少、在什么条件下领取。条文长达数百款，涉及
+「完全 insured」「currently insured」「transitional
+insured」等身份，以及配偶、子女、遗属、父母等
+不同受益人的比例。
+
+本卷把 § 402 的原文完整纳入，并按「受益人类型」
+拆解其资格与计算规则。重点不是复述条文，而是揭示
+「身份门槛」如何把照护者、间断就业者、非婚伴侣
+排除在给付之外。
+
+
+================================================================================
+   第一章  条文原文
+================================================================================
+
+【原文】
+(a) Old-age insurance benefitsEvery individual who—
+
+(1)
+
+ is a fully insured individual (as defined in section 414(a) of this title),
+
+(2)
+
+ has attained age 62, and
+
+(3)
+
+ has filed application for old-age insurance benefits or was entitled to disability insurance benefits for the month preceding the month in which he attained retirement age (as defined in section 416(l) of this title),
+
+shall be entitled to an old-age insurance benefit for each month, beginning with—
+
+(A)
+
+ in the case of an individual who has attained retirement age (as defined in section 416(l) of this title), the first month in which such individual meets the criteria specified in paragraphs (1), (2), and (3), or
+
+(B)
+
+ in the case of an individual who has attained age 62, but has not attained retirement age (as defined in section 416(l) of this title), the first month throughout which such individual meets the criteria specified in paragraphs (1) and (2) (if in that month he meets the criterion specified in paragraph (3)),
+
+and ending with the month preceding the month in which he dies. Except as provided in subsection (q) and subsection (w), such individual’s old-age insurance benefit for any month shall be equal to his primary insurance amount (as defined in section 415(a) of this title) for such month.
+
+(b) Wife’s insurance benefits
+
+(1) The wife (as defined in section 416(b) of this title) and every divorced wife (as defined in section 416(d) of this title) of an individual entitled to old-age or disability insurance benefits, if such wife or such divorced wife—
+
+(A)
+
+ has filed application for wife’s insurance benefits,
+
+(B)
+
+(i)
+
+ has attained age 62, or
+
+(ii)
+
+ in the case of a wife, has in her care (individually or jointly with such individual) at the time of filing such application a child entitled to a child’s insurance benefit on the basis of the wages and self-employment income of such individual,
+
+(C)
+
+ in the case of a divorced wife, is not married, and
+
+(D)
+
+ is not entitled to old-age or disability insurance benefits, or is entitled to old-age or disability insurance benefits based on a primary insurance amount which is less than one-half of the primary insurance amount of such individual,
+
+shall (subject to subsection (s)) be entitled to a wife’s insurance benefit for each month, beginning with—
+
+(i)
+
+ in the case of a wife or divorced wife (as so defined) of an individual entitled to old-age benefits, if such wife or divorced wife has attained retirement age (as defined in section 416(l) of this title), the first month in which she meets the criteria specified in subparagraphs (A), (B), (C), and (D), or
+
+(ii) in the case of a wife or divorced wife (as so defined) of—
+
+(I)
+
+ an individual entitled to old-age insurance benefits, if such wife or divorced wife has not attained retirement age (as defined in section 416(l) of this title), or
+
+(II)
+
+ an individual entitled to disability insurance benefits,
+
+the first month throughout which she is such a wife or divorced wife and meets the criteria specified in subparagraphs (B), (C), and (D) (if in such month she meets the criterion specified in subparagraph (A)),
+
+whichever is earlier, and ending with the month preceding the month in which any of the following occurs—
+
+(E)
+
+ she dies,
+
+(F)
+
+ such individual dies,
+
+(G)
+
+ in the case of a wife, they are divorced and either (i) she has not attained age 62, or (ii) she has attained age 62 but has not been married to such individual for a period of 10 years immediately before the date the divorce became effective,
+
+(H)
+
+ in the case of a divorced wife, she marries a person other than such individual,
+
+(I)
+
+ in the case of a wife who has not attained age 62, no child of such individual is entitled to a child’s insurance benefit,
+
+(J)
+
+ she becomes entitled to an old-age or disability insurance benefit based on a primary insurance amount which is equal to or exceeds one-half of the primary insurance amount of such individual, or
+
+(K)
+
+ such individual is not entitled to disability insurance benefits and is not entitled to old-age insurance benefits.
+
+(2)
+
+ Except as provided in subsection (q), such wife’s insurance benefit for each month shall be equal to one-half of the primary insurance amount of her husband (or, in the case of a divorced wife, her former husband) for such month.
+
+(3) In the case of any divorced wife who marries—
+
+(A)
+
+ an individual entitled to benefits under subsection (c), (f), (g), or (h) of this section, or
+
+(B)
+
+ an individual who has attained the age of 18 and is entitled to benefits under subsection (d),
+
+such divorced wife’s entitlement to benefits under this subsection shall, notwithstanding the provisions of paragraph (1) (but subject to subsection (s)), not be terminated by reason of such marriage.
+
+(4)
+
+(A) Notwithstanding the preceding provisions of this subsection, except as provided in subparagraph (B), the divorced wife of an individual who is not entitled to old-age or disability insurance benefits, but who has attained age 62 and is a fully insured individual (as defined in section 414 of this title), if such divorced wife—
+
+(i)
+
+ meets the requirements of subparagraphs (A) through (D) of paragraph (1), and
+
+(ii)
+
+ has been divorced from such insured individual for not less than 2 years,
+
+shall be entitled to a wife’s insurance benefit under this subsection for each month, in such amount, and beginning and ending with such months, as determined (under regulations of the Commissioner of Social Security) in the manner otherwise provided for wife’s insurance benefits under this subsection, as if such insured individual had become entitled to old-age insurance benefits on the date on which the divorced wife first meets the criteria for entitlement set forth in clauses (i) and (ii).
+
+(B)
+
+ A wife’s insurance benefit provided under this paragraph which has not otherwise terminated in accordance with subparagraph (E), (F), (H), or (J) of paragraph (1) shall terminate with the month preceding the first month in which the insured individual is no longer a fully insured individual.
+
+(c) Husband’s insurance benefits
+
+(1) The husband (as defined in section 416(f) of this title) and every divorced husband (as defined in section 416(d) of this title) of an individual entitled to old-age or disability insurance benefits, if such husband or such divorced husband—
+
+(A)
+
+ has filed application for husband’s insurance benefits,
+
+(B)
+
+(i)
+
+ has attained age 62, or
+
+(ii)
+
+ in the case of a husband, has in his care (individually or jointly with such individual) at the time of filing such application a child entitled to a child’s insurance benefit on the basis of the wages and self-employment income of such individual,
+
+(C)
+
+ in the case of a divorced husband, is not married, and
+
+(D)
+
+ is not entitled to old-age or disability insurance benefits, or is entitled to old-age or disability insurance benefits based on a primary insurance amount which is less than one-half of the primary insurance amount of such individual,
+
+shall (subject to subsection (s)) be entitled to a husband’s insurance benefit for each month, beginning with—
+
+(i)
+
+ in the case of a husband or divorced husband (as so defined) of an individual who is entitled to an old-age insurance benefit, if such husband or divorced husband has attained retirement age (as defined in section 416(l) of this title), the first month in which he meets the criteria specified in subparagraphs (A), (B), (C), and (D), or
+
+(ii) in the case of a husband or divorced husband (as so defined) of—
+
+(I)
+
+ an individual entitled to old-age insurance benefits, if such husband or divorced husband has not attained retirement age (as defined in section 416(l) of this title), or
+
+(II)
+
+ an individual entitled to disability insurance benefits,
+
+the first month throughout which he is such a husband or divorced husband and meets the criteria specified in subparagraphs (B), (C), and (D) (if in such month he meets the criterion specified in subparagraph (A)),
+
+whichever is earlier, and ending with the month preceding the month in which any of the following occurs:
+
+(E)
+
+ he dies,
+
+(F)
+
+ such individual dies,
+
+(G)
+
+ in the case of a husband, they are divorced and either (i) he has not attained age 62, or (ii) he has attained age 62 but has not been married to such individual for a period of 10 years immediately before the divorce became effective,
+
+(H)
+
+ in the case of a divorced husband, he marries a person other than such individual,
+
+(I)
+
+ in the case of a husband who has not attained age 62, no child of such individual is entitled to a child’s insurance benefit,
+
+(J)
+
+ he becomes entitled to an old-age or disability insurance benefit based on a primary insurance amount which is equal to or exceeds one-half of the primary insurance amount of such individual, or
+
+(K)
+
+ such individual is not entitled to disability insurance benefits and is not entitled to old-age insurance benefits.
+
+(2)
+
+ Except as provided in subsection (q), such husband’s insurance benefit for each month shall be equal to one-half of the primary insurance amount of his wife (or, in the case of a divorced husband, his former wife) for such month.
+
+(3) In the case of any divorced husband who marries—
+
+(A)
+
+ an individual entitled to benefits under subsection (b), (e), (g), or (h) of this section, or
+
+(B)
+
+ an individual who has attained the age of 18 and is entitled to benefits under subsection (d), by reason of paragraph (1)(B)(ii) thereof,
+
+such divorced husband’s entitlement to benefits under this subsection, notwithstanding the provisions of paragraph (1) (but subject to subsection (s)), shall not be terminated by reason of such marriage.
+
+(4)
+
+(A) Notwithstanding the preceding provisions of this subsection, except as provided in subparagraph (B), the divorced husband of an individual who is not entitled to old-age or disability insurance benefits, but who has attained age 62 and is a fully insured individual (as defined in section 414 of this title), if such divorced husband—
+
+(i)
+
+ meets the requirements of subparagraphs (A) through (D) of paragraph (1), and
+
+(ii)
+
+ has been divorced from such insured individual for not less than 2 years,
+
+shall be entitled to a husband’s insurance benefit under this subsection for each month, in such amount, and beginning and ending with such months, as determined (under regulations of the Commissioner of Social Security) in the manner otherwise provided for husband’s insurance benefits under this subsection, as if such insured individual had become entitled to old-age insurance benefits on the date on which the divorced husband first meets the criteria for entitlement set forth in clauses (i) and (ii).
+
+(B)
+
+ A husband’s insurance benefit provided under this paragraph which has not otherwise terminated in accordance with subparagraph (E), (F), (H), or (J) of paragraph (1) shall terminate with the month preceding the first month in which the insured individual is no longer a fully insured individual.
+
+(d) Child’s insurance benefits
+
+(1) Every child (as defined in section 416(e) of this title) of an individual entitled to old-age or disability insurance benefits, or of an individual who dies a fully or currently insured individual, if such child—
+
+(A)
+
+ has filed application for child’s insurance benefits,
+
+(B)
+
+ at the time such application was filed was unmarried and (i) either had not attained the age of 18 or was a full-time elementary or secondary school student and had not attained the age of 19, or (ii) is under a disability (as defined in section 423(d) of this title) which began before he attained the age of 22, and
+
+(C) was dependent upon such individual—
+
+(i)
+
+ if such individual is living, at the time such application was filed,
+
+(ii)
+
+ if such individual has died, at the time of such death, or
+
+(iii)
+
+ if such individual had a period of disability which continued until he became entitled to old-age or disability insurance benefits, or (if he has died) until the month of his death, at the beginning of such period of disability or at the time he became entitled to such benefits,
+
+shall be entitled to a child’s insurance benefit for each month, beginning with—
+
+(i)
+
+ in the case of a child (as so defined) of such an individual who has died, the first month in which such child meets the criteria specified in subparagraphs (A), (B), and (C), or
+
+(ii)
+
+ in the case of a child (as so defined) of an individual entitled to an old-age insurance benefit or to a disability insurance benefit, the first month throughout which such child is a child (as so defined) and meets the criteria specified in subparagraphs (B) and (C) (if in such month he meets the criterion specified in subparagraph (A)),
+
+whichever is earlier, and ending with the month preceding whichever of the following first occurs—
+
+(D)
+
+ the month in which such child dies, or marries,
+
+(E)
+
+ the month in which such child attains the age of 18, but only if he (i) is not under a disability (as so defined) at the time he attains such age, and (ii) is not a full-time elementary or secondary school student during any part of such month,
+
+(F) if such child was not under a disability (as so defined) at the time he attained the age of 18, the earlier of—
+
+(i)
+
+ the first month during no part of which he is a full-time elementary or secondary school student, or
+
+(ii)
+
+ the month in which he attains the age of 19,
+
+but only if he was not under a disability (as so defined) in such earlier month;
+
+(G) if such child was under a disability (as so defined) at the time he attained the age of 18 or if he was not under a disability (as so defined) at such time but was under a disability (as so defined) at or prior to the time he attained (or would attain) the age of 22—
+
+(i)
+
+ the termination month, subject to section 423(e) of this title (and for purposes of this subparagraph, the termination month for any individual shall be the third month following the month in which his disability ceases; except that, in the case of an individual who has a period of trial work which ends as determined by application of section 422(c)(4)(A) of this title, the termination month shall be the earlier of (I) the third month following the earliest month after the end of such period of trial work with respect to which such individual is determined to no longer be suffering from a disabling physical or mental impairment, or (II) the third month following the earliest month in which such individual engages or is determined able to engage in substantial gainful activity, but in no event earlier than the first month occurring after the 36 months following such period of trial work in which he engages or is determined able to engage in substantial gainful activity),
+
+or (if later) the earlier of—
+
+(ii)
+
+ the first month during no part of which he is a full-time elementary or secondary school student, or
+
+(iii)
+
+ the month in which he attains the age of 19,
+
+but only if he was not under a disability (as so defined) in such earlier month; or
+
+(H)
+
+ if the benefits under this subsection are based on the wages and self-employment income of a stepparent who is subsequently divorced from such child’s natural parent, the month after the month in which such divorce becomes final.
+
+Entitlement of any child to benefits under this subsection on the basis of the wages and self-employment income of an individual entitled to disability insurance benefits shall also end with the month before the first month for which such individual is not entitled to such benefits unless such individual is, for such later month, entitled to old-age insurance benefits or unless he dies in such month. No payment under this paragraph may be made to a child who would not meet the definition of disability in section 423(d) of this title except for paragraph (1)(B) thereof for any month in which he engages in substantial gainful activity.
+
+(2)
+
+ Such child’s insurance benefit for each month shall, if the individual on the basis of whose wages and self-employment income the child is entitled to such benefit has not died prior to the end of such month, be equal to one-half of the primary insurance amount of such individual for such month. Such child’s insurance benefit for each month shall, if such individual has died in or prior to such month, be equal to three-fourths of the primary insurance amount of such individual.
+
+(3) A child shall be deemed dependent upon his father or adopting father or his mother or adopting mother at the time specified in paragraph (1)(C) of this subsection unless, at such time, such individual was not living with or contributing to the support of such child and—
+
+(A)
+
+ such child is neither the legitimate nor adopted child of such individual, or
+
+(B)
+
+ such child has been adopted by some other individual.
+
+For purposes of this paragraph, a child deemed to be a child of a fully or currently insured individual pursuant to section 416(h)(2)(B) or section 416(h)(3) of this title shall be deemed to be the legitimate child of such individual.
+
+(4)
+
+ A child shall be deemed dependent upon his stepfather or stepmother at the time specified in paragraph (1)(C) of this subsection if, at such time, the child was receiving at least one-half of his support from such stepfather or stepmother.
+
+(5) In the case of a child who has attained the age of eighteen and who marries—
+
+(A)
+
+ an individual entitled to benefits under subsection (a), (b), (c), (e), (f), (g), or (h) of this section or under section 423(a) of this title, or
+
+(B)
+
+ another individual who has attained the age of eighteen and is entitled to benefits under this subsection,
+
+such child’s entitlement to benefits under this subsection shall, notwithstanding the provisions of paragraph (1) but subject to subsection (s), not be terminated by reason of such marriage.
+
+(6) A child whose entitlement to child’s insurance benefits on the basis of the wages and self-employment income of an insured individual terminated with the month preceding the month in which such child attained the age of 18, or with a subsequent month, may again become entitled to such benefits (provided no event specified in paragraph (1)(D) has occurred) beginning with the first month thereafter in which he—
+
+(A)
+
+(i)
+
+ is a full-time elementary or secondary school student and has not attained the age of 19, or (ii) is under a disability (as defined in section 423(d) of this title) and has not attained the age of 22, or
+
+(B)
+
+ is under a disability (as so defined) which began (i) before the close of the 84th month following the month in which his most recent entitlement to child’s insurance benefits terminated because he ceased to be under such disability, or (ii) after the close of the 84th month following the month in which his most recent entitlement to child’s insurance benefits terminated because he ceased to be under such disability due to performance of substantial gainful activity,
+
+but only if he has filed application for such reentitlement. Such reentitlement shall end with the month preceding whichever of the following first occurs:
+
+(C)
+
+ the first month in which an event specified in paragraph (1)(D) occurs;
+
+(D)
+
+ the earlier of (i) the first month during no part of which he is a full-time elementary or secondary school student or (ii) the month in which he attains the age of 19, but only if he is not under a disability (as so defined) in such earlier month; or
+
+(E) if he was under a disability (as so defined), the termination month (as defined in paragraph (1)(G)(i)), subject to section 423(e) of this title, or (if later) the earlier of—
+
+(i)
+
+ the first month during no part of which he is a full-time elementary or secondary school student, or
+
+(ii)
+
+ the month in which he attains the age of 19.
+
+(7) For the purposes of this subsection—
+
+(A)
+
+ A “full-time elementary or secondary school student” is an individual who is in full-time attendance as a student at an elementary or secondary school, as determined by the Commissioner of Social Security (in accordance with regulations prescribed by the Commissioner) in the light of the standards and practices of the schools involved, except that no individual shall be considered a “full-time elementary or secondary school student” if he is paid by his employer while attending an elementary or secondary school at the request, or pursuant to a requirement, of his employer. An individual shall not be considered a “full-time elementary or secondary school student” for the purpose of this section while that individual is confined in a jail, prison, or other penal institution or correctional facility, pursuant to his conviction of an offense (committed after the effective date of this sentence [1] ) which constituted a felony under applicable law. An individual who is determined to be a full-time elementary or secondary school student shall be deemed to be such a student throughout the month with respect to which such determination is made.
+
+(B)
+
+ Except to the extent provided in such regulations, an individual shall be deemed to be a full-time elementary or secondary school student during any period of nonattendance at an elementary or secondary school at which he has been in full-time attendance if (i) such period is 4 calendar months or less, and (ii) he shows to the satisfaction of the Commissioner of Social Security that he intends to continue to be in full-time attendance at an elementary or secondary school immediately following such period. An individual who does not meet the requirement of clause (ii) with respect to such period of nonattendance shall be deemed to have met such requirement (as of the beginning of such period) if he is in full-time attendance at an elementary or secondary school immediately following such period.
+
+(C)
+
+(i)
+
+ An “elementary or secondary school” is a school which provides elementary or secondary education, respectively, as determined under the law of the State or other jurisdiction in which it is located.
+
+(ii)
+
+ For the purpose of determining whether a child is a “full-time elementary or secondary school student” or “intends to continue to be in full-time attendance at an elementary or secondary school”, within the meaning of this subsection, there shall be disregarded any education provided, or to be provided, beyond grade 12.
+
+(D)
+
+ A child who attains age 19 at a time when he is a full-time elementary or secondary school student (as defined in subparagraph (A) of this paragraph and without application of subparagraph (B) of such paragraph) but has not (at such time) completed the requirements for, or received, a diploma or equivalent certificate from a secondary school (as defined in subparagraph (C)(i)) shall be deemed (for purposes of determining whether his entitlement to benefits under this subsection has terminated under paragraph (1)(F) and for purposes of determining his initial entitlement to such benefits under clause (i) of paragraph (1)(B)) not to have attained such age until the first day of the first month following the end of the quarter or semester in which he is enrolled at such time (or, if the elementary or secondary school (as defined in this paragraph) in which he is enrolled is not operated on a quarter or semester system, until the first day of the first month following the completion of the course in which he is so enrolled or until the first day of the third month beginning after such time, whichever first occurs).
+
+(8) In the case of—
+
+(A)
+
+ an individual entitled to old-age insurance benefits (other than an individual referred to in subparagraph (B)), or
+
+(B)
+
+ an individual entitled to disability insurance benefits, or an individual entitled to old-age insurance benefits who was entitled to disability insurance benefits for the month preceding the first month for which he was entitled to old-age insurance benefits,
+
+a child of such individual adopted after such individual became entitled to such old-age or disability insurance benefits shall be deemed not to meet the requirements of clause (i) or (iii) of paragraph (1)(C) unless such child—
+
+(C)
+
+ is the natural child or stepchild of such individual (including such a child who was legally adopted by such individual), or
+
+(D)
+
+(i)
+
+ was legally adopted by such individual in an adoption decreed by a court of competent jurisdiction within the United States, and
+
+(ii)
+
+ in the case of a child who attained the age of 18 prior to the commencement of proceedings for adoption, the child was living with or receiving at least one-half of the child’s support from such individual for the year immediately preceding the month in which the adoption is decreed.
+
+(9)
+
+(A)
+
+ A child who is a child of an individual under clause (3) of the first sentence of section 416(e) of this title and is not a child of such individual under clause (1) or (2) of such first sentence shall be deemed not to be dependent on such individual at the time specified in subparagraph (1)(C) of this subsection unless (i) such child was living with such individual in the United States and receiving at least one-half of his support from such individual (I) for the year immediately before the month in which such individual became entitled to old-age insurance benefits or disability insurance benefits or died, or (II) if such individual had a period of disability which continued until he had become entitled to old-age insurance benefits, or disability insurance benefits, or died, for the year immediately before the month in which such period of disability began, and (ii) the period during which such child was living with such individual began before the child attained age 18.
+
+(B)
+
+ In the case of a child who was born in the one-year period during which such child must have been living with and receiving at least one-half of his support from such individual, such child shall be deemed to meet such requirements for such period if, as of the close of such period, such child has lived with such individual in the United States and received at least one-half of his support from such individual for substantially all of the period which begins on the date of such child’s birth.
+
+(10) For purposes of paragraph (1)(H)—
+
+(A)
+
+ each stepparent shall notify the Commissioner of Social Security of any divorce upon such divorce becoming final; and
+
+(B)
+
+ the Commissioner shall annually notify any stepparent of the rule for termination described in paragraph (1)(H) and of the requirement described in subparagraph (A).
+
+(e) Widow’s insurance benefits
+
+(1) The widow (as defined in section 416(c) of this title) and every surviving divorced wife (as defined in section 416(d) of this title) of an individual who died a fully insured individual, if such widow or such surviving divorced wife—
+
+(A)
+
+ is not married,
+
+(B)
+
+(i)
+
+ has attained age 60, or (ii) has attained age 50 but has not attained age 60 and is under a disability (as defined in section 423(d) of this title) which began before the end of the period specified in paragraph (4),
+
+(C)
+
+(i)
+
+ has filed application for widow’s insurance benefits,
+
+(ii) was entitled to wife’s insurance benefits, on the basis of the wages and self-employment income of such individual, for the month preceding the month in which such individual died, and—
+
+(I)
+
+ has attained retirement age (as defined in section 416(l) of this title),
+
+(II)
+
+ is not entitled to benefits under subsection (a) or section 423 of this title, or
+
+(III)
+
+ has in effect a certificate (described in paragraph (8)) filed by her with the Commissioner of Social Security, in accordance with regulations prescribed by the Commissioner of Social Security, in which she elects to receive widow’s insurance benefits (subject to reduction as provided in subsection (q)), or
+
+(iii)
+
+ was entitled, on the basis of such wages and self-employment income, to mother’s insurance benefits for the month preceding the month in which she attained retirement age (as defined in section 416(l) of this title), and
+
+(D)
+
+ is not entitled to old-age insurance benefits or is entitled to old-age insurance benefits each of which is less than the primary insurance amount (as determined after application of subparagraphs (B) and (C) of paragraph (2)) of such deceased individual,
+
+shall be entitled to a widow’s insurance benefit for each month, beginning with—
+
+(E)
+
+ if she satisfies subparagraph (B) by reason of clause (i) thereof, the first month in which she becomes so entitled to such insurance benefits, or
+
+(F) if she satisfies subparagraph (B) by reason of clause (ii) thereof—
+
+(i)
+
+ the first month after her waiting period (as defined in paragraph (5)) in which she becomes so entitled to such insurance benefits, or
+
+(ii)
+
+ the first month during all of which she is under a disability and in which she becomes so entitled to such insurance benefits, but only if she was previously entitled to insurance benefits under this subsection on the basis of being under a disability and such first month occurs (I) in the period specified in paragraph (4) and (II) after the month in which a previous entitlement to such benefits on such basis terminated,
+
+and ending with the month preceding the first month in which any of the following occurs: she remarries, dies, becomes entitled to an old-age insurance benefit equal to or exceeding the primary insurance amount (as determined after application of subparagraphs (B) and (C) of paragraph (2)) of such deceased individual, or, if she became entitled to such benefits before she attained age 60, subject to section 423(e) of this title, the termination month (unless she attains retirement age (as defined in section 416(l) of this title) on or before the last day of such termination month). For purposes of the preceding sentence, the termination month for any individual shall be the third month following the month in which her disability ceases; except that, in the case of an individual who has a period of trial work which ends as determined by application of section 422(c)(4)(A) of this title, the termination month shall be the earlier of (I) the third month following the earliest month after the end of such period of trial work with respect to which such individual is determined to no longer be suffering from a disabling physical or mental impairment, or (II) the third month following the earliest month in which such individual engages or is determined able to engage in substantial gainful activity, but in no event earlier than the first month occurring after the 36 months following such period of trial work in which she engages or is determined able to engage in substantial gainful activity.
+
+(2)
+
+(A)
+
+ Except as provided in subsection (q) and subparagraph (D) of this paragraph, such widow’s insurance benefit for each month shall be equal to the primary insurance amount (as determined for purposes of this subsection after application of subparagraphs (B) and (C)) of such deceased individual.
+
+(B)
+
+(i) For purposes of this subsection, in any case in which such deceased individual dies before attaining age 62 and section 415(a)(1) of this title (as in effect after December 1978) is applicable in determining such individual’s primary insurance amount—
+
+(I)
+
+ such primary insurance amount shall be determined under the formula set forth in section 415(a)(1)(B)(i) and (ii) of this title which is applicable to individuals who initially become eligible for old-age insurance benefits in the second year after the year specified in clause (ii),
+
+(II)
+
+ the year specified in clause (ii) shall be substituted for the second calendar year specified in section 415(b)(3)(A)(ii)(I) of this title, and
+
+(III)
+
+ such primary insurance amount shall be increased under section 415(i) of this title as if it were the primary insurance amount referred to in section 415(i)(2)(A)(ii)(II) of this title, except that it shall be increased only for years beginning after the first year after the year specified in clause (ii).
+
+(ii) The year specified in this clause is the earlier of—
+
+(I)
+
+ the year in which the deceased individual attained age 60, or would have attained age 60 had he lived to that age, or
+
+(II)
+
+ the second year preceding the year in which the widow or surviving divorced wife first meets the requirements of paragraph (1)(B) or the second year preceding the year in which the deceased individual died, whichever is later.
+
+(iii)
+
+ This subparagraph shall apply with respect to any benefit under this subsection only to the extent its application does not result in a primary insurance amount for purposes of this subsection which is less than the primary insurance amount otherwise determined for such deceased individual under section 415 of this title.
+
+(C)
+
+ If such deceased individual was (or upon application would have been) entitled to an old-age insurance benefit which was increased (or subject to being increased) on account of delayed retirement under the provisions of subsection (w), then, for purposes of this subsection, such individual’s primary insurance amount, if less than the old-age insurance benefit (increased, where applicable, under paragraph (5) or (6) of section 415(f) of this title and under section 415(i) of this title as if such individual were still alive in the case of an individual who has died) which he was receiving (or would upon application have received) for the month prior to the month in which he died, shall be deemed to be equal to such old-age insurance benefit, and (notwithstanding the provisions of paragraph (3) of such subsection (w)) the number of increment months shall include any month in the months of the calendar year in which he died, prior to the month in which he died, which satisfy the conditions in paragraph (2) of such subsection (w).
+
+(D) If the deceased individual (on the basis of whose wages and self-employment income a widow or surviving divorced wife is entitled to widow’s insurance benefits under this subsection) was, at any time, entitled to an old-age insurance benefit which was reduced by reason of the application of subsection (q), the widow’s insurance benefit of such widow or surviving divorced wife for any month shall, if the amount of the widow’s insurance benefit of such widow or surviving divorced wife (as determined under subparagraph (A) and after application of subsection (q)) is greater than—
+
+(i)
+
+ the amount of the old-age insurance benefit to which such deceased individual would have been entitled (after application of subsection (q)) for such month if such individual were still living and paragraph (5) or (6) of section 415(f) of this title were applied, where applicable, and
+
+(ii)
+
+ 82½ percent of the primary insurance amount (as determined without regard to subparagraph (C)) of such deceased individual,
+
+be reduced to the amount referred to in clause (i), or (if greater) the amount referred to in clause (ii).
+
+(3) For purposes of paragraph (1), if—
+
+(A)
+
+ a widow or surviving divorced wife marries after attaining age 60 (or after attaining age 50 if she was entitled before such marriage occurred to benefits based on disability under this subsection), or
+
+(B)
+
+ a disabled widow or disabled surviving divorced wife described in paragraph (1)(B)(ii) marries after attaining age 50,
+
+such marriage shall be deemed not to have occurred.
+
+(4) The period referred to in paragraph (1)(B)(ii), in the case of any widow or surviving divorced wife, is the period beginning with whichever of the following is the latest:
+
+(A)
+
+ the month in which occurred the death of the fully insured individual referred to in paragraph (1) on whose wages and self-employment income her benefits are or would be based, or
+
+(B)
+
+ the last month for which she was entitled to mother’s insurance benefits on the basis of the wages and self-employment income of such individual, or
+
+(C)
+
+ the month in which a previous entitlement to widow’s insurance benefits on the basis of such wages and self-employment income terminated because her disability had ceased,
+
+and ending with the month before the month in which she attains age 60, or, if earlier, with the close of the eighty-fourth month following the month with which such period began.
+
+(5)
+
+(A) The waiting period referred to in paragraph (1)(F), in the case of any widow or surviving divorced wife, is the earliest period of five consecutive calendar months—
+
+(i)
+
+ throughout which she has been under a disability, and
+
+(ii)
+
+ which begins not earlier than with whichever of the following is the later: (I) the first day of the seventeenth month before the month in which her application is filed, or (II) the first day of the fifth month before the month in which the period specified in paragraph (4) begins.
+
+(B)
+
+ For purposes of paragraph (1)(F)(i), each month in the period commencing with the first month for which such widow or surviving divorced wife is first eligible for supplemental security income benefits under subchapter XVI, or State supplementary payments of the type referred to in section 1382e(a) of this title (or payments of the type described in section 212(a) of Public Law 93–66) which are paid by the Commissioner of Social Security under an agreement referred to in section 1382e(a) of this title (or in section 212(b) of Public Law 93–66), shall be included as one of the months of such waiting period for which the requirements of subparagraph (A) have been met.
+
+(6)
+
+ In the case of an individual entitled to monthly insurance benefits payable under this section for any month prior to January 1973 whose benefits were not redetermined under section 102(g) of the Social Security Amendments of 1972, such benefits shall not be redetermined pursuant to such section, but shall be increased pursuant to any general benefit increase (as defined in section 415(i)(3) of this title) or any increase in benefits made under or pursuant to section 415(i) of this title, including for this purpose the increase provided effective for March 1974, as though such redetermination had been made.
+
+(7) Any certificate filed pursuant to paragraph (1)(C)(ii)(III) shall be effective for purposes of this subsection—
+
+(A)
+
+ for the month in which it is filed and for any month thereafter, and
+
+(B)
+
+ for months, in the period designated by the individual filing such certificate, of one or more consecutive months (not exceeding 12) immediately preceding the month in which such certificate is filed;
+
+except that such certificate shall not be effective for any month before the month in which she attains age 62.
+
+(8)
+
+ An individual shall be deemed to be under a disability for purposes of paragraph (1)(B)(ii) if such individual is eligible for supplemental security income benefits under subchapter XVI, or State supplementary payments of the type referred to in section 1382e(a) of this title (or payments of the type described in section 212(a) of Public Law 93–66) which are paid by the Commissioner of Social Security under an agreement referred to in section 1382e(a) of this title (or in section 212(b) of Public Law 93–66), for the month for which all requirements of paragraph (1) for entitlement to benefits under this subsection (other than being under a disability) are met.
+
+(f) Widower’s insurance benefits
+
+(1) The widower (as defined in section 416(g) of this title) and every surviving divorced husband (as defined in section 416(d) of this title) of an individual who died a fully insured individual, if such widower or such surviving divorced husband—
+
+(A)
+
+ is not married,
+
+(B)
+
+(i)
+
+ has attained age 60, or (ii) has attained age 50 but has not attained age 60 and is under a disability (as defined in section 423(d) of the title) which began before the end of the period specified in paragraph (4),
+
+(C)
+
+(i)
+
+ has filed application for widower’s insurance benefits,
+
+(ii) was entitled to husband’s insurance benefits, on the basis of the wages and self-employment income of such individual, for the month preceding the month in which such individual died, and—
+
+(I)
+
+ has attained retirement age (as defined in section 416(l) of this title),
+
+(II)
+
+ is not entitled to benefits under subsection (a) or section 423 of this title, or
+
+(III)
+
+ has in effect a certificate (described in paragraph (8)) filed by him with the Commissioner of Social Security, in accordance with regulations prescribed by the Commissioner of Social Security, in which he elects to receive widower’s insurance benefits (subject to reduction as provided in subsection (q)), or
+
+(iii)
+
+ was entitled, on the basis of such wages and self-employment income, to father’s insurance benefits for the month preceding the month in which he attained retirement age (as defined in section 416(l) of this title), and
+
+(D)
+
+ is not entitled to old-age insurance benefits, or is entitled to old-age insurance benefits each of which is less than the primary insurance amount (as determined after application of subparagraphs (B) and (C) of paragraph (3)) of such deceased individual,
+
+shall be entitled to a widower’s insurance benefit for each month, beginning with—
+
+(E)
+
+ if he satisfies subparagraph (B) by reason of clause (i) thereof, the first month in which he becomes so entitled to such insurance benefits, or
+
+(F) if he satisfies subparagraph (B) by reason of clause (ii) thereof—
+
+(i)
+
+ the first month after his waiting period (as defined in paragraph (5)) in which he becomes so entitled to such insurance benefits, or
+
+(ii)
+
+ the first month during all of which he is under a disability and in which he becomes so entitled to such insurance benefits, but only if he was previously entitled to insurance benefits under this subsection on the basis of being under a disability and such first month occurs (I) in the period specified in paragraph (4) and (II) after the month in which a previous entitlement to such benefits on such basis terminated,
+
+and ending with the month preceding the first month in which any of the following occurs: he remarries, dies, or becomes entitled to an old-age insurance benefit equal to or exceeding the primary insurance amount (as determined after application of subparagraphs (B) and (C) of paragraph (3)) 1 of such deceased individual, or, if he became entitled to such benefits before he attained age 60, subject to section 423(e) of this title, the termination month (unless he attains retirement age (as defined in section 416(l) of this title) on or before the last day of such termination month). For purposes of the preceding sentence, the termination month for any individual shall be the third month following the month in which his disability ceases; except that, in the case of an individual who has a period of trial work which ends as determined by application of section 422(c)(4)(A) of this title, the termination month shall be the earlier of (I) the third month following the earliest month after the end of such period of trial work with respect to which such individual is determined to no longer be suffering from a disabling physical or mental impairment, or (II) the third month following the earliest month in which such individual engages or is determined able to engage in substantial gainful activity, but in no event earlier than the first month occurring after the 36 months following such period of trial work in which he engages or is determined able to engage in substantial gainful activity.
+
+(2)
+
+(A)
+
+ Except as provided in subsection (q), [2] and subparagraph (D) of this paragraph, such widower’s insurance benefit for each month shall be equal to the primary insurance amount (as determined for purposes of this subsection after application of subparagraphs (B) and (C)) of such deceased individual.
+
+(B)
+
+(i) For purposes of this subsection, in any case in which such deceased individual dies before attaining age 62 and section 415(a)(1) of this title (as in effect after December 1978) is applicable in determining such individual’s primary insurance amount—
+
+(I)
+
+ such primary insurance amount shall be determined under the formula set forth in section 415(a)(1)(B)(i) and (ii) of this title which is applicable to individuals who initially become eligible for old-age insurance benefits in the second year after the year specified in clause (ii),
+
+(II)
+
+ the year specified in clause (ii) shall be substituted for the second calendar year specified in section 415(b)(3)(A)(ii)(I) of this title, and
+
+(III)
+
+ such primary insurance amount shall be increased under section 415(i) of this title as if it were the primary insurance amount referred to in section 415(i)(2)(A)(ii)(II) of this title, except that it shall be increased only for years beginning after the first year after the year specified in clause (ii).
+
+(ii) The year specified in this clause is the earlier of—
+
+(I)
+
+ the year in which the deceased individual attained age 60, or would have attained age 60 had she lived to that age, or
+
+(II)
+
+ the second year preceding the year in which the widower or surviving divorced husband first meets the requirements of paragraph (1)(B) or the second year preceding the year in which the deceased individual died, whichever is later.
+
+(iii)
+
+ This subparagraph shall apply with respect to any benefit under this subsection only to the extent its application does not result in a primary insurance amount for purposes of this subsection which is less than the primary insurance amount otherwise determined for such deceased individual under section 415 of this title.
+
+(C)
+
+ If such deceased individual was (or upon application would have been) entitled to an old-age insurance benefit which was increased (or subject to being increased) on account of delayed retirement under the provisions of subsection (w), then, for purposes of this subsection, such individual’s primary insurance amount, if less than the old-age insurance benefit (increased, where applicable, under paragraph (5) or (6) of section 415(f) of this title and under section 415(i) of this title as if such individual were still alive in the case of an individual who has died) which she was receiving (or would upon application have received) for the month prior to the month in which she died, shall be deemed to be equal to such old-age insurance benefit, and (notwithstanding the provisions of paragraph (3) of such subsection (w)) the number of increment months shall include any month in the months of the calendar year in which she died, prior to the month in which she died, which satisfy the conditions in paragraph (2) of such subsection (w).
+
