@@ -1,8 +1,8 @@
-﻿{
-    "source":  "final.txt",
-    "totalChars":  2026452,
-    "totalBytes":  2667788,
-    "partCount":  34,
+{
+    "source":  "final3.txt",
+    "totalChars":  2036870,
+    "totalBytes":  2716689,
+    "partCount":  35,
     "parts":  [
                   {
                       "name":  "part001.txt",
@@ -171,8 +171,13 @@
                   },
                   {
                       "name":  "part034.txt",
-                      "bytes":  34209,
-                      "md5":  "B60CC0EE496D716ADE80F0AB5282764E"
+                      "bytes":  79963,
+                      "md5":  "B416E59AFD3513EA06D971A9F2C892ED"
+                  },
+                  {
+                      "name":  "part035.txt",
+                      "bytes":  3147,
+                      "md5":  "CD965F5267DCE25D886E517A6CF09B0C"
                   }
               ]
 }
