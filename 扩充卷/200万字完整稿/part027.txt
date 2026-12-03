@@ -1,0 +1,1450 @@
+   第二章  加班费与「白领豁免」
+   §§ 207、213
+================================================================================
+
+【原文：§ 207 加班费】
+§ 201. Short title
+
+§ 202. Congressional finding and declaration of policy
+
+§ 203. Definitions
+
+§ 204. Administration
+
+§ 205. Repealed. Pub. L. 110–28, title VIII, § 8103(c)(1)(A), May 25, 2007, 121 Stat. 189
+
+§ 206. Minimum wage
+
+§ 207. Maximum hours
+
+§ 208. Repealed. Pub. L. 110–28, title VIII, § 8103(c)(1)(A), May 25, 2007, 121 Stat. 189
+
+§ 209. Attendance of witnesses
+
+§ 210. Court review of wage orders in Puerto Rico and the Virgin Islands
+
+§ 211. Collection of data
+
+§ 212. Child labor provisions
+
+§ 213. Exemptions
+
+§ 214. Employment under special certificates
+
+§ 215. Prohibited acts; prima facie evidence
+
+§ 216. Penalties
+
+§ 216a. Repealed. Oct. 26, 1949, ch. 736, § 16(f), 63 Stat. 920
+
+§ 216b. Liability for overtime work performed prior to July 20, 1949
+
+§ 217. Injunction proceedings
+
+§ 218. Relation to other laws
+
+§ 218a. Repealed. Pub. L. 114–74, title VI, § 604, Nov. 2, 2015, 129 Stat. 599
+
+§ 218b. Notice to employees
+
+§ 218c. Protections for employees
+
+§ 218d. Breastfeeding accommodations in the workplace
+
+§ 219. Separability
+
+【中文全译（节译）】
+
+§ 207（最长工时与加班）
+  （a）一般规则
+    雇主不得要求雇员在「工作周」内工作超过
+    40 小时，除非支付不低于「正常工资率」
+    1.5 倍的加班费。
+  （b）特殊行业
+    条文对医院、护理机构、消防、执法等，
+    规定了「14 天周期」等特殊规则。
+  （c）「工作周」的定义
+    通常为连续 7 天、168 小时。
+  （d）「正常工资率」的计算
+    包括基本工资、某些奖金、某些补贴，
+    但不包括「 discretionary bonuses」等。
+
+【原文：§ 213 豁免】
+§ 219. Separability
+
+【中文全译（节译）】
+
+§ 213（豁免）
+  （a）最低工资与加班费的豁免
+    下列雇员豁免于 § 206 与 § 207：
+      （1）「白领豁免」：executive、administrative、
+           professional 雇员，包括某些计算机
+           专业人员、外部销售员；
+      （2）某些农业工人；
+      （3）某些家政工人；
+      （4）某些季节性娱乐业雇员；
+      （5）某些渔船船员；
+      （6）某些小企业雇员；
+      ……
+  （b）「白领豁免」的条件
+    豁免须同时满足「工资测试」（salary basis）
+    与「职责测试」（duties test）。工资测试要求
+    雇员按「固定薪金」支付，且不低于一定金额
+    （现行约 $684/周）；职责测试要求雇员的
+    主要职责属于「管理」「行政」「专业」。
+  （c）「计算机专业人员」的豁免
+    对某些计算机系统分析师、程序员、软件
+    工程师，适用特殊规则。
+  （d）「外部销售员」的豁免
+    对主要在户外、从事销售的人员，适用豁免。
+
+【逐款分析】
+
+1. 「白领豁免」的「工资测试」
+   工资测试要求雇员按「固定薪金」支付，且不低于
+   一定金额。对低薪主管、助理，雇主可能通过
+   「名义上的管理职责」与「固定薪金」来主张豁免，
+   从而不支付加班费。
+
+2. 「职责测试」的模糊
+   职责测试要求「主要职责」属于「管理」「行政」
+   「专业」。但「主要」的定义、职责的边界，
+   在实践中存在争议。雇主可能通过「职位描述」
+   与「头衔」来主张豁免，即使实际工作主要是
+   体力劳动。
+
+3. 「助理经理」的陷阱
+   零售、餐饮业的「助理经理」（assistant manager）
+   常被归类为「豁免」，但实际工作可能包括
+   收银、理货、清洁等体力劳动。若被错误分类，
+   雇员可能失去加班费。
+
+4. 「独立承包商」的分类
+   雇主可能把雇员归类为「独立承包商」，从而
+   规避最低工资、加班费、FICA。零工经济平台
+   常采用这一模式。
+
+【压榨机制】
+
+  机制一：豁免的「头衔化」。
+    雇主通过「头衔」（经理、主管、专员）与
+    「固定薪金」，把低薪雇员归类为「豁免」，
+    从而不支付加班费。
+
+  机制二：职责的「混合化」。
+    豁免雇员可能同时从事管理与体力劳动。
+    若「主要职责」被认定为管理，则全部工时
+    都可能豁免加班费，即使大部分时间在做
+    体力劳动。
+
+  机制三：独立承包商的「分类规避」。
+    把雇员归类为「独立承包商」，可以规避
+    最低工资、加班费、FICA、工伤保险。
+    这是「分类」带来的系统性规避。
+
+  机制四：执法资源不足。
+    DOL 的工资与工时司（WHD）资源有限，
+    大量违规未被发现。低收入工人往往不敢
+    投诉，害怕报复。
+
+【判例与实证】
+
+  · 关于「白领豁免」的判例，涉及「工资测试」
+    与「职责测试」的适用（待核实）。
+  · 关于「独立承包商」的分类，各州与联邦
+    机构采用不同测试（待核实）。
+  · 公开数据：EPI 估计，每年因工资盗窃
+    （包括最低工资、加班费违规）导致的
+    损失达数十亿美元（估计）。
+
+【改革建议】
+
+  1. 提高「白领豁免」的工资门槛，确保只有
+     真正的高薪管理/专业人员被豁免。
+  2. 明确「职责测试」，要求「主要职责」必须
+     是管理/专业，且体力劳动不得超过一定比例。
+  3. 采用「 ABC 测试」或更严格的「独立承包商」
+     认定标准，减少分类规避。
+  4. 加强 WHD 的执法资源，建立「行业专项
+     检查」。
+  5. 保护投诉人免受报复，建立「工资盗窃」
+     的刑事责任。
+
+
+================================================================================
+   卷十九  Title 20 — EDUCATION（教育）
+   学生贷款、Pell 补助与「教育作为债务」
+================================================================================
+
+【本卷导论】
+
+美国的高等教育财政，在过去半个世纪经历了从「补助为主」
+到「贷款为主」的转变。其后果是：
+  · 学生贷款总额超过 1.7 万亿美元（估计）；
+  · 低收入学生更依赖贷款，毕业后负债更重；
+  · 学生贷款几乎不可通过破产解除；
+  · Pell 补助的购买力下降，无法覆盖学费上涨。
+
+教育本应是「向上流动」的通道，但在「贷款化」的财政模式下，
+它同时成为「债务化」的起点。本卷分析 Pell 补助（§ 1070）
+与高等教育法（§ 1094）的关键条款，揭示「教育机会」与
+「债务负担」的张力。
+
+
+================================================================================
+   第一章  Pell 补助：从「基本覆盖」到「杯水车薪」
+   § 1070
+================================================================================
+
+【原文：§ 1070 Pell 补助】
+(a) PurposeIt is the purpose of this part, to assist in making available the benefits of postsecondary education to eligible students (defined in accordance with section 1091 of this title) in institutions of higher education by—
+
+(1)
+
+ providing Federal Pell Grants to all eligible students;
+
+(2)
+
+ providing supplemental educational opportunity grants to those students who demonstrate financial need;
+
+(3)
+
+ providing for payments to the States to assist them in making financial aid available to such students;
+
+(4)
+
+ providing for special programs and projects designed (A) to identify and encourage qualified youths with financial or cultural need with a potential for postsecondary education, (B) to prepare students from low-income families for postsecondary education, and (C) to provide remedial (including remedial language study) and other services to students; and
+
+(5)
+
+ providing assistance to institutions of higher education.
+
+(b) Secretary required to carry out purposes
+
+The Secretary shall, in accordance with subparts 1 through 9 of this part, carry out programs to achieve the purposes of this part.
+
+(Pub. L. 89–329, title IV, § 400, formerly § 401, as added Pub. L. 99–498, title IV, § 401(a), Oct. 17, 1986, 100 Stat. 1308; renumbered § 400, Pub. L. 102–325, title IV, § 402(a)(3), July 23, 1992, 106 Stat. 482; amended Pub. L. 105–244, title IV, § 401(g)(1), Oct. 7, 1998, 112 Stat. 1652; Pub. L. 111–39, title IV, § 401(a)(1), July 1, 2009, 123 Stat. 1938.)
+
+【中文全译（节译）】
+
+§ 1070（基础教育机会补助）
+  （a）目的
+    本法设立「基础教育机会补助」（Basic Educational
+    Opportunity Grant，后称 Pell Grant），用于帮助
+    「有经济需要」的学生支付高等教育费用。
+  （b）资格
+    资格取决于：
+      · 学生的「预期家庭贡献」（EFC）；
+      · 学生的入学状态（全日制/非全日制）；
+      · 学校的成本；
+      · 国会的年度拨款。
+  （c）金额
+    补助金额由国会年度拨款决定，设有「最高补助额」。
+  （d）「经济需要」的定义
+    以「预期家庭贡献」（EFC）为基础，考虑家庭收入、
+    资产、家庭规模、在校子女数等。
+
+【逐款分析】
+
+1. 「最高补助额」的购买力下降
+   Pell 的最高补助额由国会年度拨款决定，未与学费
+   上涨挂钩。结果是，Pell 在总教育成本中的占比
+   逐年下降。对低收入学生，Pell 可能只能覆盖
+   学费的一部分，剩余部分须靠贷款、工作、家庭
+   支持。
+
+2. 「预期家庭贡献」的计算
+   EFC 的计算考虑家庭收入、资产、家庭规模。
+   对低收入家庭，EFC 可能为零，但 Pell 的最高额
+   仍不足以覆盖生活费、书本费、交通费。
+
+3. 「全日制」偏好
+   Pell 的金额与入学状态挂钩，全日制学生获得
+   更多补助。对需要工作、照护家庭的低收入学生，
+   非全日制是现实选择，但补助较少。
+
+4. 「年度拨款」的不确定性
+   Pell 依赖国会年度拨款，而非「权利」（entitlement）。
+   拨款不足时，补助可能被削减或排队。
+
+【压榨机制】
+
+  机制一：补助的「通胀脱钩」。
+    Pell 最高额未与学费上涨挂钩，实际购买力
+    逐年下降。学生须用贷款填补缺口。
+
+  机制二：「贷款化」的替代。
+    补助不足时，学生转向贷款。贷款成为
+    「教育财政」的主要工具，债务成为
+    「教育机会」的代价。
+
+  机制三：「全日制」偏好的排除。
+    非全日制学生获得较少补助，而他们往往是
+    需要工作、照护家庭的低收入者。
+
+  机制四：年度拨款的「政治风险」。
+    Pell 不是「权利」，依赖年度拨款。经济
+    下行、财政紧缩时，补助可能被削减。
+
+【判例与实证】
+
+  · 关于 Pell 补助的资格与金额，诉讼较少，
+    主要涉及行政程序（待核实）。
+  · 公开数据：College Board 的《Trends in
+    College Pricing》显示，Pell 在公立四年制
+    大学学费中的占比大幅下降（估计）。
+
+【改革建议】
+
+  1. 把 Pell 改为「权利」（entitlement），
+     确保符合条件的学生的补助不被年度拨款
+     削减。
+  2. 把最高补助额与学费上涨、生活成本挂钩，
+     每年自动调整。
+  3. 提高非全日制学生的补助比例。
+  4. 把 Pell 扩展到「短期证书」「职业培训」
+     等非学位项目。
+
+
+================================================================================
+   第二章  高等教育法：贷款、还款与「90/10」规则
+   § 1094
+================================================================================
+
+【原文：§ 1094 参与协议（节选）】
+(a) Required for programs of assistance; contentsIn order to be an eligible institution for the purposes of any program authorized under this subchapter, an institution must be an institution of higher education or an eligible institution (as that term is defined for the purpose of that program) and shall, except with respect to a program under subpart 4 of part A, enter into a program participation agreement with the Secretary. The agreement shall condition the initial and continuing eligibility of an institution to participate in a program upon compliance with the following requirements:
+
+(1)
+
+ The institution will use funds received by it for any program under this subchapter and any interest or other earnings thereon solely for the purpose specified in and in accordance with the provision of that program.
+
+(2)
+
+ The institution shall not charge any student a fee for processing or handling any application, form, or data required to determine the student’s eligibility for assistance under this subchapter or the amount of such assistance.
+
+(3) The institution will establish and maintain such administrative and fiscal procedures and records as may be necessary to ensure proper and efficient administration of funds received from the Secretary or from students under this subchapter, together with assurances that the institution will provide, upon request and in a timely fashion, information relating to the administrative capability and financial responsibility of the institution to—
+
+(A)
+
+ the Secretary;
+
+(B)
+
+ the appropriate guaranty agency; and
+
+(C)
+
+ the appropriate accrediting agency or association.
+
+(4)
+
+ The institution will comply with the provisions of subsection (c) of this section and the regulations prescribed under that subsection, relating to fiscal eligibility.
+
+(5)
+
+ The institution will submit reports to the Secretary and, in the case of an institution participating in a program under part B or part E, to holders of loans made to the institution’s students under such parts at such times and containing such information as the Secretary may reasonably require to carry out the purpose of this subchapter.
+
+(6)
+
+ The institution will not provide any student with any statement or certification to any lender under part B that qualifies the student for a loan or loans in excess of the amount that student is eligible to borrow in accordance with sections 1075(a), 1078(a)(2), and 1078(b)(1)(A) and (B) of this title.
+
+(7)
+
+ The institution will comply with the requirements of section 1092 of this title.
+
+(8)
+
+ In the case of an institution that advertises job placement rates as a means of attracting students to enroll in the institution, the institution will make available to prospective students, at or before the time of application (A) the most recent available data concerning employment statistics, graduation statistics, and any other information necessary to substantiate the truthfulness of the advertisements, and (B) relevant State licensing requirements of the State in which such institution is located for any job for which the course of instruction is designed to prepare such prospective students.
+
+(9)
+
+ In the case of an institution participating in a program under part B or D, the institution will inform all eligible borrowers enrolled in the institution about the availability and eligibility of such borrowers for State grant assistance from the State in which the institution is located, and will inform such borrowers from another State of the source for further information concerning such assistance from that State.
+
+(10)
+
+ The institution certifies that it has in operation a drug abuse prevention program that is determined by the institution to be accessible to any officer, employee, or student at the institution.
+
+(11)
+
+ In the case of any institution whose students receive financial assistance pursuant to section 1091(d) of this title, the institution will make available to such students a program proven successful in assisting students in obtaining a certificate of high school equivalency.
+
+(12) The institution certifies that—
+
+(A)
+
+ the institution has established a campus security policy; and
+
+(B)
+
+ the institution has complied with the disclosure requirements of section 1092(f) of this title.
+
+(13)
+
+ The institution will not deny any form of Federal financial aid to any student who meets the eligibility requirements of this subchapter on the grounds that the student is participating in a program of study abroad approved for credit by the institution.
+
+(14)
+
+(A)
+
+ The institution, in order to participate as an eligible institution under part B or D, will develop a Default Management Plan for approval by the Secretary as part of its initial application for certification as an eligible institution and will implement such Plan for two years thereafter.
+
+(B)
+
+ Any institution of higher education which changes ownership and any eligible institution which changes its status as a parent or subordinate institution shall, in order to participate as an eligible institution under part B or D, develop a Default Management Plan for approval by the Secretary and implement such Plan for two years after its change of ownership or status.
+
+(C)
+
+ This paragraph shall not apply in the case of an institution in which (i) neither the parent nor the subordinate institution has a cohort default rate in excess of 10 percent, and (ii) the new owner of such parent or subordinate institution does not, and has not, owned any other institution with a cohort default rate in excess of 10 percent.
+
+(15)
+
+ The institution acknowledges the authority of the Secretary, guaranty agencies, lenders, accrediting agencies, the Secretary of Veterans Affairs, and the State agencies under subpart 1 of part H to share with each other any information pertaining to the institution’s eligibility to participate in programs under this subchapter or any information on fraud and abuse.
+
+(16)
+
+(A)
+
+ The institution will not knowingly employ an individual in a capacity that involves the administration of programs under this subchapter, or the receipt of program funds under this subchapter, who has been convicted of, or has pled nolo contendere or guilty to, a crime involving the acquisition, use, or expenditure of funds under this subchapter, or has been judicially determined to have committed fraud involving funds under this subchapter or contract with an institution or third party servicer that has been terminated under section 1082 of this title involving the acquisition, use, or expenditure of funds under this subchapter, or who has been judicially determined to have committed fraud involving funds under this subchapter.
+
+(B) The institution will not knowingly contract with or employ any individual, agency, or organization that has been, or whose officers or employees have been—
+
+(i)
+
+ convicted of, or pled nolo contendere or guilty to, a crime involving the acquisition, use, or expenditure of funds under this subchapter; or
+
+(ii)
+
+ judicially determined to have committed fraud involving funds under this subchapter.
+
+(17)
+
+ The institution will complete surveys conducted as a part of the Integrated Postsecondary Education Data System (IPEDS) or any other Federal postsecondary institution data collection effort, as designated by the Secretary, in a timely manner and to the satisfaction of the Secretary.
+
+(18)
+
+ The institution will meet the requirements established pursuant to section 1092(g) of this title.
+
+(19)
+
+ The institution will not impose any penalty, including the assessment of late fees, the denial of access to classes, libraries, or other institutional facilities, or the requirement that the student borrow additional funds, on any student because of the student’s inability to meet his or her financial obligations to the institution as a result of the delayed disbursement of the proceeds of a loan made under this subchapter due to compliance with the provisions of this subchapter, or delays attributable to the institution.
+
+(20)
+
+ The institution will not provide any commission, bonus, or other incentive payment based directly or indirectly on success in securing enrollments or financial aid to any persons or entities engaged in any student recruiting or admission activities or in making decisions regarding the award of student financial assistance, except that this paragraph shall not apply to the recruitment of foreign students residing in foreign countries who are not eligible to receive Federal student assistance.
+
+(21)
+
+ The institution will meet the requirements established by the Secretary and accrediting agencies or associations, and will provide evidence to the Secretary that the institution has the authority to operate within a State.
+
+(22)
+
+ The institution will comply with the refund policy established pursuant to section 1091b of this title.
+
+(23)
+
+(A)
+
+ The institution, if located in a State to which section 20503(b) of title 52 does not apply, will make a good faith effort to distribute a mail voter registration form, requested and received from the State, to each student enrolled in a degree or certificate program and physically in attendance at the institution, and to make such forms widely available to students at the institution.
+
+(B)
+
+ The institution shall request the forms from the State 120 days prior to the deadline for registering to vote within the State. If an institution has not received a sufficient quantity of forms to fulfill this section from the State within 60 days prior to the deadline for registering to vote in the State, the institution shall not be held liable for not meeting the requirements of this section during that election year.
+
+(C)
+
+ This paragraph shall apply to general and special elections for Federal office, as defined in section 30101(3) of title 52, and to the elections for Governor or other chief executive within such State).[1]
+
+(D)
+
+ The institution shall be considered in compliance with the requirements of subparagraph (A) for each student to whom the institution electronically transmits a message containing a voter registration form acceptable for use in the State in which the institution is located, or an Internet address where such a form can be downloaded, if such information is in an electronic message devoted exclusively to voter registration.
+
+(24)
+
+ In the case of a proprietary institution of higher education (as defined in section 1002(b) of this title), such institution will derive not less than ten percent of such institution’s revenues from sources other than Federal funds that are disbursed or delivered to or on behalf of a student to be used to attend such institution (referred to in this paragraph and subsection (d) as “Federal education assistance funds”), as calculated in accordance with subsection (d)(1), or will be subject to the sanctions described in subsection (d)(2).
+
+(25) In the case of an institution that participates in a loan program under this subchapter, the institution will—
+
+(A) develop a code of conduct with respect to such loans with which the institution’s officers, employees, and agents shall comply, that—
+
+(i)
+
+ prohibits a conflict of interest with the responsibilities of an officer, employee, or agent of an institution with respect to such loans; and
+
+(ii)
+
+ at a minimum, includes the provisions described in subsection (e);
+
+(B)
+
+ publish such code of conduct prominently on the institution’s website; and
+
+(C)
+
+ administer and enforce such code by, at a minimum, requiring that all of the institution’s officers, employees, and agents with responsibilities with respect to such loans be annually informed of the provisions of the code of conduct.
+
+(26)
+
+ The institution will, upon written request, disclose to the alleged victim of any crime of violence (as that term is defined in section 16 of title 18), or a nonforcible sex offense, the report on the results of any disciplinary proceeding conducted by such institution against a student who is the alleged perpetrator of such crime or offense with respect to such crime or offense. If the alleged victim of such crime or offense is deceased as a result of such crime or offense, the next of kin of such victim shall be treated as the alleged victim for purposes of this paragraph.
+
+(27)
+
+ In the case of an institution that has entered into a preferred lender arrangement, the institution will at least annually compile, maintain, and make available for students attending the institution, and the families of such students, a list, in print or other medium, of the specific lenders for loans made, insured, or guaranteed under this subchapter or private education loans that the institution recommends, promotes, or endorses in accordance with such preferred lender arrangement. In making such list, the institution shall comply with the requirements of subsection (h).
+
+(28)
+
+(A)
+
+ The institution will, upon the request of an applicant for a private education loan, provide to the applicant the form required under section 1638(e)(3) of title 15, and the information required to complete such form, to the extent the institution possesses such information.
+
+(B)
+
+ For purposes of this paragraph, the term “private education loan” has the meaning given such term in section 1650 of title 15.
+
+(29) The institution certifies that the institution—
+
+(A)
+
+ has developed plans to effectively combat the unauthorized distribution of copyrighted material, including through the use of a variety of technology-based deterrents; and
+
+(B)
+
+ will, to the extent practicable, offer alternatives to illegal downloading or peer-to-peer distribution of intellectual property, as determined by the institution in consultation with the chief technology officer or other designated officer of the institution.
+
+(b) Hearings
+
+(1)
+
+ An institution that has received written notice of a final audit or program review determination and that desires to have such determination reviewed by the Secretary shall submit to the Secretary a written request for review not later than 45 days after receipt of notification of the final audit or program review determination.
+
+(2)
+
+ The Secretary shall, upon receipt of written notice under paragraph (1), arrange for a hearing and notify the institution within 30 days of receipt of such notice the date, time, and place of such hearing. Such hearing shall take place not later than 120 days from the date upon which the Secretary notifies the institution.
+
+(c) Audits; financial responsibility; enforcement of standards
+
+(1) Notwithstanding any other provisions of this subchapter, the Secretary shall prescribe such regulations as may be necessary to provide for—
+
+(A)
+
+(i)
+
+ except as provided in clauses (ii) and (iii), a financial audit of an eligible institution with regard to the financial condition of the institution in its entirety, and a compliance audit of such institution with regard to any funds obtained by it under this subchapter or obtained from a student or a parent who has a loan insured or guaranteed by the Secretary under this subchapter, on at least an annual basis and covering the period since the most recent audit, conducted by a qualified, independent organization or person in accordance with standards established by the Comptroller General for the audit of governmental organizations, programs, and functions, and as prescribed in regulations of the Secretary, the results of which shall be submitted to the Secretary and shall be available to cognizant guaranty agencies, eligible lenders, State agencies, and the appropriate State agency notifying the Secretary under subpart 1 of part H, except that the Secretary may modify the requirements of this clause with respect to institutions of higher education that are foreign institutions, and may waive such requirements with respect to a foreign institution whose students receive less than $500,000 in loans under this subchapter during the award year preceding the audit period;
+
+(ii)
+
+ with regard to an eligible institution which is audited under chapter 75 of title 31, deeming such audit to satisfy the requirements of clause (i) for the period covered by such audit; or
+
+(iii)
+
+ at the discretion of the Secretary, with regard to an eligible institution (other than an eligible institution described in section 1002(a)(1)(C) of this title) that has obtained less than $200,000 in funds under this subchapter during each of the 2 award years that precede the audit period and submits a letter of credit payable to the Secretary equal to not less than ½ of the annual potential liabilities of such institution as determined by the Secretary, deeming an audit conducted every 3 years to satisfy the requirements of clause (i), except for the award year immediately preceding renewal of the institution’s eligibility under section 1099c(g) of this title;
+
+(B)
+
+ in matters not governed by specific program provisions, the establishment of reasonable standards of financial responsibility and appropriate institutional capability for the administration by an eligible institution of a program of student financial aid under this subchapter, including any matter the Secretary deems necessary to the sound administration of the financial aid programs, such as the pertinent actions of any owner, shareholder, or person exercising control over an eligible institution;
+
+(C)
+
+(i)
+
+ except as provided in clause (ii), a compliance audit of a third party servicer (other than with respect to the servicer’s functions as a lender if such functions are otherwise audited under this part and such audits meet the requirements of this clause), with regard to any contract with an eligible institution, guaranty agency, or lender for administering or servicing any aspect of the student assistance programs under this subchapter, at least once every year and covering the period since the most recent audit, conducted by a qualified, independent organization or person in accordance with standards established by the Comptroller General for the audit of governmental organizations, programs, and functions, and as prescribed in regulations of the Secretary, the results of which shall be submitted to the Secretary; or
+
+(ii)
+
+ with regard to a third party servicer that is audited under chapter 75 of title 31, such audit shall be deemed to satisfy the requirements of clause (i) for the period covered by such audit;
+
+(D)
+
+(i)
+
+ a compliance audit of a secondary market with regard to its transactions involving, and its servicing and collection of, loans made under this subchapter, at least once a year and covering the period since the most recent audit, conducted by a qualified, independent organization or person in accordance with standards established by the Comptroller General for the audit of governmental organizations, programs, and functions, and as prescribed in regulations of the Secretary, the results of which shall be submitted to the Secretary; or
+
+(ii)
+
+ with regard to a secondary market that is audited under chapter 75 of title 31, such audit shall be deemed to satisfy the requirements of clause (i) for the period covered by the audit;
+
+(E)
+
+ the establishment, by each eligible institution under part B responsible for furnishing to the lender the statement required by section 1078(a)(2)(A)(i) of this title, of policies and procedures by which the latest known address and enrollment status of any student who has had a loan insured under this part and who has either formally terminated his enrollment, or failed to re-enroll on at least a half-time basis, at such institution, shall be furnished either to the holder (or if unknown, the insurer) of the note, not later than 60 days after such termination or failure to re-enroll;
+
+(F)
+
+ the limitation, suspension, or termination of the participation in any program under this subchapter of an eligible institution, or the imposition of a civil penalty under paragraph (3)(B) whenever the Secretary has determined, after reasonable notice and opportunity for hearing, that such institution has violated or failed to carry out any provision of this subchapter, any regulation prescribed under this subchapter, or any applicable special arrangement, agreement, or limitation, except that no period of suspension under this section shall exceed 60 days unless the institution and the Secretary agree to an extension or unless limitation or termination proceedings are initiated by the Secretary within that period of time;
+
+(G) an emergency action against an institution, under which the Secretary shall, effective on the date on which a notice and statement of the basis of the action is mailed to the institution (by registered mail, return receipt requested), withhold funds from the institution or its students and withdraw the institution’s authority to obligate funds under any program under this subchapter, if the Secretary—
+
+(i)
+
+ receives information, determined by the Secretary to be reliable, that the institution is violating any provision of this subchapter, any regulation prescribed under this subchapter, or any applicable special arrangement, agreement, or limitation,
+
+(ii)
+
+ determines that immediate action is necessary to prevent misuse of Federal funds, and
+
+(iii)
+
+ determines that the likelihood of loss outweighs the importance of the procedures prescribed under subparagraph (D) for limitation, suspension, or termination,
+
+except that an emergency action shall not exceed 30 days unless limitation, suspension, or termination proceedings are initiated by the Secretary against the institution within that period of time, and except that the Secretary shall provide the institution an opportunity to show cause, if it so requests, that the emergency action is unwarranted;
+
+(H)
+
+ the limitation, suspension, or termination of the eligibility of a third party servicer to contract with any institution to administer any aspect of an institution’s student assistance program under this subchapter, or the imposition of a civil penalty under paragraph (3)(B), whenever the Secretary has determined, after reasonable notice and opportunity for a hearing, that such organization, acting on behalf of an institution, has violated or failed to carry out any provision of this subchapter, any regulation prescribed under this subchapter, or any applicable special arrangement, agreement, or limitation, except that no period of suspension under this subparagraph shall exceed 60 days unless the organization and the Secretary agree to an extension, or unless limitation or termination proceedings are initiated by the Secretary against the individual or organization within that period of time; and
+
+(I) an emergency action against a third party servicer that has contracted with an institution to administer any aspect of the institution’s student assistance program under this subchapter, under which the Secretary shall, effective on the date on which a notice and statement of the basis of the action is mailed to such individual or organization (by registered mail, return receipt requested), withhold funds from the individual or organization and withdraw the individual or organization’s authority to act on behalf of an institution under any program under this subchapter, if the Secretary—
+
+(i)
+
+ receives information, determined by the Secretary to be reliable, that the individual or organization, acting on behalf of an institution, is violating any provision of this subchapter, any regulation prescribed under this subchapter, or any applicable special arrangement, agreement, or limitation,
+
+(ii)
+
+ determines that immediate action is necessary to prevent misuse of Federal funds, and
+
+(iii)
+
+ determines that the likelihood of loss outweighs the importance of the procedures prescribed under subparagraph (F), for limitation, suspension, or termination,
+
+except that an emergency action shall not exceed 30 days unless the limitation, suspension, or termination proceedings are initiated by the Secretary against the individual or organization within that period of time, and except that the Secretary shall provide the individual or organization an opportunity to show cause, if it so requests, that the emergency action is unwarranted.
+
+(2)
+
+ If an individual who, or entity that, exercises substantial control, as determined by the Secretary in accordance with the definition of substantial control in subpart 3 of part H, over one or more institutions participating in any program under this subchapter, or, for purposes of paragraphs (1)(H) and (I), over one or more organizations that contract with an institution to administer any aspect of the institution’s student assistance program under this subchapter, is determined to have committed one or more violations of the requirements of any program under this subchapter, or has been suspended or debarred in accordance with the regulations of the Secretary, the Secretary may use such determination, suspension, or debarment as the basis for imposing an emergency action on, or limiting, suspending, or terminating, in a single proceeding, the participation of any or all institutions under the substantial control of that individual or entity.
+
+(3)
+
+【中文全译（节译）】
+
+§ 1094（参与协议）
+  （a）协议要求
+    学校若要参与联邦学生援助计划，须与教育部
+    签订「参与协议」（Program Participation
+    Agreement），承诺遵守联邦法规。
+  （b）「90/10 规则」
+    对「营利性学校」，其收入的至少 10% 须来自
+    「非联邦」来源（即联邦资金不得超过 90%）。
+    这一规则旨在防止学校完全依赖联邦贷款。
+  （c）「增益ful employment」规则
+    对某些职业项目，须满足「毕业生债务收入比」
+    等标准，才能获得联邦资助（历史上适用，
+    现行法有调整）。
+  （d）「借款人 defense」规则
+    若学校有「虚假陈述」「欺诈」等行为，借款人
+    可以申请「借款人抗辩」（borrower defense），
+    要求免除贷款。
+  （e）「关闭学校」的 discharge
+    若学校关闭，学生可以申请贷款解除。
+
+【逐款分析】
+
+1. 「90/10 规则」的漏洞
+   § 1094(a)(24) 要求营利性学校至少 10% 的收入
+   来自非联邦来源。学校可以通过「私人贷款」
+   「退伍军人福利」「现金支付」等方式满足。
+   但「私人贷款」可能由学校关联机构提供，
+   形成「循环」；「退伍军人福利」也是联邦资金，
+   但在计算中被视为「非联邦」。这使 90/10
+   规则的实际约束力有限。
+
+2. 「增益ful employment」的争议
+   「增益ful employment」规则要求职业项目满足
+   「债务收入比」标准。支持者认为这能保护学生
+   免受「低质量、高债务」项目的伤害；反对者
+   认为这会限制低收入学生的选择。规则在
+   历届政府之间反复变更。
+
+3. 「借款人抗辩」的门槛
+   「借款人抗辩」允许借款人在学校欺诈时申请
+   贷款免除。但举证责任、程序、时限复杂，
+   借款人往往需要律师与证据。
+
+4. 「学校关闭」的解除
+   若学校关闭，学生可以申请贷款解除。但
+   解除的适用范围、程序、时间，可能因
+   学校类型、贷款类型而异。
+
+【压榨机制】
+
+  机制一：营利性学校的「债务收割」。
+    营利性学校往往收费高、毕业率低、就业
+    回报低，但通过联邦贷款获得资金。学生
+    承担债务，学校获得收入。
+
+  机制二：「90/10」的「合规游戏」。
+    学校可以通过「私人贷款」「退伍军人福利」
+    等方式满足 10% 的非联邦收入要求，而
+    不改变其「依赖联邦资金」的实质。
+
+  机制三：「借款人抗辩」的「程序障碍」。
+    举证、程序、时限复杂，借款人往往无法
+    成功申请免除。
+
+  机制四：「学校关闭」的「救济延迟」。
+    学校关闭后，学生可能面临「贷款未解除、
+    学分不承认、转学困难」的多重困境。
+
+【判例与实证】
+
+  · 关于「借款人抗辩」的诉讼，涉及教育部的
+    规则制定与执行（待核实）。
+  · 公开数据：GAO 与 CFPB 的报告显示，营利性
+    学校学生的债务违约率高于公立与非营利学校
+    （估计）。
+
+【改革建议】
+
+  1. 加强「90/10 规则」，把「退伍军人福利」
+     计入联邦资金，堵住「合规游戏」。
+  2. 恢复并强化「增益ful employment」规则，
+     对「高债务、低回报」项目限制联邦资助。
+  3. 简化「借款人抗辩」程序，降低举证门槛。
+  4. 建立「学校关闭」的自动贷款解除与学分
+     转移机制。
+  5. 把学生贷款纳入破产可解除范围（见 Title 11 卷）。
+
+
+
+================================================================================
+   卷二十  Title 18 / Title 28 / Title 31
+   刑事罚金、司法救济与财政抵销：贫困的「三重执行」
+================================================================================
+
+【本卷导论】
+
+对低收入人群，国家权力的触达往往不是通过「福利」，而是通过
+「收费、罚款、抵销、诉讼费」。三条路径相互叠加：
+
+  第一，刑事司法系统（Title 18）的罚金、特别评估、
+    监督费、利息，构成「刑事债务」（criminal debt），
+    且通常不可通过破产解除。
+
+  第二，司法程序（Title 28）的诉讼费、IFP（in forma
+    pauperis）资格、「三振出局」规则，限制了穷人
+    进入法院的机会。
+
+  第三，财政程序（Title 31）的行政抵销、退税抵销，
+    允许政府在无法院判决的情况下直接扣押联邦付款。
+
+三条路径的共同特征是：它们都披着「程序中立」的外衣，
+却对现金流紧张、信息不足的低收入者产生不成比例的
+影响。本卷逐条分析这些机制。
+
+
+================================================================================
+   第一章  刑事罚金与特别评估
+   §§ 3013、3571、3572、3612、3613
+================================================================================
+
+【原文：§ 3013 特别评估】
+(a) The court shall assess on any person convicted of an offense against the United States—
+
+(1) in the case of an infraction or a misdemeanor—
+
+(A) if the defendant is an individual—
+
+(i)
+
+ the amount of $5 in the case of an infraction or a class C misdemeanor;
+
+(ii)
+
+ the amount of $10 in the case of a class B misdemeanor; and
+
+(iii)
+
+ the amount of $25 in the case of a class A misdemeanor; and
+
+(B) if the defendant is a person other than an individual—
+
+(i)
+
+ the amount of $25 in the case of an infraction or a class C misdemeanor;
+
+(ii)
+
+ the amount of $50 in the case of a class B misdemeanor; and
+
+(iii)
+
+ the amount of $125 in the case of a class A misdemeanor;
+
+(2) in the case of a felony—
+
+(A)
+
+ the amount of $100 if the defendant is an individual; and
+
+(B)
+
+ the amount of $400 if the defendant is a person other than an individual.
+
+(b)
+
+ Such amount so assessed shall be collected in the manner that fines are collected in criminal cases.
+
+(c)
+
+ The obligation to pay an assessment ceases five years after the date of the judgment. This subsection shall apply to all assessments irrespective of the date of imposition.
+
+(d)
+
+ For the purposes of this section, an offense under section 13 of this title is an offense against the United States.
+
+(Added Pub. L. 98–473, title II, § 1405(a), Oct. 12, 1984, 98 Stat. 2174; amended Pub. L. 100–185, § 3, Dec. 11, 1987, 101 Stat. 1279; Pub. L. 100–690, title VII, §§ 7082(b), 7085, Nov. 18, 1988, 102 Stat. 4407, 4408; Pub. L. 101–647, title XXXV, § 3569, Nov. 29, 1990, 104 Stat. 4928; Pub. L. 104–132, title II, § 210, Apr. 24, 1996, 110 Stat. 1240; Pub. L. 104–294, title VI, § 601(r)(4), Oct. 11, 1996, 110 Stat. 3502.)
+
+【中文全译（节译）】
+
+§ 3013（特别评估）
+  （a）一般规则
+    对被判有罪的人，法院应在其刑罚之外，科处
+    「特别评估」（special assessment）：
+      · 对重罪（felony），$100；
+      · 对轻罪（misdemeanor），$25；
+      · 对某些轻微犯罪，$5。
+  （b）用途
+    特别评估的收入进入「犯罪受害者基金」
+    （Crime Victims Fund），用于赔偿受害者、
+    支持受害者服务。
+  （c）不可免除
+    特别评估不因被告的支付能力而免除；法院
+    须在判决中科处。
+
+【原文：§ 3571 刑事罚金】
+(a) In General.—
+
+A defendant who has been found guilty of an offense may be sentenced to pay a fine.
+
+(b) Fines for Individuals.—Except as provided in subsection (e) of this section, an individual who has been found guilty of an offense may be fined not more than the greatest of—
+
+(1)
+
+ the amount specified in the law setting forth the offense;
+
+(2)
+
+ the applicable amount under subsection (d) of this section;
+
+(3)
+
+ for a felony, not more than $250,000;
+
+(4)
+
+ for a misdemeanor resulting in death, not more than $250,000;
+
+(5)
+
+ for a Class A misdemeanor that does not result in death, not more than $100,000;
+
+(6)
+
+ for a Class B or C misdemeanor that does not result in death, not more than $5,000; or
+
+(7)
+
+ for an infraction, not more than $5,000.
+
+(c) Fines for Organizations.—Except as provided in subsection (e) of this section, an organization that has been found guilty of an offense may be fined not more than the greatest of—
+
+(1)
+
+ the amount specified in the law setting forth the offense;
+
+(2)
+
+ the applicable amount under subsection (d) of this section;
+
+(3)
+
+ for a felony, not more than $500,000;
+
+(4)
+
+ for a misdemeanor resulting in death, not more than $500,000;
+
+(5)
+
+ for a Class A misdemeanor that does not result in death, not more than $200,000;
+
+(6)
+
+ for a Class B or C misdemeanor that does not result in death, not more than $10,000; and
+
+(7)
+
+ for an infraction, not more than $10,000.
+
+(d) Alternative Fine Based on Gain or Loss.—
+
+If any person derives pecuniary gain from the offense, or if the offense results in pecuniary loss to a person other than the defendant, the defendant may be fined not more than the greater of twice the gross gain or twice the gross loss, unless imposition of a fine under this subsection would unduly complicate or prolong the sentencing process.
+
+(e) Special Rule for Lower Fine Specified in Substantive Provision.—
+
+If a law setting forth an offense specifies no fine or a fine that is lower than the fine otherwise applicable under this section and such law, by specific reference, exempts the offense from the applicability of the fine otherwise applicable under this section, the defendant may not be fined more than the amount specified in the law setting forth the offense.
+
+(Added Pub. L. 98–473, title II, § 212(a)(2), Oct. 12, 1984, 98 Stat. 1995; amended Pub. L. 100–185, § 6, Dec. 11, 1987, 101 Stat. 1280.)
+
+【中文全译（节译）】
+
+§ 3571（罚金）
+  （a）一般规则
+    对被判有罪的个人或组织，法院可以科处罚金。
+  （b）罚金的上限
+    对个人：
+      · 重罪：最高 $250,000；
+      · 轻罪：最高 $100,000；
+      · 某些轻微犯罪：最高 $5,000。
+    对组织：更高上限。
+  （c）「替代罚金」
+    若被告无法支付罚金，法院可以科处「替代
+    刑罚」（如社区服务、监禁）。
+  （d）「罚金与赔偿」
+    罚金与「赔偿令」（restitution）可以并用。
+
+【原文：§ 3572 罚金的支付】
+(a) Factors To Be Considered.—In determining whether to impose a fine, and the amount, time for payment, and method of payment of a fine, the court shall consider, in addition to the factors set forth in section 3553(a)—
+
+(1)
+
+ the defendant’s income, earning capacity, and financial resources;
+
+(2)
+
+ the burden that the fine will impose upon the defendant, any person who is financially dependent on the defendant, or any other person (including a government) that would be responsible for the welfare of any person financially dependent on the defendant, relative to the burden that alternative punishments would impose;
+
+(3)
+
+ any pecuniary loss inflicted upon others as a result of the offense;
+
+(4)
+
+ whether restitution is ordered or made and the amount of such restitution;
+
+(5)
+
+ the need to deprive the defendant of illegally obtained gains from the offense;
+
+(6)
+
+ the expected costs to the government of any imprisonment, supervised release, or probation component of the sentence;
+
+(7)
+
+ whether the defendant can pass on to consumers or other persons the expense of the fine; and
+
+(8)
+
+ if the defendant is an organization, the size of the organization and any measure taken by the organization to discipline any officer, director, employee, or agent of the organization responsible for the offense and to prevent a recurrence of such an offense.
+
+(b) Fine Not to Impair Ability to Make Restitution.—
+
+If, as a result of a conviction, the defendant has the obligation to make restitution to a victim of the offense, other than the United States, the court shall impose a fine or other monetary penalty only to the extent that such fine or penalty will not impair the ability of the defendant to make restitution.
+
+(c) Effect of Finality of Judgment.—Notwithstanding the fact that a sentence to pay a fine can subsequently be—
+
+(1)
+
+ modified or remitted under section 3573;
+
+(2)
+
+ corrected under rule 35 of the Federal Rules of Criminal Procedure and section 3742; or
+
+(3)
+
+ appealed and modified under section 3742;
+
+a judgment that includes such a sentence is a final judgment for all other purposes.
+
+(d) Time, Method of Payment, and Related Items.—
+
+(1)
+
+ A person sentenced to pay a fine or other monetary penalty, including restitution, shall make such payment immediately, unless, in the interest of justice, the court provides for payment on a date certain or in installments. If the court provides for payment in installments, the installments shall be in equal monthly payments over the period provided by the court, unless the court establishes another schedule.
+
+(2)
+
+ If the judgment, or, in the case of a restitution order, the order, permits other than immediate payment, the length of time over which scheduled payments will be made shall be set by the court, but shall be the shortest time in which full payment can reasonably be made.
+
+(3)
+
+ A judgment for a fine which permits payments in installments shall include a requirement that the defendant will notify the court of any material change in the defendant’s economic circumstances that might affect the defendant’s ability to pay the fine. Upon receipt of such notice the court may, on its own motion or the motion of any party, adjust the payment schedule, or require immediate payment in full, as the interests of justice require.
+
+(e) Alternative Sentence Precluded.—
+
+At the time a defendant is sentenced to pay a fine, the court may not impose an alternative sentence to be carried out if the fine is not paid.
+
+(f) Responsibility for Payment of Monetary Obligation Relating to Organization.—
+
+If a sentence includes a fine, special assessment, restitution or other monetary obligation (including interest) with respect to an organization, each individual authorized to make disbursements for the organization has a duty to pay the obligation from assets of the organization. If such an obligation is imposed on a director, officer, shareholder, employee, or agent of an organization, payments may not be made, directly or indirectly, from assets of the organization, unless the court finds that such payment is expressly permissible under applicable State law.
+
+(g) Security for Stayed Fine.—If a sentence imposing a fine is stayed, the court shall, absent exceptional circumstances (as determined by the court)—
+
+(1)
+
+ require the defendant to deposit, in the registry of the district court, any amount of the fine that is due;
+
+(2)
+
+ require the defendant to provide a bond or other security to ensure payment of the fine; or
+
+(3)
+
+ restrain the defendant from transferring or dissipating assets.
+
+(h) Delinquency.—
+
+A fine or payment of restitution is delinquent if a payment is more than 30 days late.
+
+(i) Default.—
+
+A fine or payment of restitution is in default if a payment is delinquent for more than 90 days. Notwithstanding any installment schedule, when a fine or payment of restitution is in default, the entire amount of the fine or restitution is due within 30 days after notification of the default, subject to the provisions of section 3613A.
+
+(Added Pub. L. 98–473, title II, § 212(a)(2), Oct. 12, 1984, 98 Stat. 1995; amended Pub. L. 100–185, § 7, Dec. 11, 1987, 101 Stat. 1280; Pub. L. 101–647, title XXXV, § 3587, Nov. 29, 1990, 104 Stat. 4930; Pub. L. 103–322, title II, § 20403(a), Sept. 13, 1994, 108 Stat. 1825; Pub. L. 104–132, title II, § 207(b), Apr. 24, 1996, 110 Stat. 1236.)
+
+【中文全译（节译）】
+
+§ 3572（罚金的支付）
+  （a）支付方式
+    法院可以要求罚金「一次性支付」或「分期支付」。
+  （b）「支付能力」的考虑
+    法院在确定罚金金额与支付方式时，应考虑
+    被告的「支付能力」、收入、资产、家庭负担。
+  （c）「分期支付」的违约
+    若被告未按分期计划支付，法院可以采取
+    「强制措施」，包括「藐视法庭」（contempt）、
+    「撤销缓刑」等。
+  （d）「罚金」的优先
+    罚金与赔偿、特别评估的支付顺序，由法院
+    确定。
+
+【原文：§ 3612 利息与罚款】
+(a) Notification of Receipt and Related Matters.—The clerk or the person designated under section 604(a)(18) of title 28 shall notify the Attorney General of each receipt of a payment with respect to which a certification is made under subsection (b), together with other appropriate information relating to such payment. The notification shall be provided—
+
+(1)
+
+ in such manner as may be agreed upon by the Attorney General and the Director of the Administrative Office of the United States Courts; and
+
+(2)
+
+ within 15 days after the receipt or at such other time as may be determined jointly by the Attorney General and the Director of the Administrative Office of the United States Courts.
+
+If the fifteenth day under paragraph (2) is a Saturday, Sunday, or legal public holiday, the clerk, or the person designated under section 604(a)(18) of title 28, shall provide notification not later than the next day that is not a Saturday, Sunday, or legal public holiday.
+
+(b) Information to be Included in Judgment; Judgment to be Transmitted to Attorney General.—
+
+(1) A judgment or order imposing, modifying, or remitting a fine or restitution order of more than $100 shall include—
+
+(A)
+
+ the name, social security account number, mailing address, and residence address of the defendant;
+
+(B)
+
+ the docket number of the case;
+
+(C)
+
+ the original amount of the fine or restitution order and the amount that is due and unpaid;
+
+(D)
+
+ the schedule of payments (if other than immediate payment is permitted under section 3572(d));
+
+(E)
+
+ a description of any modification or remission;
+
+(F)
+
+ if other than immediate payment is permitted, a requirement that, until the fine or restitution order is paid in full, the defendant notify the Attorney General of any change in the mailing address or residence address of the defendant not later than thirty days after the change occurs; and
+
+(G)
+
+ in the case of a restitution order, information sufficient to identify each victim to whom restitution is owed. It shall be the responsibility of each victim to notify the Attorney General, or the appropriate entity of the court, by means of a form to be provided by the Attorney General or the court, of any change in the victim’s mailing address while restitution is still owed the victim. The confidentiality of any information relating to a victim shall be maintained.
+
+(2)
+
+ Not later than ten days after entry of the judgment or order, the court shall transmit a certified copy of the judgment or order to the Attorney General.
+
+(c) Responsibility for Collection.—The Attorney General shall be responsible for collection of an unpaid fine or restitution concerning which a certification has been issued as provided in subsection (b). An order of restitution, pursuant to section 3556, does not create any right of action against the United States by the person to whom restitution is ordered to be paid. Any money received from a defendant shall be disbursed so that each of the following obligations is paid in full in the following sequence:
+
+(1)
+
+ A penalty assessment under section 3013 of title 18, United States Code.
+
+(2)
+
+ Restitution of all victims.
+
+(3)
+
+ All other fines, penalties, costs, and other payments required under the sentence.
+
+(d) Notification of Delinquency.—
+
+Within ten working days after a fine or restitution is determined to be delinquent as provided in section 3572(h), the Attorney General shall notify the person whose fine or restitution is delinquent, to inform the person of the delinquency.
+
+(e) Notification of Default.—
+
+Within ten working days after a fine or restitution is determined to be in default as provided in section 3572(i), the Attorney General shall notify the person defaulting to inform the person that the fine or restitution is in default and the entire unpaid balance, including interest and penalties, is due within thirty days.
+
+(f) Interest on Fines and restitution.—
+
+(1) In general.—
+
+The defendant shall pay interest on any fine or restitution of more than $2,500, unless the fine is paid in full before the fifteenth day after the date of the judgment. If that day is a Saturday, Sunday, or legal public holiday, the defendant shall be liable for interest beginning with the next day that is not a Saturday, Sunday, or legal public holiday.
+
+(2) Computation.—Interest on a fine shall be computed—
+
+(A)
+
+ daily (from the first day on which the defendant is liable for interest under paragraph (1)); and
+
+(B)
+
+ at a rate equal to the weekly average 1-year constant maturity Treasury yield, as published by the Board of Governors of the Federal Reserve System, for the calendar week preceding the first day on which the defendant is liable for interest under paragraph (1).
+
+(3) Modification of interest by court.—If the court determines that the defendant does not have the ability to pay interest under this subsection, the court may—
+
+(A)
+
+ waive the requirement for interest;
+
+(B)
+
+ limit the total of interest payable to a specific dollar amount; or
+
+(C)
+
+ limit the length of the period during which interest accrues.
+
+(g) Penalty for Delinquent Fine.—
+
+If a fine or restitution becomes delinquent, the defendant shall pay, as a penalty, an amount equal to 10 percent of the principal amount that is delinquent. If a fine or restitution becomes in default, the defendant shall pay, as a penalty, an additional amount equal to 15 percent of the principal amount that is in default.
+
+(h) Waiver of Interest or Penalty by Attorney General.—
+
+The Attorney General may waive all or part of any interest or penalty under this section or any interest or penalty relating to a fine imposed under any prior law if, as determined by the Attorney General, reasonable efforts to collect the interest or penalty are not likely to be effective.
+
+(i) Application of Payments.—
+
+Payments relating to fines and restitution shall be applied in the following order: (1) to principal; (2) to costs; (3) to interest; and (4) to penalties.
+
+(j) Evaluation of Offices of the United States Attorney and Department Components.—
+
+(1) In general.—
+
+The Attorney General shall, as part of the regular evaluation process, evaluate each office of the United States attorney and each component of the Department of Justice on the performance of the office or the component, as the case may be, in seeking and recovering restitution for victims under each provision of this title and the Controlled Substances Act (21 U.S.C. 801 et seq.) that authorizes restitution.
+
+(2) Requirement.—
+
+Following an evaluation under paragraph (1), each office of the United States attorney and each component of the Department of Justice shall work to improve the practices of the office or component, as the case may be, with respect to seeking and recovering restitution for victims under each provision of this title and the Controlled Substances Act (21 U.S.C. 801 et seq.) that authorizes restitution.
+
+(k) GAO Reports.—
+
+(1) Report.—
+
+Not later than 1 year after the date of enactment of this subsection, the Comptroller General of the United States shall prepare and submit to the Committee on the Judiciary of the House of Representatives and the Committee on the Judiciary of the Senate a report on restitution sought by the Attorney General under each provision of this title and the Controlled Substances Act (21 U.S.C. 801 et seq.) that authorizes restitution during the 3-year period preceding the report.
+
+(2) Contents.—The report required under paragraph (1) shall include statistically valid estimates of—
+
+(A)
+
+ the number of cases in which a defendant was convicted and the Attorney General could seek restitution under this title or the Controlled Substances Act (21 U.S.C. 801 et seq.);
+
+(B)
+
+ the number of cases in which the Attorney General sought restitution;
+
+(C)
+
+ of the cases in which the Attorney General sought restitution, the number of times restitution was ordered by the district courts of the United States;
+
+(D)
+
+ the amount of restitution ordered by the district courts of the United States;
+
+(E)
+
+ the amount of restitution collected pursuant to the restitution orders described in subparagraph (D);
+
+(F)
+
+ the percentage of restitution orders for which the full amount of restitution has not been collected; and
+
+(G)
+
+ any other measurement the Comptroller General determines would assist in evaluating how to improve the restitution process in Federal criminal cases.
+
+(3) Recommendations.—The report required under paragraph (1) shall include recommendations on the best practices for—
+
+(A)
+
+ requesting restitution in cases in which restitution may be sought under each provision of this title and the Controlled Substances Act (21 U.S.C. 801 et seq.) that authorizes restitution;
+
+(B)
+
+ obtaining restitution orders from the district courts of the United States; and
+
+(C)
+
+ collecting restitution ordered by the district courts of the United States.
+
+(4) Report.—
+
+Not later than 3 years after the date on which the report required under paragraph (1) is submitted, the Comptroller General of the United States shall prepare and submit to the Committee on the Judiciary of the House of Representatives and the Committee on the Judiciary of the Senate a report on the implementation by the Attorney General of the best practices recommended under paragraph (3).
+
+(Added Pub. L. 98–473, title II, § 212(a)(2), Oct. 12, 1984, 98 Stat. 2004; amended Pub. L. 100–185, § 11, Dec. 11, 1987, 101 Stat. 1283; Pub. L. 100–690, title VII, § 7082(c), (d), Nov. 18, 1988, 102 Stat. 4408; Pub. L. 101–647, title XXXV, § 3592, Nov. 29, 1990, 104 Stat. 4931; Pub. L. 104–132, title II, § 207(c)(2), Apr. 24, 1996, 110 Stat. 1237; Pub. L. 106–554, § 1(a)(7) [title III, § 307(b)], Dec. 21, 2000, 114 Stat. 2763, 2763A–635; Pub. L. 107–273, div. B, title IV, § 4002(b)(15), Nov. 2, 2002, 116 Stat. 1808; Pub. L. 114–324, § 18, Dec. 16, 2016, 130 Stat. 1962.)
+
+【中文全译（节译）】
+
+§ 3612（利息与罚款）
+  （a）利息
+    刑事罚金、赔偿令未按时支付的，须缴纳利息。
+    利率按财政部短期国债利率计算。
+  （b）「罚款」（penalty）
+    若被告未按时支付，法院可以科处「罚款」，
+    通常为未付金额的一定比例。
+  （c）「分期支付」的利息
+    分期支付的，利息按未付余额计算。
+  （d）「豁免」
+    法院可以在「特殊情形」下豁免利息或罚款。
+
+【原文：§ 3613 罚金的执行】
+(a) Enforcement.—The United States may enforce a judgment imposing a fine in accordance with the practices and procedures for the enforcement of a civil judgment under Federal law or State law. Notwithstanding any other Federal law (including section 207 of the Social Security Act), a judgment imposing a fine may be enforced against all property or rights to property of the person fined, except that—
+
+(1)
+
+ property exempt from levy for taxes pursuant to section 6334(a)(1), (2), (3), (4), (5), (6), (7), (8), (10), and (12) of the Internal Revenue Code of 1986 shall be exempt from enforcement of the judgment under Federal law;
+
+(2)
+
+ section 3014 of chapter 176 of title 28 shall not apply to enforcement under Federal law; and
+
+(3)
+
+ the provisions of section 303 of the Consumer Credit Protection Act (15 U.S.C. 1673) shall apply to enforcement of the judgment under Federal law or State law.
+
+(b) Termination of Liability.—
+
+The liability to pay a fine shall terminate the later of 20 years from the entry of judgment or 20 years after the release from imprisonment of the person fined, or upon the death of the individual fined. The liability to pay restitution shall terminate on the date that is the later of 20 years from the entry of judgment or 20 years after the release from imprisonment of the person ordered to pay restitution. In the event of the death of the person ordered to pay restitution, the individual’s estate will be held responsible for any unpaid balance of the restitution amount, and the lien provided in subsection (c) of this section shall continue until the estate receives a written release of that liability.
+
+(c) Lien.—
+
+A fine imposed pursuant to the provisions of subchapter C of chapter 227 of this title, an assessment imposed pursuant to section 2259A of this title, or an order of restitution made pursuant to sections [1] 2248, 2259, 2264, 2327, 3663, 3663A, or 3664 of this title, is a lien in favor of the United States on all property and rights to property of the person fined as if the liability of the person fined were a liability for a tax assessed under the Internal Revenue Code of 1986. The lien arises on the entry of judgment and continues for 20 years or until the liability is satisfied, remitted, set aside, or is terminated under subsection (b).
+
+(d) Effect of Filing Notice of Lien.—
+
+Upon filing of a notice of lien in the manner in which a notice of tax lien would be filed under section 6323(f)(1) and (2) of the Internal Revenue Code of 1986, the lien shall be valid against any purchaser, holder of a security interest, mechanic’s lienor or judgment lien creditor, except with respect to properties or transactions specified in subsection (b), (c), or (d) of section 6323 of the Internal Revenue Code of 1986 for which a notice of tax lien properly filed on the same date would not be valid. The notice of lien shall be considered a notice of lien for taxes payable to the United States for the purpose of any State or local law providing for the filing of a notice of a tax lien. A notice of lien that is registered, recorded, docketed, or indexed in accordance with the rules and requirements relating to judgments of the courts of the State where the notice of lien is registered, recorded, docketed, or indexed shall be considered for all purposes as the filing prescribed by this section. The provisions of section 3201(e) of chapter 176 of title 28 shall apply to liens filed as prescribed by this section.
+
+(e) Discharge of Debt Inapplicable.—
+
+No discharge of debts in a proceeding pursuant to any chapter of title 11, United States Code, shall discharge liability to pay a fine pursuant to this section, and a lien filed as prescribed by this section shall not be voided in a bankruptcy proceeding.
+
+(f) Applicability to Order of Restitution.—
+
+In accordance with section 3664(m)(1)(A) of this title, all provisions of this section are available to the United States for the enforcement of an order of restitution.
+
+(Added Pub. L. 98–473, title II, § 212(a)(2), Oct. 12, 1984, 98 Stat. 2005; amended Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 101–647, title XXXV, § 3593, Nov. 29, 1990, 104 Stat. 4931; Pub. L. 104–132, title II, § 207(c)(3), Apr. 24, 1996, 110 Stat. 1238; Pub. L. 114–324, § 2(b), Dec. 16, 2016, 130 Stat. 1948; Pub. L. 115–299, § 7(a), Dec. 7, 2018, 132 Stat. 4388.)
+
+【中文全译（节译）】
+
+§ 3613（罚金的执行）
+  （a）执行方式
+    罚金、赔偿令、特别评估，可以像「民事判决」
+    一样执行，包括：
+      · 扣押财产；
+      · 冻结账户；
+      · 扣押工资；
+      · 留置不动产。
+  （b）「联邦债务」的优先
+    刑事债务属于「联邦债务」，可以适用
+    Title 31 的行政抵销程序。
+  （c）「破产」的例外
+    刑事罚金与赔偿令通常不可通过破产解除。
+  （d）「豁免财产」
+    某些财产可以豁免执行，但范围有限。
+
+【逐款分析】
+
+1. 特别评估的「固定金额」
+   § 3013 的特别评估是固定金额（$100/$25/$5），
+   不考虑被告的支付能力。对低收入被告，$100
+   可能是一周的生活费；对高收入被告，$100
+   微不足道。固定金额的「形式平等」，掩盖了
+   「实质不平等」。
+
+2. 罚金的「支付能力」考虑
+   § 3572(b) 要求法院考虑被告的支付能力。但
+   实践中，法院可能更关注「惩罚」与「威慑」，
+   而不是「支付能力」。低收入被告可能被科处
+   超出其能力的罚金，导致「以罚代刑」或
+   「因罚致贫」。
+
+3. 利息与罚款的「累积」
+   § 3612 的利息与罚款，使未付罚金迅速膨胀。
+   对低收入被告，一次未付可能导致「利滚利」，
+   形成「刑事债务陷阱」。
+
+4. 执行的「无判决」
+   § 3613 允许刑事债务像民事判决一样执行，
+   包括扣押工资、冻结账户。对低收入被告，
+   这意味着「一次定罪，长期扣款」。
+
+5. 破产的「例外」
+   刑事罚金与赔偿令通常不可通过破产解除。
+   这与学生贷款、税款类似，构成「不可解除
+   债务」的又一类别。
+
+【压榨机制】
+
+  机制一：固定评估的「累退」。
+    $100 的特别评估，对低收入者是「重税」，
+    对高收入者是「零钱」。固定金额的设计，
+    使负担与支付能力脱钩。
+
+  机制二：「以罚代刑」的财政逻辑。
+    法院与地方政府依赖罚金收入，可能倾向于
+    科处更高罚金，而不是替代刑罚。这使
+    「刑事司法」部分变成「财政收入」工具。
+
+  机制三：利息与罚款的「贫困螺旋」。
+    未付罚金 → 利息 → 罚款 → 更难支付 →
+    更多利息。对现金流紧张的低收入者，
+    这是一个自我强化的循环。
+
+  机制四：执行的「长期化」。
+    工资扣押、账户冻结、退税抵销，可以持续
+    数年。低收入者可能在「还债」中度过
+    大部分成年生活。
+
+【判例与实证】
+
+  · 关于「罚金与支付能力」的判例，涉及
+    「 excessive fines」条款（第八修正案）
+    （待核实）。
+  · 关于「以罚代刑」的诉讼，涉及「贫困被告
+    因无法支付罚金而被监禁」的合宪性
+    （待核实，如 Bearden v. Georgia）。
+  · 公开数据：Fines and Fees Justice Center
+    的研究显示，刑事债务对低收入社区的影响
+    尤为严重（估计）。
+
+【改革建议】
+
+  1. 把特别评估改为「按收入比例」或「按日
+     罚金」（day fine），使负担与支付能力
+     挂钩。
+  2. 要求法院在科处罚金前进行「支付能力
+     审查」，并提供分期、社区服务等替代。
+  3. 限制利息与罚款的累积，设置上限。
+  4. 对低收入被告，允许刑事债务通过破产
+     解除，或建立「债务豁免」程序。
+  5. 禁止「因无法支付罚金而监禁」，改用
+     替代措施。
+
+
+================================================================================
+   第二章  司法救济：IFP 与「三振出局」
+   §§ 1915、1915A
+================================================================================
+
+【原文：§ 1915 贫困者诉讼】
+(a)
+
+(1)
+
+ Subject to subsection (b), any court of the United States may authorize the commencement, prosecution or defense of any suit, action or proceeding, civil or criminal, or appeal therein, without prepayment of fees or security therefor, by a person who submits an affidavit that includes a statement of all assets such prisoner possesses that the person is unable to pay such fees or give security therefor. Such affidavit shall state the nature of the action, defense or appeal and affiant’s belief that the person is entitled to redress.
+
+(2)
+
+ A prisoner seeking to bring a civil action or appeal a judgment in a civil action or proceeding without prepayment of fees or security therefor, in addition to filing the affidavit filed under paragraph (1), shall submit a certified copy of the trust fund account statement (or institutional equivalent) for the prisoner for the 6-month period immediately preceding the filing of the complaint or notice of appeal, obtained from the appropriate official of each prison at which the prisoner is or was confined.
+
+(3)
+
+ An appeal may not be taken in forma pauperis if the trial court certifies in writing that it is not taken in good faith.
+
+(b)
+
+(1) Notwithstanding subsection (a), if a prisoner brings a civil action or files an appeal in forma pauperis, the prisoner shall be required to pay the full amount of a filing fee. The court shall assess and, when funds exist, collect, as a partial payment of any court fees required by law, an initial partial filing fee of 20 percent of the greater of—
+
+(A)
+
+ the average monthly deposits to the prisoner’s account; or
+
+(B)
+
+ the average monthly balance in the prisoner’s account for the 6-month period immediately preceding the filing of the complaint or notice of appeal.
+
+(2)
+
+ After payment of the initial partial filing fee, the prisoner shall be required to make monthly payments of 20 percent of the preceding month’s income credited to the prisoner’s account. The agency having custody of the prisoner shall forward payments from the prisoner’s account to the clerk of the court each time the amount in the account exceeds $10 until the filing fees are paid.
+
+(3)
+
+ In no event shall the filing fee collected exceed the amount of fees permitted by statute for the commencement of a civil action or an appeal of a civil action or criminal judgment.
+
+(4)
+
+ In no event shall a prisoner be prohibited from bringing a civil action or appealing a civil or criminal judgment for the reason that the prisoner has no assets and no means by which to pay the initial partial filing fee.
+
+(c)
+
+ Upon the filing of an affidavit in accordance with subsections (a) and (b) and the prepayment of any partial filing fee as may be required under subsection (b), the court may direct payment by the United States of the expenses of (1) printing the record on appeal in any civil or criminal case, if such printing is required by the appellate court; (2) preparing a transcript of proceedings before a United States magistrate judge in any civil or criminal case, if such transcript is required by the district court, in the case of proceedings conducted under section 636(b) of this title or under section 3401(b) of title 18, United States Code; and (3) printing the record on appeal if such printing is required by the appellate court, in the case of proceedings conducted pursuant to section 636(c) of this title. Such expenses shall be paid when authorized by the Director of the Administrative Office of the United States Courts.
+
+(d)
+
+ The officers of the court shall issue and serve all process, and perform all duties in such cases. Witnesses shall attend as in other cases, and the same remedies shall be available as are provided for by law in other cases.
+
+(e)
+
+(1)
+
+ The court may request an attorney to represent any person unable to afford counsel.
+
+(2) Notwithstanding any filing fee, or any portion thereof, that may have been paid, the court shall dismiss the case at any time if the court determines that—
+
+(A)
+
+ the allegation of poverty is untrue; or
+
+(B) the action or appeal—
+
+(i)
+
+ is frivolous or malicious;
+
+(ii)
+
+ fails to state a claim on which relief may be granted; or
+
+(iii)
+
+ seeks monetary relief against a defendant who is immune from such relief.
+
+(f)
+
+(1)
+
+ Judgment may be rendered for costs at the conclusion of the suit or action as in other proceedings, but the United States shall not be liable for any of the costs thus incurred. If the United States has paid the cost of a stenographic transcript or printed record for the prevailing party, the same shall be taxed in favor of the United States.
+
+(2)
+
+(A)
+
+ If the judgment against a prisoner includes the payment of costs under this subsection, the prisoner shall be required to pay the full amount of the costs ordered.
+
+(B)
+
+ The prisoner shall be required to make payments for costs under this subsection in the same manner as is provided for filing fees under subsection (a)(2).
+
+(C)
+
+ In no event shall the costs collected exceed the amount of the costs ordered by the court.
+
+(g)
+
+ In no event shall a prisoner bring a civil action or appeal a judgment in a civil action or proceeding under this section if the prisoner has, on 3 or more prior occasions, while incarcerated or detained in any facility, brought an action or appeal in a court of the United States that was dismissed on the grounds that it is frivolous, malicious, or fails to state a claim upon which relief may be granted, unless the prisoner is under imminent danger of serious physical injury.
+
+(h)
+
