@@ -1,0 +1,975 @@
+================================================================================
+                    美国法典通读研究 · 扩充卷
+              卷02  Title 8（移民与国籍）— 移民福利限制
+================================================================================
+
+本卷覆盖：8 U.S.C. §§ 1601-1646（Chapter 14，"Welfare and Immigration"
+福利与移民），以及关键交叉条款 §1182(a)(4)（公共负担 inadmissibility）、
+§1227/§1255（驱逐与调整身份）。
+
+核心命题：1996 年《个人责任与工作机会协调法》（PRWORA，Pub. L. 104-193）
+第四编把"移民福利限制"建构为一道**五层过滤网**，使合法移民在"纳税"
+与"福利"之间长期失衡。本卷逐层拆解：
+
+  第1层  资格过滤（§ 1611 非合格移民禁领）
+  第2层  时间过滤（§ 1612 合格移民 5 年等待）
+  第3层  州选择过滤（§ 1613/§ 1621 州可自行限制）
+  第4层  赞助人归因过滤（§ 1631 赞助人收入归属）
+  第5层  验证与身份过滤（§ 1642 资格验证；§ 1182(a)(4) 公共负担）
+
+七段式结构（沿用全书规范）：
+  【甲】立法背景  【乙】条文原文（英）  【丙】中文全译
+  【丁】逐款分析  【戊】判例  【己】数据  【庚】压榨机制与改革
+
+================================================================================
+                                卷 02 目 录
+================================================================================
+
+第一章  § 1601 — 国会政策声明："自给自足"原则
+第二章  § 1611 — 非合格移民禁领联邦公共福利
+第三章  § 1612 — 合格移民的"指定联邦计划"与 5 年等待
+第四章  § 1613 — 州与地方公共福利
+第五章  § 1621 / § 1622 — 州对合格移民的裁量权与追溯适用
+第六章  § 1631 — 赞助人收入与资源的归属
+第七章  § 1641 — "合格移民"的定义
+第八章  § 1642 / § 1643 — 资格验证与信息报告
+第九章  § 1645 / § 1646 — 5 年等待的例外
+第十章  § 1182(a)(4) — 公共负担（public charge）规则
+第十一章  本卷综合：合法移民的"纳税无福利"结构
+
+================================================================================
+第一章  § 1601 — 国会政策声明："自给自足"原则
+================================================================================
+
+1.1 立法背景
+
+§ 1601 是 Chapter 14 的"政策声明"（statements of national policy），
+只有短短七款，却奠定了整个 1996 年移民福利改革的思想基础。开篇即宣称：
+"自给自足（self-sufficiency）自美国最早的移民法以来，一直是美国移民法的
+基本原则。"这句话的法律效果，是把"移民不应依赖公共资源"确立为一项
+**"压倒性政府利益"（compelling government interest）**——从而为后续
+一系列福利限制条款提供"宪法审查"上的正当性。
+
+必须理解的历史语境：1996 年，国会同时通过 PRWORA（福利改革）和
+IIRIRA（非法移民改革与移民责任法）。前者削减福利，后者收紧移民。两法
+在"移民 + 福利"的交汇处，诞生了本卷要分析的 Chapter 14。它标志着美国
+福利政策从"普适主义"（universalism）向"选择性排斥"（selective
+exclusion）的根本转向。
+
+1.2 条文原文与中文全译
+
+【乙】条文原文（8 U.S.C. § 1601）：
+
+"""
+The Congress makes the following statements concerning national policy with
+respect to welfare and immigration:
+(1) Self-sufficiency has been a basic principle of United States
+immigration law since this country's earliest immigration statutes.
+(2) It continues to be the immigration policy of the United States that—
+(A) aliens within the Nation's borders not depend on public resources to
+meet their needs, but rather rely on their own capabilities and the
+resources of their families, their sponsors, and private organizations, and
+(B) the availability of public benefits not constitute an incentive for
+immigration to the United States.
+(3) Despite the principle of self-sufficiency, aliens have been applying
+for and receiving public benefits from Federal, State, and local
+governments at increasing rates.
+(4) Current eligibility rules for public assistance and unenforceable
+financial support agreements have proved wholly incapable of assuring that
+individual aliens not burden the public benefits system.
+(5) It is a compelling government interest to enact new rules for
+eligibility and sponsorship agreements in order to assure that aliens be
+self-reliant in accordance with national immigration policy.
+(6) It is a compelling government interest to remove the incentive for
+illegal immigration provided by the availability of public benefits.
+(7) ... a State that chooses to follow the Federal classification ...
+shall be considered to have chosen the least restrictive means available
+for achieving the compelling governmental interest of assuring that aliens
+be self-reliant ...
+"""
+
+【丙】中文全译：
+
+"""
+国会就福利与移民方面的国家政策作出如下声明：
+(1) 自美国最早的移民法以来，"自给自足"一直是美国移民法的基本原则。
+(2) 美国的移民政策继续是——
+(A) 美国境内的外国人不得依赖公共资源满足其需求，而应依靠其自身能力、
+家庭资源、赞助人及私人组织；且
+(B) 公共福利的可获得性不构成移民美国的一种诱因。
+(3) 尽管存在自给自足原则，外国人一直在以持续上升的比例申请并从联邦、
+州和地方政府领取公共福利。
+(4) 现行公共援助资格规则与无法执行的财政支持协议，已被证明完全无法
+确保个别外国人不成为公共福利体系的负担。
+(5) 制定新的资格规则与赞助协议、以确保外国人依国家移民政策实现自立，
+是一项压倒性的政府利益。
+(6) 消除公共福利的可获得性所提供的非法移民诱因，是一项压倒性的政府利益。
+(7) ……选择遵循联邦分类、以确定此类外国人获得公共援助资格的州，应被视为
+已选择"可用的最小限制手段"，以实现"确保外国人依国家移民政策自立"这一
+压倒性政府利益。
+"""
+
+1.3 逐款分析："自给自足"的三重修辞
+
+**修辞一："自给自足"的历史虚构。** 条文称"自给自足自最早移民法以来即为
+基本原则"。这一说法在史实上值得质疑：美国早期移民政策（如 1882 年《排华
+法案》之前）并无系统的"自给自足"要求，"公共负担"排除（public charge）
+直到 1882 年《移民法》才出现。把"自给自足"追溯到"最早"，是一种"历史
+正当化"（historical legitimation）——通过诉诸"传统"，把一项 1996 年的
+新政包装为"古老原则"。
+
+**修辞二："福利即诱因"的因果假设。** 第 (2)(B) 款宣称"公共福利的可获得性
+不构成移民诱因"。这一假设未经实证检验，却被写入法律。经济学研究反复
+表明，移民的主要驱动因素是"劳动力需求、家庭团聚、庇护"，而非"福利"。
+把"福利"设为"诱因"，实质是"归因错误"（misattribution）——用"福利
+吸引懒惰移民"的叙事，掩盖"劳动力市场剥削移民"的现实。
+
+**修辞三："压倒性利益"的审查标准。** 第 (5)(6) 款反复使用"compelling
+government interest"（压倒性政府利益）——这是美国宪法"严格审查"
+（strict scrutiny）的标准。通过把"移民自给自足"上升为"压倒性利益"，
+国会为后续"限制移民福利"的立法提供了"合宪性盾牌"。第 (7) 款更进一步，
+宣称"遵循联邦分类的州"已"选择最小限制手段"——这实际上是在"预告"
+§ 1613/§ 1621 的"州裁量权"，并预先为其"合宪"辩护。
+
+1.4 判例与数据
+
+判例方面，§ 1601 本身是"政策声明"，不直接创设权利，法院通常不以其为
+"诉因"。但它是后续条款（§ 1611 等）"合宪性"论证的背景。最高法院在
+涉及"移民福利"的案件中（如 Mathews v. Diaz, 426 U.S. 67 (1976)），
+确立了"国会对移民福利有广泛裁量权"的原则——联邦可对外国人"区别对待"，
+而州则受"平等保护"约束（Plyler v. Doe, 457 U.S. 202 (1982) 涉及
+教育）。§ 1601 的"自给自足"话语，正是这一"联邦裁量"传统的延续。
+
+数据方面（估计）：1996 年后，合法移民使用"现金福利"（TANF/SSI）的比例
+显著下降，而"劳动参与率"上升。但"贫困率"并未同步下降——说明"福利限制"
+减少了"依赖"，却未减少"贫困"。
+
+1.5 压榨机制与改革
+
+**压榨机制：把"结构性贫困"归因于"移民不自立"。** § 1601 的整套修辞，
+把"移民贫困"界定为"个人不自给自足"的问题，而非"低工资、语言障碍、
+歧视、身份不稳定"等结构问题。这一"归因"使"削减福利"显得"正当"，
+却使"移民贫困"更加"隐形"。
+
+**改革建议：**
+（一）删除"福利即诱因"的未经验证假设，改以"实证评估"（evidence-based）
+决定福利政策。
+（二）把"自给自足"从"个人义务"改为"社会支持"——承认"语言培训、
+职业认证、法律援助"是"自给自足"的前提。
+（三）明确"移民福利限制"不得导致"儿童饥饿、公共卫生危机"等"外部性"。
+
+================================================================================
+第二章  § 1611 — 非合格移民禁领联邦公共福利
+================================================================================
+
+2.1 立法背景
+
+§ 1611 是 Chapter 14 的"第一道闸门"：它规定"非合格移民"（not a
+qualified alien）**不得领取任何"联邦公共福利"**（Federal public
+benefit）。所谓"合格移民"，由 § 1641 定义（合法永久居民、难民、
+庇护者等）；"非合格移民"则包括"无证移民、临时访客、学生、外交官、
+假释者（部分）"等。这一条款的实质是：**把"身份"作为"福利资格"的
+前置条件**——没有"合格身份"，就没有"福利权利"，无论其"纳税""工作"
+"居住"多久。
+
+2.2 条文原文与中文全译
+
+【乙】条文原文（8 U.S.C. § 1611(a)(b)(c)）：
+
+"""
+(a) In generalNotwithstanding any other provision of law and except as
+provided in subsection (b), an alien who is not a qualified alien (as
+defined in section 1641 of this title) is not eligible for any Federal
+public benefit (as defined in subsection (c)).
+
+(b) Exceptions
+(1) Subsection (a) shall not apply with respect to the following Federal
+public benefits:
+(A) Medical assistance under title XIX ... for care and services that are
+necessary for the treatment of an emergency medical condition ...
+(B) Short-term, non-cash, in-kind emergency disaster relief.
+(C) Public health assistance ... for immunizations ... and for testing and
+treatment of symptoms of communicable diseases ...
+(D) Programs, services, or assistance (such as soup kitchens, crisis
+counseling and intervention, and short-term shelter) specified by the
+Attorney General ... which (i) deliver in-kind services at the community
+level ...; and (ii) are necessary for the protection of life or safety.
+
+(2) ... [exceptions for certain programs]
+(c) "Federal public benefit" defined ... [means any grant, contract,
+loan, professional license, or commercial license provided by an agency
+of the United States or by appropriated funds of the United States; and
+any retirement, welfare, health, disability, public or assisted housing,
+postsecondary education, food assistance, unemployment benefit, or any
+other similar benefit ...]
+"""
+
+【丙】中文全译：
+
+"""
+(a) 一般规定——尽管有任何其他法律规定，除 (b) 款另有规定外，非"合格
+移民"（依本编 § 1641 定义）不得领取任何"联邦公共福利"（依 (c) 款定义）。
+
+(b) 例外
+(1) (a) 款不适用于下列联邦公共福利：
+(A) 《社会保障法》第十九编项下的医疗援助……用于治疗紧急医疗状况所必需的
+护理与服务……
+(B) 短期的、非现金的、实物的紧急救灾援助。
+(C) 公共卫生援助……用于可免疫疾病的免疫接种，以及传染病症状的检测与治疗……
+(D) 经司法部长指定的项目、服务或援助（如施汤厨房、危机咨询与干预、短期
+收容所）……其 (i) 在社区层面提供实物服务……；(ii) 为保护生命或安全
+所必需。
+
+(c) "联邦公共福利"的定义……[指美国任何机构或美国拔款提供的任何赠与、
+合同、贷款、专业执照或商业执照；以及任何退休、福利、健康、残疾、
+公共或援助性住房、高等教育、食品援助、失业救济或任何其他类似福利……]
+"""
+
+2.3 逐款分析：身份作为"福利门槛"
+
+**（一）"Notwithstanding any other provision of law"（尽管有任何其他
+法律规定）。** 这一开头语（所谓的"notwithstanding clause"）赋予 § 1611
+**凌驾性效力**——它可以"覆盖"其他法律（如《社会保障法》）中的"福利
+资格"规定。这意味着：即使某移民依"其他法律"本可领取某项福利，§ 1611
+也会"一举剥夺"。这是立法技术上的"强势"设计。
+
+**（二）例外的"狭窄"与"人道底线"。** § 1611(b) 的例外仅限于：紧急
+医疗（§ 1396b(v)(3)）、紧急救灾、公共卫生（免疫/传染病）、"保护生命
+或安全"的社区服务（施汤厨房、危机咨询、短期收容）。这些例外反映了一种
+"底线伦理"：**即使"非合格移民"，也不能"见死不救"**。但"底线"之外，
+一切"福利"（食品援助、住房、教育、失业救济）均被"关闭"。
+
+**（三）"联邦公共福利"的宽泛定义。** § 1611(c) 把"联邦公共福利"定义
+得极广：不仅包括"现金福利"，还包括"退休、健康、残疾、住房、高等教育、
+食品援助、失业救济"等。这意味着：一个"无证移民"即使"合法纳税"，
+也"无权"领取"失业救济""食品券""住房补贴"。这种"纳税—福利"的
+**不对称**，正是"无代表不纳税"（no taxation without representation）
+悖论的现代翻版：**纳税，但无福利；无福利，但纳税。**
+
+2.4 判例与数据
+
+判例方面，§ 1611 的"合宪性"较少受挑战（因联邦对移民福利有广泛裁量权，
+Mathews v. Diaz）。但"例外"的适用（如"紧急医疗"的范围）曾有诉讼
+（待核实具体案名）。数据方面（估计）：无证移民每年缴纳的"州与地方税"
+约 120 亿美元，"联邦税"（含社保税）约 130 亿美元；但其"福利使用"
+（除紧急医疗外）极低。
+
+2.5 压榨机制与改革
+
+**压榨机制：以"身份"为名，行"排斥"之实。** § 1611 使"身份"成为
+"福利资格"的"一票否决"条件。一个"无证移民"即使"工作十年、纳税十年"，
+一旦"失业"或"生病"，也"无权"领取"失业救济"或"医疗补助"（除紧急
+医疗）。这制造了"纳税却无保障"的"结构性脆弱"。
+
+**改革建议：**
+（一）把"紧急医疗例外"扩展到"慢性病管理"与"预防保健"，避免"小病拖成
+大病"。
+（二）承认"纳税贡献"——对"长期居住、持续纳税"的移民（无论身份），
+给予"有限福利资格"（如"失业救济"）。
+（三）把"施汤厨房"等"社区服务例外"扩展到"食品援助"，避免"饥饿"。
+
+
+
+================================================================================
+第三章  § 1612 — 合格移民的"指定联邦计划"与 5 年等待
+================================================================================
+
+3.1 立法背景
+
+§ 1611 管的是"非合格移民"（一律禁领），§ 1612 管的是"合格移民"
+（qualified alien，如绿卡持有者）。二者的关系是：**合格移民并非"自动
+享有全部联邦福利"，而只对"指定的联邦计划"（designated Federal
+programs）享有"有条件的资格"。** 具体而言：
+
+- 对"SSI（补充保障收入）、SNAP（食品券）、TANF（贫困家庭临时援助）"
+  等"指定计划"，合格移民原则上在"入境后 5 年内"不得领取（§ 1612(a)）；
+- 对"Medicaid（医疗补助）"等计划，难民/庇护者享有"7 年"过渡期
+  （§ 1612(a)(2)(A)(i)）；
+- 对"已工作满 40 个合格季度（40 qualifying quarters，约 10 年）"的
+  永久居民，可"豁免"5 年等待（§ 1612(a)(2)(B)）；
+- 对某些"指定计划"，州可自行决定"资格"（§ 1612(b)）。
+
+本章要揭示：**"5 年等待"（five-year bar）的本质，是一种"惩罚性
+时间门槛"**——它把"移民"与"福利"之间的"时间差"制度化，使新移民在
+最脆弱的"落地期"（语言不通、工作未稳、家庭负担重）恰恰"无福利可依"。
+
+3.2 条文原文与中文全译
+
+【乙】条文原文（8 U.S.C. § 1612(a)(1)(2)，节选）：
+
+"""
+(a) Limited eligibility for specified Federal programs
+(1) In generalNotwithstanding any other provision of law and except as
+provided in paragraph (2), an alien who is a qualified alien (as defined
+in section 1641 of this title) is not eligible for any specified Federal
+program (as defined in paragraph (3)).
+
+(2) Exceptions
+(A) Time-limited exception for refugees and asyleesWith respect to the
+specified Federal programs described in paragraph (3), paragraph (1) shall
+not apply to an alien until 7 years after the date—
+(i) an alien is admitted to the United States as a refugee ...;
+(ii) an alien is granted asylum ...;
+...
+(B) Certain permanent resident aliensParagraph (1) shall not apply to an
+alien who—
+(i) is lawfully admitted to the United States for permanent residence
+...; and
+(ii)(I) has worked 40 qualifying quarters of coverage as defined under
+title II of the Social Security Act ... or can be credited with such
+quarters ...
+"""
+
+【丙】中文全译：
+
+"""
+(a) 对指定联邦计划的有限资格
+(1) 一般规定——尽管有任何其他法律规定，除第 (2) 段另有规定外，属于
+"合格移民"（依本编 § 1641 定义）的外国人，不得领取任何"指定联邦计划"
+（依第 (3) 段定义）。
+
+(2) 例外
+(A) 难民与庇护者的时限例外——对于第 (3) 段所述指定联邦计划，第 (1) 段
+在外国人自下列日期起 7 年内不适用：
+(i) 作为难民获准进入美国……；
+(ii) 获得庇护……；
+……
+(B) 某些永久居民——第 (1) 段不适用于符合下列条件的外国人：
+(i) 依《移民与国籍法》获准作为永久居民进入美国……；且
+(ii)(I) 依《社会保障法》第二编的定义，已工作满 40 个"合格保险季度"
+……或可计入此类季度……
+"""
+
+3.2.1 指定联邦计划的范围（§ 1612(b)(3)）
+
+§ 1612 将"指定联邦计划"定义为六类，包括：
+- SSI（补充保障收入，§ 1381 et seq.）；
+- SNAP（食品券，7 U.S.C. § 2012 定义）；
+- TANF（贫困家庭临时援助，§ 601 et seq.）；
+- Medicaid（医疗补助，§ 1396 et seq.，例外见 § 1612(a)(2)(A)(i)）；
+- 若干"住房、职业培训"等计划（具体见条文）；
+- 其他由部长指定的计划。
+
+这一"指定"清单的"选择"极有讲究：**它把"最核心的现金/福利援助"（SSI、
+SNAP、TANF、Medicaid）列为"指定"，从而在新移民"落地期"直接"关上
+大门"。** 而"紧急医疗""社区服务"等"底线"项目，则被 § 1611(b) 作为
+"例外"保留——形成"救急不救穷"的"底线伦理"。
+
+3.3 逐款分析："5 年等待"的三重效果
+
+**（一）"落地期"的"福利真空"。** 新移民"落地"后的前 5 年，往往是
+"语言不通、工作未稳、育儿负担重"的"脆弱期"。5 年等待使他们在这一时期
+"无 SNAP、无 Medicaid、无 TANF"——只能依赖"家庭、赞助人、私人慈善"。
+而"赞助人"（sponsor）的"财政支持"往往"难以执行"（§ 1631 的"归因"
+使其"收入"被"计入"，反而"减少"移民的"福利资格"，见第六章）。
+
+**（二）"40 个季度"的"工作门槛"。** § 1612(a)(2)(B) 规定：工作满
+"40 个合格保险季度"（约 10 年）的永久居民，可"豁免"5 年等待。这一
+"豁免"看似"奖励工作"，实则"惩罚不工作"：一个"家庭主妇""残疾人"
+"老年人"移民，若"无工作记录"，则"永远"无法"豁免"——即使其"配偶"
+"子女"已"工作多年"（§ 1612(a)(2)(B)(ii)(II) 允许"配偶/父母"的
+季度"计入"，但条件严格）。
+
+**（三）"7 年"与"5 年"的"差别待遇"。** 难民/庇护者享有"7 年"的
+"Medicaid 过渡期"，而其他合格移民只有"5 年"（甚至"无"）。这一"差别"
+反映了"难民"的"特殊脆弱性"（被迫逃离、无法返乡），但也制造了"移民
+内部"的"等级制"——"难民"比"绿卡持有者"更"值得"帮助。
+
+3.4 判例与数据
+
+判例方面，§ 1612 的"合宪性"争议较少（联邦裁量权）。但"40 个季度"的
+"计入规则"曾有诉讼（待核实）。数据方面（估计）：5 年等待使新移民的
+"福利使用率"大幅下降，但"贫困率"上升；"难民"的"Medicaid 使用率"
+高于"其他移民"，但"7 年后"骤降。
+
+3.5 压榨机制与改革
+
+**压榨机制：以"时间"为门槛，制造"落地期"的"福利真空"。** 5 年等待
+使新移民在"最需要帮助"时"无依无靠"，迫使其"接受低薪、高危工作"，
+从而"补贴"了"低端劳动力市场"。
+
+**改革建议：**
+（一）**取消 5 年等待**，或至少对"儿童、孕妇、残疾人"豁免。
+（二）**把"40 个季度"改为"实际居住年限"**（如 5 年），避免"惩罚
+不工作者"。
+（三）**统一难民与其他移民的"过渡期"**，避免"等级制"。
+
+
+================================================================================
+第四章  § 1613 — 州与地方公共福利
+================================================================================
+
+4.1 立法背景
+
+§ 1611（联邦福利）与 § 1613（州与地方福利）是"双轨制"：前者管"联邦钱"，
+后者管"州与地方钱"。二者的"逻辑"相同——"非合格移民禁领"，但"例外"
+与"裁量"不同。§ 1613 规定：非合格移民"不得领取任何州或地方公共福利"，
+但"州可通过法律"（enacted after 1996）"明确豁免"某些"福利"。
+
+这一"You can opt out"的设计，使"移民福利"变成"50 州 50 法"的"碎片化"
+局面：有的州"慷慨"（如加州，为无证移民提供"州资助的 Medicaid"），
+有的州"严苛"（如得州，几乎"零福利"）。
+
+4.2 条文原文与中文全译
+
+【乙】条文原文（8 U.S.C. § 1613(a)(b)(c)）：
+
+"""
+(a) In generalNotwithstanding any other provision of law and except as
+provided in subsection (b), an alien who is not a qualified alien (as
+defined in section 1641 of this title) is not eligible for any State or
+local public benefit (as defined in subsection (c)).
+
+(b) Exceptions
+(1) Subsection (a) shall not apply with respect to the following State or
+local public benefits:
+(A) Medical assistance ... for care and services that are necessary for
+the treatment of an emergency medical condition ...
+(B) Short-term, non-cash, in-kind emergency disaster relief.
+(C) Programs, services, or assistance (such as soup kitchens, crisis
+counseling and intervention, and short-term shelter) specified by the
+Attorney General ... which ... deliver in-kind services at the community
+level; and ... are necessary for the protection of life or safety.
+
+(c) "State or local public benefit" defined ... [means any grant,
+contract, loan, professional license, or commercial license provided by an
+agency of a State or local government or by appropriated funds of a State
+or local government; and any retirement, welfare, health, disability,
+public or assisted housing, postsecondary education, food assistance,
+unemployment benefit, or any other similar benefit ...]
+"""
+
+【丙】中文全译：
+
+"""
+(a) 一般规定——尽管有任何其他法律规定，除 (b) 款另有规定外，非"合格
+移民"不得领取任何"州或地方公共福利"（依 (c) 款定义）。
+
+(b) 例外
+(1) (a) 款不适用于下列州或地方公共福利：
+(A) 医疗援助……用于治疗紧急医疗状况所必需的护理与服务……
+(B) 短期的、非现金的、实物的紧急救灾援助。
+(C) 经司法部长指定的项目、服务或援助（如施汤厨房、危机咨询与干预、
+短期收容所）……其在社区层面提供实物服务……；且……为保护生命或安全
+所必需。
+
+(c) "州或地方公共福利"的定义……[指州或地方政府机构或州或地方政府拔款
+提供的任何赠与、合同、贷款、专业执照或商业执照；以及任何退休、福利、
+健康、残疾、公共或援助性住房、高等教育、食品援助、失业救济或任何其他
+类似福利……]
+"""
+
+4.3 逐款分析：州裁量权的"双刃剑"
+
+**（一）"州裁量"的"福利碎片化"。** § 1613 允许各州"自行决定"是否
+"豁免"非合格移民的"福利"。这导致"福利地图"的"碎片化"：在加州，
+无证移民可能"获得"州资助的"产前护理"；在得州，同样的人"一无所获"。
+"能否获得基本保障"取决于"住在哪个州"——这是"地域彩票"（geographic
+lottery）的典型。
+
+**（二）"州裁量"的"政治激励"。** "州裁量"也给"反移民政治"提供了
+"舞台"：一些州通过"严格限制"来"迎合"选民，而"削减"的代价由"移民"
+（尤其"儿童""孕妇"）承担。这使"移民福利"成为"州政治"的"牺牲品"。
+
+**（三）"例外"的"底线"。** § 1613(b) 的例外（紧急医疗、救灾、
+社区服务）与 § 1611(b) 相同，反映"底线伦理"：即使"最严苛的州"，
+也"不能见死不救"。但"底线"之外，一切"福利"皆为"州裁量"。
+
+4.4 判例与数据
+
+判例方面，州"福利限制"的合宪性诉讼较多，法院多支持州"裁量权"
+（待核实）。数据方面（估计）：加州"州资助 Medicaid"覆盖约 100 万
+无证移民；而得州"几乎不提供"。
+
+4.5 压榨机制与改革
+
+**压榨机制：以"州裁量"为名，制造"地域不平等"。** "能否获得基本
+保障"取决于"所在州"，使"移民"成为"州政治"的"人质"。
+
+**改革建议：**
+（一）**联邦设定"最低保护线"**（如"所有州必须为孕妇、儿童提供产前
+护理与疫苗"），减少"地域彩票"。
+（二）**建立"州福利差异"的"报告制度"**，让公众"看见"不平等。
+（三）**把"紧急医疗"扩展到"慢性病管理"**，避免"小病拖成大病"。
+
+
+================================================================================
+第五章  § 1621 / § 1622 — 州对合格移民的裁量权与追溯适用
+================================================================================
+
+5.1 立法背景
+
+§ 1621 规定：对"合格移民"（qualified alien），各州可"自行决定"
+其"州福利资格"（determine the eligibility），但"不得"对"1996 年
+8 月 22 日之前"入境的移民"施加"额外限制"（grandfathering，祖父条款）。
+§ 1622 则规定：§ 1611、§ 1612、§ 1613 的"福利限制"**可追溯适用**
+（retroactive），即"可适用于"1996 年之前"已入境"的移民——但"祖父
+条款"（§ 1621）对此"设限"。
+
+二者的关系是：**"州裁量"与"祖父条款"相互"拉扯"**——州可"限制"合格
+移民，但对"老移民"（1996 年前入境）须"网开一面"。
+
+5.2 条文原文与中文全译（节选）
+
+【乙】条文原文（§ 1621(a)(1)，节选）：
+
+"""
+(a) In generalNotwithstanding any other provision of law, a State may
+determine the eligibility for any State public benefits of an alien who is
+a qualified alien (as defined in section 1641 of this title) ... and,
+notwithstanding any other provision of law, a State may determine the
+eligibility for any State public benefits of an alien who is not a
+qualified alien ... if the alien is ... [certain categories].
+"""
+
+【丙】中文全译：
+
+"""
+(a) 一般规定——尽管有任何其他法律规定，州可确定属于"合格移民"
+（依本编 § 1641 定义）的外国人获得任何州公共福利的资格……；尽管有任何
+其他法律规定，对于属于……[某些类别]的非合格移民，州亦可确定其获得任何
+州公共福利的资格。
+"""
+
+5.3 逐款分析：祖父条款的"代际不公"
+
+**（一）§ 1621 的"州裁量"：合格移民也"不保险"。** 许多人误以为"绿卡
+持有者"可"自动"领取"州福利"。但 § 1621 明确：州可"自行决定"其"州
+福利资格"。这意味着：一个"绿卡持有者"在"严苛州"可能"无资格"领取
+"州资助的 Medicaid"，而在"慷慨州"可能"有资格"。
+
+**（二）§ 1622 的"追溯适用"：老移民的"不安"。** § 1622 规定：限制
+"可追溯"适用于"1996 年前入境"的移民。这对"老移民"（已在美国生活多年）
+是"晴天霹雳"——他们可能"突然"失去"福利"。所幸 § 1621 的"祖父条款"
+（grandfathering）为"1996 年前入境者"提供"缓冲"，但"缓冲"的"范围"
+与"期限"因"福利种类"而异，复杂难懂。
+
+**（三）"代际不公"的"结构"。** "祖父条款"使"老移民"（1996 年前）
+"享有"更多"福利"，而"新移民"（1996 年后）"受限"更多。这制造了
+"移民内部"的"代际不公"——"早来者"比"晚来者"更"幸运"。
+
+5.4 判例与数据
+
+判例方面，§ 1621/§ 1622 的"祖父条款"适用曾有诉讼（待核实）。数据
+方面（估计）：1996 年后，"合格移民"的"州福利使用率"下降，但"各州
+差异"极大。
+
+5.5 压榨机制与改革
+
+**压榨机制：以"州裁量"与"追溯"制造"老移民"与"新移民"的"双重不安"。**
+州可"限制"合格移民，追溯可"剥夺"老移民——使"绿卡"也"不意味着"
+"福利安全"。
+
+**改革建议：**
+（一）**明确"祖父条款"的"范围"与"期限"**，让"老移民"有"稳定预期"。
+（二）**限制"追溯适用"**，避免"突然剥夺"。
+（三）**联邦设定"合格移民最低福利线"**，减少"州裁量"的"碎片化"。
+
+
+
+================================================================================
+第六章  § 1631 — 赞助人收入与资源的归属
+================================================================================
+
+6.1 立法背景
+
+§ 1631 是 Chapter 14 中最"技术性"、也最"隐蔽"的条款之一。它规定：
+在判断"合格移民"是否符合"联邦经济状况调查福利"（means-tested benefits）
+资格时，**应把"赞助人"（executed an affidavit of support）及其配偶的
+"收入与资源"视为"移民自己的"。** 这意味着：即使移民"本人"收入很低，
+只要其"赞助人"（往往是"担保其来美的亲属"）"收入较高"，移民就"显得
+不穷"，从而"失去"福利资格。
+
+这被称为"赞助人归因"（sponsor deeming）：一种"虚拟收入"机制，把
+"第三人的财富"算作"你的财富"，从而"剥夺"你的"福利权利"。它揭示了
+Chapter 14 的"深层逻辑"：**移民的"福利资格"不取决于其"实际需要"，
+而取决于"其赞助人的"经济能力。**
+
+6.2 条文原文与中文全译
+
+【乙】条文原文（8 U.S.C. § 1631(a)(b)）：
+
+"""
+(a) In generalNotwithstanding any other provision of law, in determining
+the eligibility and the amount of benefits of an alien for any Federal
+means-tested public benefits program (as provided under section 1613 of
+this title), the income and resources of the alien shall be deemed to
+include the following:
+(1) The income and resources of any person who executed an affidavit of
+support pursuant to section 213A of the Immigration and Nationality Act
+[8 U.S.C. 1183a] ... on behalf of such alien.
+(2) The income and resources of the spouse (if any) of the person.
+
+(b) Duration of attribution periodSubsection (a) shall apply with respect
+to an alien until such time as the alien—
+(1) achieves United States citizenship through naturalization ...; or
+(2) (A) has worked 40 qualifying quarters of coverage ... or can be
+credited with such qualifying quarters ..., and (B) ... did not receive
+any Federal means-tested public benefit ... during any such period.
+"""
+
+【丙】中文全译：
+
+"""
+(a) 一般规定——尽管有任何其他法律规定，在确定外国人获得任何"联邦经济
+状况调查公共福利计划"（依本编 § 1613 规定）的资格及福利金额时，该外国人
+的收入与资源，应被视为包括下列内容：
+(1) 依《移民与国籍法》§ 213A（8 U.S.C. 1183a）为该外国人签署"支持
+宣誓书"（affidavit of support）的任何人的收入与资源。
+(2) 该人（如有）配偶的收入与资源。
+
+(b) 归因期间的持续时间——(a) 款对该外国人的适用，直至该外国人出现
+下列情形：
+(1) 通过归化取得美国公民身份……；或
+(2) (A) 已工作满 40 个"合格保险季度"……或可计入此类合格季度……，
+且 (B) ……未在任何此类期间领取任何"联邦经济状况调查公共福利"……
+"""
+
+6.3 逐款分析：三种"虚拟收入"
+
+**（一）"赞助人归因"的"伦理悖论"。** "赞助人"（sponsor）通常是
+"移民的亲属"（如"子女为父母"申请绿卡）。§ 1631 把"赞助人的收入"
+算作"移民的收入"，意味着：**子女"尽孝"（担保父母来美），反而"使父母"
+失去福利资格。** 这是一种"伦理悖论"：法律的"赞助人制度"本想"确保
+移民不成为公共负担"，却使"家庭团聚"变成"福利剥夺"。
+
+**（二）"归因期间"的"漫长"。** § 1631(b) 规定：归因"持续"至移民
+"入籍"或"工作满 40 个季度且未领福利"。这意味着：一个"永久居民"即使
+"在美国生活 20 年"，只要"未入籍""未工作满 10 年"，其"福利资格"仍
+受"赞助人收入"的"虚拟"影响。这使"归因"成为"长期枷锁"。
+
+**（三）"配偶归因"的"连带"。** § 1631(a)(2) 把"赞助人配偶"的收入
+也"算入"。这意味着：即使"赞助人"本人"收入不高"，只要"其配偶"收入高，
+移民"依旧"被"虚拟"为"富有"。
+
+6.4 判例与数据
+
+判例方面，§ 1631 的"归因"适用曾有诉讼（待核实）。数据方面（估计）：
+"赞助人归因"使大量"家庭团聚移民"失去"福利资格"，尤其"老年人"
+（由"子女担保"）。
+
+6.5 压榨机制与改革
+
+**压榨机制：以"虚拟收入"完成"福利剥夺"。** § 1631 把"第三人财富"
+算作"你的财富"，使"实际贫困"的移民"显得富有"，从而"失去"福利。
+这是"技术性压榨"的典型。
+
+**改革建议：**
+（一）**取消"赞助人归因"**，改以"移民实际收入"判断资格。
+（二）**缩短"归因期间"**（如"5 年"），避免"长期枷锁"。
+（三）**明确"赞助人支持"的"可执行性"**：若"赞助人"不"实际支持"，
+移民应"可"主张"实际贫困"。
+
+
+================================================================================
+第七章  § 1641 — "合格移民"的定义
+================================================================================
+
+7.1 立法背景
+
+§ 1641 定义了"合格移民"（qualified alien），这是 Chapter 14 的"钥匙"：
+只有"合格移民"，才"可能"享有"部分福利"（且受 5 年等待等限制）；
+"非合格移民"则"一律禁领"（§ 1611）。
+
+§ 1641(b) 列举了七类"合格移民"：合法永久居民（绿卡）、庇护者、难民、
+"假释"（parole）至少 1 年者、驱逐"被中止"者、1980 年前"有条件入境"者、
+古巴/海地入境者、（依自由联系条约）"合法居住"者。§ 1641(c) 还把
+"受虐配偶/子女"（battered aliens）视为"合格移民"（VAWA 保护）。
+
+7.2 条文原文与中文全译
+
+【乙】条文原文（§ 1641(b)(c)，节选）：
+
+"""
+(b) Qualified alienFor purposes of this chapter, the term "qualified
+alien" means an alien who, at the time the alien applies for, receives,
+or attempts to receive a Federal public benefit, is—
+(1) an alien who is lawfully admitted for permanent residence ...,
+(2) an alien who is granted asylum ...,
+(3) a refugee who is admitted to the United States ...,
+(4) an alien who is paroled into the United States ... for a period of at
+least 1 year,
+(5) an alien whose deportation is being withheld ...,
+(6) an alien who is granted conditional entry ... as in effect prior to
+April 1, 1980,
+(7) an alien who is a Cuban and Haitian entrant ..., or
+(8) an individual who lawfully resides in the United States in accordance
+with a Compact of Free Association ...
+
+(c) Treatment of certain battered aliens as qualified aliens ... [includes
+battered spouses/children under VAWA]
+"""
+
+【丙】中文全译：
+
+"""
+(b) 合格移民——就本章而言，"合格移民"指在申请、领取或试图领取联邦
+公共福利时属于下列情形的外国人：
+(1) 依《移民与国籍法》获准作为永久居民者……；
+(2) 获得庇护者……；
+(3) 作为难民获准进入美国者……；
+(4) 依《移民与国籍法》§ 212(d)(5) 获准"假释"进入美国至少 1 年者；
+(5) 其驱逐被中止者……；
+(6) 在 1980 年 4 月 1 日前"有条件入境"者……；
+(7) 古巴/海地入境者……；或
+(8) 依自由联系条约合法居住于美国者……
+
+(c) 某些受虐外国人视为合格移民……[包括 VAWA 下的受虐配偶/子女]
+"""
+
+7.3 逐款分析：定义背后的"排斥"
+
+**（一）"假释"的"1 年门槛"。** § 1641(b)(4) 规定："假释"（parole）
+至少"1 年"者才是"合格移民"。这使"短期假释"（如"紧急人道假释"）
+者"被排除"——即使其"处境危急"。
+
+**（二）"合法居民"的"排除"。** "非合格移民"包括"临时签证者"
+（学生、游客、工作签证持有人）、"无证移民"、"部分假释者"。这些人
+"一律禁领"（§ 1611），即使"纳税多年"。
+
+**（三）"VAWA 例外"的"象征"。** § 1641(c) 把"受虐配偶/子女"视为
+"合格移民"，这是"人道主义"的"例外"。但它也"暴露"了"定义"的"选择
+性"——"受虐者"被"特殊对待"，而"普通移民"则"不被"。
+
+7.4 判例与数据
+
+判例方面，"合格移民"的"定义"争议较少（多为"技术性"分类）。数据方面
+（估计）："合格移民"约占"非公民"的一半，其余为"临时签证/无证"。
+
+7.5 压榨机制与改革
+
+**压榨机制：以"定义"制造"排斥"。** § 1641 的"定义"把"大量"移民
+（临时签证、无证、短期假释）"排除"在"福利"之外。
+
+**改革建议：**
+（一）**把"长期居住、纳税"的移民（无论身份）纳入"有限福利资格"**。
+（二）**取消"假释 1 年"的"门槛"**，对"人道假释"者"一视同仁"。
+（三）**扩大"VAWA 例外"**，覆盖"所有受虐移民"。
+
+
+================================================================================
+第八章  § 1642 / § 1643 — 资格验证与信息报告
+================================================================================
+
+8.1 立法背景
+
+§ 1642 要求："联邦、州、地方机构"在"提供福利"时，须"验证"申请人的
+"移民身份"；§ 1643 要求："州机构"须"向联邦"报告"非法移民"的"信息"。
+这两条是 Chapter 14 的"执行机制"——没有"验证"与"报告"，"禁领"条款
+就是"纸老虎"。
+
+8.2 条文原文与中文全译（节选）
+
+【乙】条文原文（§ 1642(a)）：
+
+"""
+(a) In generalNotwithstanding any other provision of law, no officer or
+employee of the United States or of any State or political subdivision of
+a State may in the performance of his or her duties knowingly provide ...
+any Federal public benefit ... to any alien who is not a qualified alien
+... unless the officer or employee has verified the alien's immigration
+status ...
+"""
+
+【丙】中文全译：
+
+"""
+(a) 一般规定——尽管有任何其他法律规定，美国或任何州或州政治分区的任何
+官员或雇员，在履行其职责时，不得在明知的情况下，向任何非"合格移民"
+的外国人提供……任何联邦公共福利……除非该官员或雇员已核实该外国人的
+移民身份……
+"""
+
+8.3 逐款分析：验证与报告的"双重威慑"
+
+**（一）"验证"的"行政负担"。** § 1642 要求"官员/雇员"在"提供福利"
+前"核实"身份——这使"福利窗口"的"工作人员"变成"移民警察"。
+对"移民"而言，"申请福利"意味着"暴露身份"，可能"触发"遣返。
+这制造了"寒蝉效应"（chilling effect）：即使"合格"，也"不敢"申请。
+
+**（二）"报告"的"隐私侵蚀"。** § 1643 要求"州机构"向"联邦"报告
+"非法移民"的信息，可能"导致"遣返。这使"福利申请"成为"遣返陷阱"，
+"移民"因此"避开"一切"公共服务"（包括"医院""学校"），"危及"
+"公共卫生"与"儿童福祉"。
+
+8.4 压榨机制与改革
+
+**压榨机制：以"验证"与"报告"制造"寒蝉效应"。** 移民"不敢"申请福利，
+"实际"获得率"远低于"法律"允许"。
+
+**改革建议：**
+（一）**设立"防火墙"**：福利机构"不得"向"移民执法"报告"申请人"信息。
+（二）**简化"验证"**：对"已提交"身份证明者，"免于"重复验证。
+（三）**明确"紧急医疗/教育"不受"验证"限制**。
+
+
+================================================================================
+第九章  § 1645 / § 1646 — 5 年等待的例外
+================================================================================
+
+9.1 立法背景
+
+§ 1645 规定了"40 个季度"的"计入规则"（credit），§ 1646 规定了
+"某些例外"（如"儿童""残疾人"）。这些条款为"5 年等待"（§ 1612）
+提供了"有限的"豁免，但"条件"严格。
+
+9.2 条文原文与中文全译（节选）
+
+【乙】条文原文（§ 1645(a)）："""
+
+(a) In generalFor purposes of this chapter, an alien may be credited
+with the qualifying quarters of coverage ... of the alien's parent or
+spouse ... if the alien ... was a child or spouse of such person ...
+"""
+
+【丙】中文全译："""
+
+(a) 一般规定——就本章而言，外国人可计入其父母或配偶的"合格保险季度"……
+若该外国人是该人的子女或配偶……
+"""
+
+9.3 逐款分析：例外的"狭窄"
+
+**（一）"40 季度"的"计入"受限。** § 1645 允许"配偶/父母"的"季度"
+"计入"，但"条件"严格（如"婚姻持续""抚养关系"）。这使"家庭主妇"
+"老年人"难民"难以"满足"。
+
+**（二）"儿童/残疾人"的"例外"有限。** § 1646 为"儿童""残疾人"
+提供"豁免"，但"豁免"的"范围"与"期限"受限。
+
+9.4 压榨机制与改革
+
+**压榨机制：以"例外"的"狭窄"使"5 年等待"难"豁免"。**
+
+**改革建议：**（一）**扩大"计入"范围**（如"同居伴侣""照顾者"）。
+（二）**对"儿童/孕妇/残疾人""全面豁免"**。
+
+
+================================================================================
+第十章  § 1182(a)(4) — 公共负担（public charge）规则
+================================================================================
+
+10.1 立法背景
+
+§ 1182(a)(4) 是"移民入境"的"公共负担"排除规则：若"领事官员"或
+"司法部长"认为某外国人"可能成为公共负担"（likely at any time to
+become a public charge），则该外国人"不得入境"（inadmissible）或
+"不得调整身份"。这一规则是 Chapter 14 的"上游闸门"——它不仅"限制"
+已入境者的"福利"，更"阻止"可能"使用福利"者"入境"。
+
+2019 年，特朗普政府曾"大幅扩大""公共负担"定义（把"使用 Medicaid、
+SNAP、住房补贴"等纳入），引发"寒蝉效应"；2021 年拜登政府"撤回"，
+2022 年发布"新规"（较窄）。规则"反复"，使移民"无所适从"。
+
+10.2 条文原文与中文全译
+
+【乙】条文原文（§ 1182(a)(4)(A)(B)）：
+
+"""
+(4) Public charge
+(A) In generalAny alien who, in the opinion of the consular officer at
+the time of application for a visa, or in the opinion of the Attorney
+General at the time of application for admission or adjustment of status,
+is likely at any time to become a public charge is inadmissible.
+(B) Factors to be taken into account
+(i) In determining whether an alien is inadmissible under this paragraph,
+the consular officer or the Attorney General shall at a minimum consider
+the alien's—(I) age; (II) health; (III) family status; (IV) assets,
+resources, and financial status; and (V) education and skills.
+"""
+
+【丙】中文全译：
+
+"""
+(4) 公共负担
+(A) 一般规定——任何外国人，若在申请签证时领事官员认为、或在申请入境或
+调整身份时司法部长认为，其"可能在任何时候成为公共负担"，则不得入境。
+(B) 应考虑的因素
+(i) 在依本款判断某外国人是否不得入境时，领事官员或司法部长应至少考虑
+该外国人的——(I) 年龄；(II) 健康；(III) 家庭状况；(IV) 资产、资源与
+财务状况；以及 (V) 教育与技能。
+"""
+
+10.3 逐款分析："可能成为公共负担"的"预测性"与"歧视性"
+
+**（一）"预测"的"主观性"。** § 1182(a)(4) 的核心是"likely at any time
+to become a public charge"（可能在任何时候成为公共负担）。这是一个
+"预测性"标准，赋予"官员"极大"裁量权"。同一"申请人"，可能因"不同
+官员"而"不同"结果。
+
+**（二）"因素"的"阶级性"。** 条文列举的"因素"（年龄、健康、家庭、
+资产、教育）都"偏向"于"排斥"穷人、老人、病人、低学历者。这实质是
+"阶级筛选"（class screening）：把"可能贫穷"者"挡在门外"。
+
+**（三）"寒蝉效应"的"溢出"。** 即使"申请人"可"证明"自己"不会"成为
+公共负担"，"担心"被"拒"仍使"移民"（及其"美国公民子女"）"不敢"
+使用"Medicaid、SNAP"等"福利"，"损害"公共健康。
+
+10.4 判例与数据
+
+判例方面，2019 年"公共负担"规则曾被"多州"起诉，"联邦法院"曾"叫停"；
+2022 年"新规"生效后，诉讼"减少"（待核实具体案名）。数据方面（估计）：
+2019 年规则使"数十万"移民"放弃"福利，"儿童"的"Medicaid 使用率"下降。
+
+10.5 压榨机制与改革
+
+**压榨机制：以"公共负担"阻止"穷人入境"，并以"寒蝉效应"抑制"已入境者"使用福利。**
+
+**改革建议：**
+（一）**明确"公共负担"仅指"主要依赖政府维持生计"**（如"长期现金援助"），不"包括"Medicaid/SNAP"等"非现金福利"。
+（二）**禁止"基于年龄/健康/家庭的歧视性预测"**。
+（三）**设立"移民与福利"的"防火墙"**，避免"寒蝉效应"。
+
+
+================================================================================
+第十一章  本卷综合：合法移民的"纳税无福利"结构
+================================================================================
+
+11.1 五层过滤的"叠加效应"
+
+通读 Chapter 14（§ 1601–§ 1646）与 § 1182(a)(4)，可以提炼"移民福利
+限制"的"五层过滤"：
+
+1. **资格过滤**（§ 1611/§ 1641）：非"合格移民"一律禁领。
+2. **时间过滤**（§ 1612）：合格移民"5 年等待"（难民"7 年"）。
+3. **州选择过滤**（§ 1613/§ 1621）：州可"自行限制"。
+4. **赞助人归因**（§ 1631）："虚拟收入"使移民"显得富有"。
+5. **上游闸门**（§ 1182(a)(4)）："公共负担"阻止"可能用福利者"入境。
+
+这五层"叠加"，使"合法移民"的"福利权利"被"层层削减"：即使"合格"，
+也"要等 5 年"；即使"等了 5 年"，也"可能被州限制""被赞助人归因"
+"被公共负担规则"影响。
+
+11.2 "纳税无福利"的"结构性悖论"
+
+移民"缴纳"联邦税（含"社保税""医保税"）与"州地方税"，但"福利资格"
+受限。以"合法永久居民"为例：他"工作 10 年"，"缴纳"数万美元"社保税"，
+但"前 5 年"不得领"SSI/SNAP/TANF"；"5 年后"也可能"因赞助人归因"
+"失去资格"。这构成"纳税无福利"（taxation without benefit）的"结构性
+悖论"：**他"贡献"了"税收"，却"不"享有"福利"。**
+
+11.3 与其他 Title 的联动
+
+- **Title 7（SNAP）**：§ 2015(f) 与 § 1611/§ 1612 "交叉"，"合格移民"5 年等待。
+- **Title 42（医疗福利）**：Medicaid"禁领"（§ 1612(a)），"紧急医疗"例外。
+- **Title 26（税法）**：移民"纳税"但"福利受限"。
+- **Title 18（刑事）**：§ 1643"报告"可能导致"遣返"。
+
+11.4 改革蓝图（八条）
+
+1. **废除 5 年等待**（或"儿童/孕妇/残疾人"豁免）。
+2. **取消"赞助人归因"**（§ 1631）。
+3. **联邦设定"最低保护线"**（州不得低于）。
+4. **明确"公共负担"仅指"现金援助"**（§ 1182(a)(4)）。
+5. **设立"移民与福利防火墙"**（§ 1643）。
+6. **承认"纳税贡献"**（长期居住者"有限福利资格"）。
+7. **统一"难民与其他移民"待遇**（§ 1612）。
+8. **终止"州裁量"的"地域彩票"**（§ 1613）。
+
+**核心命题：把"移民福利"从"排斥工具"改造为"融入工具"——让"移民"
+的"纳税"与"福利"对称，让"自给自足"建立在"社会支持"而非"个人孤立"
+之上。**
+
+================================================================================
+                            【卷02 完】
+================================================================================
