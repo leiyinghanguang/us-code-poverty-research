@@ -1,0 +1,36 @@
+name: fetch-full-usc-once
+
+# 一次性任务：从 uscode.house.gov 下载美国法典全文，转纯文本后提交。
+# 仅手动触发，不随 push 自动运行。
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download U.S. Code (all titles, HTML)
+        run: |
+          curl -L --fail --retry 3 -o usc.zip \
+            "https://uscode.house.gov/download/releasepoints/us/pl/119/149/htm_uscAll@119-149.zip"
+          ls -lh usc.zip
+          unzip -q usc.zip -d usc_html
+          find usc_html -type f | head -60
+
+      - name: Convert HTML to plain text
+        run: |
+          python3 scripts/usc_to_text.py
+
+      - name: Commit and push
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add 美国法典全文
+          git commit -m '一次性导入：美国法典全文（纯文本，按 Title 分文件）' || echo 'no changes'
+          git push
