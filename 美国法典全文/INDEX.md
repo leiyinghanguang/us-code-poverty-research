@@ -1,6 +1,6 @@
 # 美国法典全文（U.S. Code, Public Law 119-149）
 
-总字符数：336,329,825
+总字符数：336,328,295
 
 | 文件 | 字符数 |
 |---|---|
@@ -8,23 +8,20 @@
 | Title-02.txt | 4,023,812 |
 | Title-03.txt | 465,712 |
 | Title-04.txt | 129,567 |
-| Title-05.txt | 8,753,698 |
-| Title-05.txt | 1,230,140 |
+| Title-05.txt | 9,983,532 |
 | Title-06.txt | 2,938,361 |
 | Title-07.txt | 13,604,065 |
 | Title-08.txt | 3,937,738 |
 | Title-09.txt | 44,803 |
 | Title-10.txt | 25,967,989 |
-| Title-11.txt | 2,227,148 |
-| Title-11.txt | 1,249,879 |
+| Title-11.txt | 3,476,721 |
 | Title-12.txt | 12,371,569 |
 | Title-13.txt | 249,176 |
 | Title-14.txt | 1,711,153 |
 | Title-15.txt | 15,507,694 |
 | Title-16.txt | 16,435,328 |
 | Title-17.txt | 1,615,077 |
-| Title-18.txt | 6,029,534 |
-| Title-18.txt | 1,471,105 |
+| Title-18.txt | 7,500,333 |
 | Title-19.txt | 7,340,964 |
 | Title-20.txt | 10,565,215 |
 | Title-21.txt | 6,307,507 |
@@ -34,8 +31,7 @@
 | Title-25.txt | 4,571,818 |
 | Title-26.txt | 26,214,840 |
 | Title-27.txt | 123,024 |
-| Title-28.txt | 4,202,690 |
-| Title-28.txt | 3,343,478 |
+| Title-28.txt | 7,545,862 |
 | Title-29.txt | 5,770,292 |
 | Title-30.txt | 2,377,179 |
 | Title-31.txt | 3,842,831 |
@@ -57,8 +53,7 @@
 | Title-47.txt | 3,018,710 |
 | Title-48.txt | 2,497,879 |
 | Title-49.txt | 11,605,697 |
-| Title-50.txt | 7,246,537 |
-| Title-50.txt | 987 |
+| Title-50.txt | 7,247,218 |
 | Title-51.txt | 1,187,514 |
 | Title-52.txt | 840,077 |
 | Title-54.txt | 1,076,423 |
