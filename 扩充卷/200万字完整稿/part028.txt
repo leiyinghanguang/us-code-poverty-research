@@ -1,0 +1,1393 @@
+ As used in this section, the term “prisoner” means any person incarcerated or detained in any facility who is accused of, convicted of, sentenced for, or adjudicated delinquent for, violations of criminal law or the terms and conditions of parole, probation, pretrial release, or diversionary program.
+
+(June 25, 1948, ch. 646, 62 Stat. 954; May 24, 1949, ch. 139, § 98, 63 Stat. 104; Oct. 31, 1951, ch. 655, § 51(b), (c), 65 Stat. 727; Pub. L. 86–320, Sept. 21, 1959, 73 Stat. 590; Pub. L. 96–82, § 6, Oct. 10, 1979, 93 Stat. 645; Pub. L. 101–650, title III, § 321, Dec. 1, 1990, 104 Stat. 5117; Pub. L. 104–134, title I, § 101[(a)] [title VIII, § 804(a), (c)–(e)], Apr. 26, 1996, 110 Stat. 1321, 1321–73 to 1321–75; renumbered title I, Pub. L. 104–140, § 1(a), May 2, 1996, 110 Stat. 1327.)
+
+【中文全译（节译）】
+
+§ 1915（ in forma pauperis）
+  （a）诉讼费豁免
+    法院可以豁免「贫困者」的诉讼费、文书费、
+    证人费等。
+  （b）「贫困」的证明
+    申请人须提交「affidavit」，说明其收入、
+    资产、债务、家庭负担。
+  （c）「 frivolous」申请的驳回
+    法院可以驳回「 frivolous」或「 malicious」
+    的申请。
+  （d）「三振出局」（three strikes）
+    若囚犯的诉讼被驳回三次以上（因「 frivolous」
+    或「 malicious」），则不得再以 IFP 身份
+    提起诉讼，除非其「处于紧迫危险」。
+  （e）「部分支付」
+    法院可以要求申请人支付部分费用。
+  （f）「律师」的指定
+    法院可以指定律师，但并非绝对权利。
+
+【原文：§ 1915A 筛查】
+(a) Screening.—
+
+The court shall review, before docketing, if feasible or, in any event, as soon as practicable after docketing, a complaint in a civil action in which a prisoner seeks redress from a governmental entity or officer or employee of a governmental entity.
+
+(b) Grounds for Dismissal.—On review, the court shall identify cognizable claims or dismiss the complaint, or any portion of the complaint, if the complaint—
+
+(1)
+
+ is frivolous, malicious, or fails to state a claim upon which relief may be granted; or
+
+(2)
+
+ seeks monetary relief from a defendant who is immune from such relief.
+
+(c) Definition.—
+
+As used in this section, the term “prisoner” means any person incarcerated or detained in any facility who is accused of, convicted of, sentenced for, or adjudicated delinquent for, violations of criminal law or the terms and conditions of parole, probation, pretrial release, or diversionary program.
+
+(Added Pub. L. 104–134, title I, § 101[(a)] [title VIII, § 805(a)], Apr. 26, 1996, 110 Stat. 1321, 1321–75; renumbered title I, Pub. L. 104–140, § 1(a), May 2, 1996, 110 Stat. 1327.)
+
+【中文全译（节译）】
+
+§ 1915A（筛查）
+  （a）筛查要求
+    法院须对囚犯提起的、针对政府实体或官员的
+    诉讼进行「筛查」，以识别「 frivolous」
+    「 malicious」「不满足诉由」的申请。
+  （b）驳回
+    若发现上述情形，法院应驳回。
+  （c）「听证」
+    法院可以在不举行听证的情况下进行筛查。
+
+【逐款分析】
+
+1. IFP 的「贫困证明」
+   § 1915(a) 要求申请人提交「affidavit」，说明
+   收入、资产、债务。对低收入者，填写 affidavit
+   本身可能构成障碍（语言、文书、公证）。
+
+2. 「三振出局」的严厉
+   § 1915(g) 的「三振出局」规则，使三次诉讼
+   被驳回的囚犯无法再以 IFP 身份起诉。对
+   囚犯而言，这意味着「一次错误、终身
+   失去司法救济」。
+
+3. 「紧迫危险」的例外
+   § 1915(g) 的例外是「处于紧迫危险」
+   （imminent danger）。但「紧迫」的定义
+   狭窄，且须在起诉时证明，实践中难以满足。
+
+4. 「筛查」的「无听证」
+   § 1915A 允许法院在不举行听证的情况下
+   筛查、驳回。这提高了效率，但也可能
+   导致「有 merit」的诉讼被错误驳回。
+
+5. 「律师指定」的裁量
+   § 1915(f) 允许法院指定律师，但并非
+   绝对权利。低收入者往往需要自行诉讼，
+   面对复杂的程序与法律。
+
+【压榨机制】
+
+  机制一：程序门槛的「筛选」。
+    affidavit、文书、公证、筛查，构成一套
+    复杂的程序。能够走完程序的人，往往
+    不是最需要救济的人。
+
+  机制二：「三振出局」的「终身剥夺」。
+    三次驳回即终身失去 IFP 资格，这对
+    囚犯的司法救济权构成严重限制。
+
+  机制三：「筛查」的「效率优先」。
+    无听证的筛查，可能把「有 merit」的
+    诉讼与「 frivolous」的诉讼一并驳回。
+
+  机制四：律师资源的「不平等」。
+    低收入者往往自行诉讼，高收入者可以
+    聘请律师。这是「司法平等」的形式与
+    实质差距。
+
+【判例与实证】
+
+  · 关于 § 1915(g) 的合宪性，最高法院在
+    Coleman v. Tollefson 等案中作出相关
+    裁定（待核实）。
+  · 关于「紧迫危险」的解释，各巡回区
+    判例不一（待核实）。
+  · 公开数据：AO 的统计显示，囚犯诉讼
+    数量庞大，但成功率较低（估计）。
+
+【改革建议】
+
+  1. 简化 IFP 的申请程序，提供「表格化」
+     「多语言」的支持。
+  2. 取消或限制「三振出局」，改为「个案
+     审查」。
+  3. 扩大「紧迫危险」的例外，包括「慢性
+     病、精神健康、暴力风险」。
+  4. 为低收入者提供更多的「法律援助」与
+     「律师指定」。
+  5. 建立「筛查」的「听证」程序，确保
+     「有 merit」的诉讼不被错误驳回。
+
+
+================================================================================
+   第三章  财政抵销：政府如何在无判决下拿走你的钱
+   §§ 3701、3716、3720A
+================================================================================
+
+【原文：§ 3701 债务的定义】
+(a) In this chapter—
+
+(1)
+
+ “administrative offset” means withholding funds payable by the United States (including funds payable by the United States on behalf of a State government) to, or held by the United States for, a person to satisfy a claim.
+
+(2)
+
+ “calendar quarter” means a 3-month period beginning on January 1, April 1, July 1, or October 1.
+
+(3) “consumer reporting agency” means—
+
+(A)
+
+ a consumer reporting agency as that term is defined in section 603(f) of the Fair Credit Reporting Act (15 U.S.C. 1681a(f)); or
+
+(B) a person that, for money or on a cooperative basis, regularly—
+
+(i)
+
+ gets information on consumers to give the information to a consumer reporting agency; or
+
+(ii)
+
+ serves as a marketing agent under an arrangement allowing a third party to get the information from a consumer reporting agency.
+
+(4)
+
+ “executive, judicial, or legislative agency” means a department, agency, court, court administrative office, or instrumentality in the executive, judicial, or legislative branch of Government, including government corporations.
+
+(5)
+
+ “military department” means the Departments of the Army, Navy, and Air Force.
+
+(6)
+
+ “system of records” has the same meaning given that term in section 552a(a)(5) of title 5.
+
+(7)
+
+ “uniformed services” means the Army, Navy, Air Force, Marine Corps, Space Force, Coast Guard, Commissioned Corps of the National Oceanic and Atmospheric Administration, and Commissioned Corps of the Public Health Service.
+
+(8)
+
+ “nontax” means, with respect to any debt or claim, any debt or claim other than a debt or claim under the Internal Revenue Code of 1986.
+
+(b)
+
+(1) In subchapter II of this chapter and subsection (a)(8) of this section, the term “claim” or “debt” means any amount of funds or property that has been determined by an appropriate official of the Federal Government to be owed to the United States by a person, organization, or entity other than another Federal agency. A claim includes, without limitation—
+
+(A)
+
+ funds owed on account of loans made, insured, or guaranteed by the Government, including any deficiency or any difference between the price obtained by the Government in the sale of a property and the amount owed to the Government on a mortgage on the property,
+
+(B)
+
+ expenditures of nonappropriated funds, including actual and administrative costs related to shoplifting, theft detection, and theft prevention,
+
+(C)
+
+ over-payments, including payments disallowed by audits performed by the Inspector General of the agency administering the program,
+
+(D)
+
+ any amount the United States is authorized by statute to collect for the benefit of any person,
+
+(E)
+
+ the unpaid share of any non-Federal partner in a program involving a Federal payment and a matching, or cost-sharing, payment by the non-Federal partner,
+
+(F)
+
+ any fines or penalties assessed by an agency; [1] and
+
+(G)
+
+ other amounts of money or property owed to the Government.
+
+(2)
+
+ For purposes of section 3716 of this title, each of the terms “claim” and “debt” includes an amount of funds or property owed by a person to a State (including any past-due support being enforced by the State), the District of Columbia, American Samoa, Guam, the United States Virgin Islands, the Commonwealth of the Northern Mariana Islands, or the Commonwealth of Puerto Rico.
+
+(c)
+
+ In sections 3716 and 3717 of this title, the term “person” does not include an agency of the United States Government.
+
+(d) Sections 3711(e) and 3716–3719 of this title do not apply to a claim or debt under, or to an amount payable under—
+
+(1)
+
+ the Internal Revenue Code of 1986 (26 U.S.C. 1 et seq.),
+
+(2)
+
+ the Social Security Act (42 U.S.C. 301 et seq.), except to the extent provided under sections 204(f) and 1631(b)(4) of such Act and section 3716(c) of this title, or
+
+(3)
+
+ the tariff laws of the United States.
+
+(e) In section 3716 of this title—
+
+(1)
+
+ “creditor agency” means any agency owed a claim that seeks to collect that claim through administrative offset; and
+
+(2)
+
+ “payment certifying agency” means any agency that has transmitted a voucher to a disbursing official for disbursement.
+
+(f)
+
+ In section 3711 of this title, “private collection contractor” means private debt collectors under contract with an agency to collect a nontax debt or claim owed the United States. The term includes private debt collectors, collection agencies, and commercial attorneys.
+
+(Pub. L. 97–258, Sept. 13, 1982, 96 Stat. 970; Pub. L. 97–452, § 1(13)(A), Jan. 12, 1983, 96 Stat. 2469; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 103–387, § 5(b), Oct. 22, 1994, 108 Stat. 4077; Pub. L. 104–134, title III, § 31001(c)(2), (d)(1), (3), (z)(1), Apr. 26, 1996, 110 Stat. 1321–359, 1321–361, 1321–378; Pub. L. 104–316, title I, § 115(g)(2)(A), Oct. 19, 1996, 110 Stat. 3835; Pub. L. 106–169, title II, § 203(b), Dec. 14, 1999, 113 Stat. 1832; Pub. L. 107–107, div. A, title III, § 335, Dec. 28, 2001, 115 Stat. 1060; Pub. L. 116–283, div. A, title IX, § 927(d)(1), Jan. 1, 2021, 134 Stat. 3831.)
+
+【中文全译（节译）】
+
+§ 3701（定义）
+  （a）「债务」：指「美国政府享有的、要求支付
+    金钱的权利」，包括：
+      · 税款；
+      · 贷款；
+      · 罚款；
+      · 赔偿；
+      · 多付的福利；
+      · 其他。
+  （b）「机构」：指「联邦机构」。
+  （c）「抵销」：指「用联邦付款抵扣债务」。
+
+【原文：§ 3716 行政抵销】
+(a) After trying to collect a claim from a person under section 3711(a) of this title, the head of an executive, judicial, or legislative agency may collect the claim by administrative offset. The head of the agency may collect by administrative offset only after giving the debtor—
+
+(1)
+
+ written notice of the type and amount of the claim, the intention of the head of the agency to collect the claim by administrative offset, and an explanation of the rights of the debtor under this section;
+
+(2)
+
+ an opportunity to inspect and copy the records of the agency related to the claim;
+
+(3)
+
+ an opportunity for a review within the agency of the decision of the agency related to the claim; and
+
+(4)
+
+ an opportunity to make a written agreement with the head of the agency to repay the amount of the claim.
+
+(b) Before collecting a claim by administrative offset, the head of an executive, judicial, or legislative agency must either—
+
+(1)
+
+ adopt, without change, regulations on collecting by administrative offset promulgated by the Department of Justice, the Government Accountability Office, or the Department of the Treasury; or
+
+(2)
+
+ prescribe regulations on collecting by administrative offset consistent with the regulations referred to in paragraph (1).
+
+(c)
+
+(1)
+
+(A)
+
+ Except as otherwise provided in this subsection, a disbursing official of the Department of the Treasury, the Department of Defense, the United States Postal Service, the Department of Health and Human Services, or any other government corporation, or any disbursing official of the United States designated by the Secretary of the Treasury, shall offset at least annually the amount of a payment which a payment certifying agency has certified to the disbursing official for disbursement, by an amount equal to the amount of a claim which a creditor agency has certified to the Secretary of the Treasury pursuant to this subsection.
+
+(B)
+
+ An agency that designates disbursing officials pursuant to section 3321(c) of this title is not required to certify claims arising out of its operations to the Secretary of the Treasury before such agency’s disbursing officials offset such claims.
+
+(C)
+
+ Payments certified by the Department of Education under a program administered by the Secretary of Education under title IV of the Higher Education Act of 1965 shall not be subject to administrative offset under this subsection.
+
+(2) Neither the disbursing official nor the payment certifying agency shall be liable—
+
+(A)
+
+ for the amount of the administrative offset on the basis that the underlying obligation, represented by the payment before the administrative offset was taken, was not satisfied; or
+
+(B)
+
+ for failure to provide timely notice under paragraph (8).
+
+(3)
+
+(A)
+
+(i) Notwithstanding any other provision of law (including sections 207 and 1631(d)(1) of the Social Security Act (42 U.S.C. 407 and 1383(d)(1)), section 413(b) of Public Law 91–173 (30 U.S.C. 923(b)), and section 14 of the Act of August 29, 1935 (45 U.S.C. 231m)), except as provided in clause (ii), all payments due to an individual under—
+
+(I)
+
+ the Social Security Act,
+
+(II)
+
+ part B of the Black Lung Benefits Act, or
+
+(III)
+
+ any law administered by the Railroad Retirement Board (other than payments that such Board determines to be tier 2 benefits),
+
+shall be subject to offset under this section.
+
+(ii) An amount of $9,000 which a debtor may receive under Federal benefit programs cited under clause (i) within a 12-month period shall be exempt from offset under this subsection. In applying the $9,000 exemption, the disbursing official shall—
+
+(I)
+
+ reduce the $9,000 exemption amount for the 12-month period by the amount of all Federal benefit payments made during such 12-month period which are not subject to offset under this subsection; and
+
+(II)
+
+ apply a prorated amount of the exemption to each periodic benefit payment to be made to the debtor during the applicable 12-month period.
+
+For purposes of the preceding sentence, the amount of a periodic benefit payment shall be the amount after any reduction or deduction required under the laws authorizing the program under which such payment is authorized to be made (including any reduction or deduction to recover any overpayment under such program).
+
+(B)
+
+ The Secretary of the Treasury shall exempt from administrative offset under this subsection payments under means-tested programs when requested by the head of the respective agency. The Secretary may exempt other payments from administrative offset under this subsection upon the written request of the head of a payment certifying agency. A written request for exemption of other payments must provide justification for the exemption under standards prescribed by the Secretary. Such standards shall give due consideration to whether administrative offset would tend to interfere substantially with or defeat the purposes of the payment certifying agency’s program. The Secretary shall report to the Congress annually on exemptions granted under this section.
+
+(C)
+
+ The provisions of sections 205(b)(1), 809(a)(1), and 1631(c)(1) of the Social Security Act shall not apply to any administrative offset executed pursuant to this section against benefits authorized by title II, VIII, or title XVI of the Social Security Act, respectively.
+
+(D)
+
+ This section shall apply to payments made after the date which is 90 days after the enactment of this subparagraph (or such earlier date as designated by the Secretary of Health and Human Services) with respect to claims or debts, and to amounts payable, under title XVIII of the Social Security Act.
+
+(4)
+
+ The Secretary of the Treasury may charge a fee sufficient to cover the full cost of implementing this subsection. The fee may be collected either by the retention of a portion of amounts collected pursuant to this subsection, or by billing the agency referring or transferring a claim for those amounts. Fees charged to the agencies shall be based on actual administrative offsets completed. Amounts received by the United States as fees under this subsection shall be deposited into the account of the Department of the Treasury under section 3711(g)(7) of this title, and shall be collected and accounted for in accordance with the provisions of that section.
+
+(5)
+
+ The Secretary of the Treasury in consultation with the Commissioner of Social Security and the Director of the Office of Management and Budget, may prescribe such rules, regulations, and procedures as the Secretary of the Treasury considers necessary to carry out this subsection. The Secretary shall consult with the heads of affected agencies in the development of such rules, regulations, and procedures.
+
+(6)
+
+(A)
+
+ Any Federal agency that is owed by a person a past due, legally enforceable nontax debt that is over 120 days delinquent, including nontax debt administered by a third party acting as an agent for the Federal Government, shall notify the Secretary of the Treasury of all such nontax debts for purposes of administrative offset under this subsection.
+
+(B)
+
+ The Secretary of the Treasury shall notify Congress of any instance in which an agency fails to notify the Secretary as required under subparagraph (A).
+
+(7)
+
+(A) The disbursing official conducting an administrative offset with respect to a payment to a payee shall notify the payee in writing of—
+
+(i)
+
+ the occurrence of the administrative offset to satisfy a past due legally enforceable debt, including a description of the type and amount of the payment otherwise payable to the payee against which the offset was executed;
+
+(ii)
+
+ the identity of the creditor agency requesting the offset; and
+
+(iii)
+
+ a contact point within the creditor agency that will handle concerns regarding the offset.
+
+(B)
+
+ If the payment to be offset is a periodic benefit payment, the disbursing official shall take reasonable steps, as determined by the Secretary of the Treasury, to provide the notice to the payee not later than the date on which the payee is otherwise scheduled to receive the payment, or as soon as practical thereafter, but no later than the date of the administrative offset. Notwithstanding the preceding sentence, the failure of the debtor to receive such notice shall not impair the legality of such administrative offset.
+
+(8)
+
+ A levy pursuant to the Internal Revenue Code of 1986 shall take precedence over requests for administrative offset pursuant to other laws.
+
+(d)
+
+ Nothing in this section is intended to prohibit the use of any other administrative offset authority existing under statute or common law.
+
+(e)
+
+(1)
+
+ Notwithstanding any other provision of law, regulation, or administrative limitation, no limitation on the period within which an offset may be initiated or taken pursuant to this section shall be effective.
+
+(2)
+
+ This section does not apply when a statute explicitly prohibits using administrative offset or setoff to collect the claim or type of claim involved.
+
+(f)
+
+ The Secretary may waive the requirements of sections 552a(o) and (p) of title 5 for administrative offset or claims collection upon written certification by the head of a State or an executive, judicial, or legislative agency seeking to collect the claim that the requirements of subsection (a) of this section have been met.
+
+(g)
+
+ The Data Integrity Board of the Department of the Treasury established under 552a(u) of title 5 shall review and include in reports under paragraph (3)(D) of that section a description of any matching activities conducted under this section. If the Secretary has granted a waiver under subsection (f) of this section, no other Data Integrity Board is required to take any action under section 552a(u) of title 5.
+
+(h)
+
+(1) The Secretary may, in the discretion of the Secretary, apply subsection (a) with respect to any past-due, legally-enforceable debt owed to a State if—
+
+(A)
+
+ the appropriate State disbursing official requests that an offset be performed; and
+
+(B) a reciprocal agreement with the State is in effect which contains, at a minimum—
+
+(i)
+
+ requirements substantially equivalent to subsection (b) of this section; and
+
+(ii)
+
+ any other requirements which the Secretary considers appropriate to facilitate the offset and prevent duplicative efforts.
+
+(2) This subsection does not apply to—
+
+(A)
+
+ the collection of a debt or claim on which the administrative costs associated with the collection of the debt or claim exceed the amount of the debt or claim;
+
+(B)
+
+ any collection of any other type, class, or amount of claim, as the Secretary considers necessary to protect the interest of the United States; or
+
+(C)
+
+ the disbursement of any class or type of payment exempted by the Secretary of the Treasury at the request of a Federal agency.
+
+(3)
+
+ In applying this section with respect to any debt owed to a State, subsection (c)(3)(A) shall not apply.
+
+(Added Pub. L. 97–452, § 1(16)(A), Jan. 12, 1983, 96 Stat. 2471; amended Pub. L. 104–134, title III, § 31001(c)(1), (d)(2), (e), (f), Apr. 26, 1996, 110 Stat. 1321–359, 1321–362; Pub. L. 106–169, title II, § 251(b)(10), Dec. 14, 1999, 113 Stat. 1856; Pub. L. 108–271, § 8(b), July 7, 2004, 118 Stat. 814; Pub. L. 110–234, title XIV, § 14219(a), May 22, 2008, 122 Stat. 1482; Pub. L. 110–246, § 4(a), title XIV, § 14219(a), June 18, 2008, 122 Stat. 1664, 2244; Pub. L. 110–275, title I, § 189(b), July 15, 2008, 122 Stat. 2590; Pub. L. 113–101, § 5, May 9, 2014, 128 Stat. 1153.)
+
+【中文全译（节译）】
+
+§ 3716（行政抵销）
+  （a）一般规则
+    联邦机构可以用「联邦付款」抵销债务人的
+    「联邦债务」，无需法院判决。
+  （b）通知
+    机构须在抵销前向债务人发出「通知」，
+    说明债务金额、抵销意图、申诉权利。
+  （c）「听证」
+    债务人可以在收到通知后一定期限内，
+    申请「听证」或「审查」。
+  （d）「抵销」的限制
+    某些付款（如 SSI、某些福利）可能豁免
+    抵销，或受特殊规则限制。
+  （e）「分期」
+    债务人可以申请「分期付款」或「妥协」。
+
+【原文：§ 3720A 退税抵销】
+(a)
+
+ Any Federal agency that is owed by a person a past-due, legally enforceable debt (including debt administered by a third party acting as an agent for the Federal Government) shall, and any agency subject to section 9 of the Act of May 18, 1933 (16 U.S.C. 831h), owed such a debt may, in accordance with regulations issued pursuant to subsections (b) and (d), notify the Secretary of the Treasury at least once each year of the amount of such debt.
+
+(b) No Federal agency may take action pursuant to subsection (a) with respect to any debt until such agency—
+
+(1)
+
+ notifies the person incurring such debt that such agency proposes to take action pursuant to such paragraph with respect to such debt;
+
+(2)
+
+ gives such person at least 60 days to present evidence that all or part of such debt is not past-due or not legally enforceable;
+
+(3)
+
+ considers any evidence presented by such person and determines that an amount of such debt is past due and legally enforceable;
+
+(4)
+
+ satisfies such other conditions as the Secretary may prescribe to ensure that the determination made under paragraph (3) with respect to such debt is valid and that the agency has made reasonable efforts (determined on a government-wide basis) to obtain payment of such debt; and
+
+(5)
+
+ certifies that reasonable efforts have been made by the agency (pursuant to regulations) to obtain payment of such debt.
+
+(c)
+
+ Upon receiving notice from any Federal agency that a named person owes to such agency a past-due legally enforceable debt, the Secretary of the Treasury shall determine whether any amounts, as refunds of Federal taxes paid, are payable to such person. If the Secretary of the Treasury finds that any such amount is payable, he shall reduce such refunds by an amount equal to the amount of such debt, pay the amount of such reduction to such agency, and notify such agency of the individual’s home address.
+
+(d)
+
+ The Secretary of the Treasury shall issue regulations prescribing the time or times at which agencies must submit notices of past-due legally enforceable debts, the manner in which such notices must be submitted, and the necessary information that must be contained in or accompany the notices. The regulations shall specify the minimum amount of debt to which the reduction procedure established by subsection (c) may be applied and the fee that an agency must pay to reimburse the Secretary of the Treasury for the full cost of applying such procedure. Any fee paid to the Secretary pursuant to the preceding sentence may be used to reimburse appropriations which bore all or part of the cost of applying such procedure.
+
+(e)
+
+ Any Federal agency receiving notice from the Secretary of the Treasury that an erroneous payment has been made to such agency under subsection (c) shall pay promptly to the Secretary, in accordance with such regulations as the Secretary may prescribe, an amount equal to the amount of such erroneous payment (without regard to whether any other amounts payable to such agency under such subsection have been paid to such agency).
+
+(f)
+
+(1)
+
+ Subsection (a) shall apply with respect to an OASDI overpayment made to any individual only if such individual is not currently entitled to monthly insurance benefits under title II of the Social Security Act.
+
+(2)
+
+(A)
+
+ The requirements of subsection (b) shall not be treated as met in the case of the recovery of an OASDI overpayment from any individual under this section unless the notification under subsection (b)(1) describes the conditions under which the Commissioner of Social Security is required to waive recovery of an overpayment, as provided under section 204(b) of the Social Security Act.
+
+(B)
+
+ In any case in which an individual files for a waiver under section 204(b) of the Social Security Act within the 60-day period referred to in subsection (b)(2), the Commissioner of Social Security shall not certify to the Secretary of the Treasury that the debt is valid under subsection (b)(4) before rendering a decision on the waiver request under such section 204(b). In lieu of payment, pursuant to subsection (c), to the Commissioner of Social Security of the amount of any reduction under this subsection based on an OASDI overpayment, the Secretary of the Treasury shall deposit such amount in the Federal Old-Age and Survivors Insurance Trust Fund or the Federal Disability Insurance Trust Fund, whichever is certified to the Secretary of the Treasury as appropriate by the Commissioner of Social Security.
+
+(g)
+
+ In the case of refunds of business associations, this section shall apply only to refunds payable on or after January 1, 1995. In the case of refunds of individuals who owe debts to Federal agencies that have not participated in the Federal tax refund offset program prior to the date of enactment of this subsection, this section shall apply only to refunds payable on or after January 1, 1994.
+
+(h)
+
+(1)
+
+ [1] The disbursing official of the Department of the Treasury—
+
+(1) 1 shall notify a taxpayer in writing of—
+
+(A)
+
+ the occurrence of an offset to satisfy a past-due legally enforceable nontax debt;
+
+(B)
+
+ the identity of the creditor agency requesting the offset; and
+
+(C)
+
+ a contact point within the creditor agency that will handle concerns regarding the offset;
+
+(2) 1 shall notify the Internal Revenue Service on a weekly basis of—
+
+(A)
+
+ the occurrence of an offset to satisfy a past-due legally enforceable non-tax [2] debt;
+
+(B)
+
+ the amount of such offset; and
+
+(C)
+
+ any other information required by regulations; and
+
+(3)
+
+ shall match payment records with requests for offset by using a name control, taxpayer identifying number (as that term is used in section 6109 of the Internal Revenue Code of 1986), and any other necessary identifiers.
+
+(h)
+
+(2)
+
+ 1 The term “disbursing official” of the Department of the Treasury means the Secretary or his designee.
+
+(i)
+
+ An agency subject to section 9 of the Act of May 18, 1933 (16 U.S.C. 831h), may implement this section at its discretion.
+
+(Added Pub. L. 98–369, div. B, title VI, § 2653(a)(1), July 18, 1984, 98 Stat. 1153; amended Pub. L. 101–508, title V, § 5129(b), Nov. 5, 1990, 104 Stat. 1388–287; Pub. L. 102–589, § 3, Nov. 10, 1992, 106 Stat. 5133; Pub. L. 103–296, title I, § 108(j)(2), Aug. 15, 1994, 108 Stat. 1488; Pub. L. 104–134, title III, § 31001(u)(1), (v)(1), (w), Apr. 26, 1996, 110 Stat. 1321–375.)
+
+【中文全译（节译）】
+
+§ 3720A（退税抵销）
+  （a）一般规则
+    联邦机构可以要求财政部用纳税人的「退税」
+    抵销其「联邦债务」。
+  （b）通知
+    财政部须在抵销前通知纳税人，并告知
+    申诉权利。
+  （c）「联合申报」的例外
+    若夫妻联合申报，且其中一方不欠债，
+    另一方的「无辜配偶」部分可能豁免抵销。
+  （d）「抵销」的优先顺序
+    某些债务（如儿童抚养费）优先于其他债务。
+
+【逐款分析】
+
+1. 「无判决」的行政抵销
+   § 3716 允许联邦机构在无法院判决的情况下
+   抵销债务。这与私人债务的追偿不同：私人
+   债权人须先起诉、取得判决，才能执行；
+   联邦机构则可以行政方式直接抵扣。
+
+2. 「通知与听证」的形式化
+   § 3716(b)-(c) 要求通知与听证。但通知往往
+   冗长、法律术语多；听证的申请期限短，
+   低收入者可能错过。
+
+3. 退税抵销的「季节性」
+   § 3720A 的退税抵销，通常在报税季执行。
+   对低收入家庭，退税（尤其是 EITC 与儿童
+   抵免）是全年最大的一笔现金收入；抵销
+   可能把这笔钱全部拿走。
+
+4. 「无辜配偶」的保护
+   § 3720A(c) 的「无辜配偶」规则，允许
+   联合申报中不欠债的一方申请豁免。但
+   申请程序复杂，需要证明「不知情」「未
+   受益」。
+
+5. 「豁免付款」的有限
+   某些福利（如 SSI）可能豁免抵销，但
+   其他福利（如社会保障、退伍军人福利）
+   可能被抵销。豁免的范围因债务类型而异。
+
+【压榨机制】
+
+  机制一：行政权力的「速度」。
+    联邦机构可以在无判决的情况下抵销，
+    低收入者缺乏法律资源来挑战。
+
+  机制二：退税抵销的「现金流断崖」。
+    退税是低收入家庭全年最大的一笔现金，
+    抵销可能使其在报税季「一分钱拿不到」。
+
+  机制三：通知的「形式化」。
+    通知冗长、术语复杂，低收入者可能
+    不理解其权利，或错过申请期限。
+
+  机制四：豁免的「碎片化」。
+    不同福利、不同债务的豁免规则不同，
+    低收入者难以判断哪些付款受保护。
+
+【判例与实证】
+
+  · 关于行政抵销的正当程序，最高法院在
+    Memphis Light, Gas & Water Div. v. Craft
+    等案中讨论了通知要求（待核实）。
+  · 公开数据：财政部财政服务局（BFS）的
+    统计显示，每年有数百万笔退税被抵销
+    （估计）。
+
+【改革建议】
+
+  1. 要求抵销前进行「支付能力审查」，保留
+     基本生活费用。
+  2. 限制对 EITC 与儿童抵免的抵销，或
+     保留一定比例不被抵销。
+  3. 简化通知与听证程序，提供多语言、
+     低门槛的在线工具。
+  4. 统一「豁免付款」的范围，明确 SSI、
+     社会保障、退伍军人福利的保护。
+  5. 建立「抵销前的法律援助」机制。
+
+
+================================================================================
+   卷二十一  Title 47 / Title 52
+   电信普遍服务与选举权：基础设施层面的排斥
+================================================================================
+
+【本卷导论】
+
+Title 47（电信）与 Title 52（选举）看似与贫困无关，但两者
+都涉及「基础设施层面的排斥」：
+
+  · 电信普遍服务基金（USF）本应让低收入者负担得起电话、
+    宽带，但资金分配、资格认定、费用结构，可能使
+    最需要的人无法受益。
+  · 选举权法（VRA）与帮助美国投票法（HAVA），本应
+    保护少数族裔与低收入选民的投票权，但选民身份证、
+    名单清理、投票站减少，可能构成「投票障碍」。
+
+本卷分析 § 254（USF）、§ 10101（VRA）、§ 10501（HAVA），
+揭示「普遍服务」与「普遍选举」的形式与实质差距。
+
+
+================================================================================
+   第一章  电信普遍服务：可负担性的法律承诺
+   § 254
+================================================================================
+
+【原文：§ 254 普遍服务】
+(a) Procedures to review universal service requirements
+
+(1) Federal-State Joint Board on universal service
+
+Within one month after February 8, 1996, the Commission shall institute and refer to a Federal-State Joint Board under section 410(c) of this title a proceeding to recommend changes to any of its regulations in order to implement sections 214(e) of this title and this section, including the definition of the services that are supported by Federal universal service support mechanisms and a specific timetable for completion of such recommendations. In addition to the members of the Joint Board required under section 410(c) of this title, one member of such Joint Board shall be a State-appointed utility consumer advocate nominated by a national organization of State utility consumer advocates. The Joint Board shall, after notice and opportunity for public comment, make its recommendations to the Commission 9 months after February 8, 1996.
+
+(2) Commission action
+
+The Commission shall initiate a single proceeding to implement the recommendations from the Joint Board required by paragraph (1) and shall complete such proceeding within 15 months after February 8, 1996. The rules established by such proceeding shall include a definition of the services that are supported by Federal universal service support mechanisms and a specific timetable for implementation. Thereafter, the Commission shall complete any proceeding to implement subsequent recommendations from any Joint Board on universal service within one year after receiving such recommendations.
+
+(b) Universal service principlesThe Joint Board and the Commission shall base policies for the preservation and advancement of universal service on the following principles:
+
+(1) Quality and rates
+
+Quality services should be available at just, reasonable, and affordable rates.
+
+(2) Access to advanced services
+
+Access to advanced telecommunications and information services should be provided in all regions of the Nation.
+
+(3) Access in rural and high cost areas
+
+Consumers in all regions of the Nation, including low-income consumers and those in rural, insular, and high cost areas, should have access to telecommunications and information services, including interexchange services and advanced telecommunications and information services, that are reasonably comparable to those services provided in urban areas and that are available at rates that are reasonably comparable to rates charged for similar services in urban areas.
+
+(4) Equitable and nondiscriminatory contributions
+
+All providers of telecommunications services should make an equitable and nondiscriminatory contribution to the preservation and advancement of universal service.
+
+(5) Specific and predictable support mechanisms
+
+There should be specific, predictable and sufficient Federal and State mechanisms to preserve and advance universal service.
+
+(6) Access to advanced telecommunications services for schools, health care, and libraries
+
+Elementary and secondary schools and classrooms, health care providers, and libraries should have access to advanced telecommunications services as described in subsection (h).
+
+(7) Additional principles
+
+Such other principles as the Joint Board and the Commission determine are necessary and appropriate for the protection of the public interest, convenience, and necessity and are consistent with this chapter.
+
+(c) Definition
+
+(1) In generalUniversal service is an evolving level of telecommunications services that the Commission shall establish periodically under this section, taking into account advances in telecommunications and information technologies and services. The Joint Board in recommending, and the Commission in establishing, the definition of the services that are supported by Federal universal service support mechanisms shall consider the extent to which such telecommunications services—
+
+(A)
+
+ are essential to education, public health, or public safety;
+
+(B)
+
+ have, through the operation of market choices by customers, been subscribed to by a substantial majority of residential customers;
+
+(C)
+
+ are being deployed in public telecommunications networks by telecommunications carriers; and
+
+(D)
+
+ are consistent with the public interest, convenience, and necessity.
+
+(2) Alterations and modifications
+
+The Joint Board may, from time to time, recommend to the Commission modifications in the definition of the services that are supported by Federal universal service support mechanisms.
+
+(3) Special services
+
+In addition to the services included in the definition of universal service under paragraph (1), the Commission may designate additional services for such support mechanisms for schools, libraries, and health care providers for the purposes of subsection (h).
+
+(d) Telecommunications carrier contribution
+
+Every telecommunications carrier that provides interstate telecommunications services shall contribute, on an equitable and nondiscriminatory basis, to the specific, predictable, and sufficient mechanisms established by the Commission to preserve and advance universal service. The Commission may exempt a carrier or class of carriers from this requirement if the carrier’s telecommunications activities are limited to such an extent that the level of such carrier’s contribution to the preservation and advancement of universal service would be de minimis. Any other provider of interstate telecommunications may be required to contribute to the preservation and advancement of universal service if the public interest so requires.
+
+(e) Universal service support
+
+After the date on which Commission regulations implementing this section take effect, only an eligible telecommunications carrier designated under section 214(e) of this title shall be eligible to receive specific Federal universal service support. A carrier that receives such support shall use that support only for the provision, maintenance, and upgrading of facilities and services for which the support is intended. Any such support should be explicit and sufficient to achieve the purposes of this section.
+
+(f) State authority
+
+A State may adopt regulations not inconsistent with the Commission’s rules to preserve and advance universal service. Every telecommunications carrier that provides intrastate telecommunications services shall contribute, on an equitable and nondiscriminatory basis, in a manner determined by the State to the preservation and advancement of universal service in that State. A State may adopt regulations to provide for additional definitions and standards to preserve and advance universal service within that State only to the extent that such regulations adopt additional specific, predictable, and sufficient mechanisms to support such definitions or standards that do not rely on or burden Federal universal service support mechanisms.
+
+(g) Interexchange and interstate services
+
+Within 6 months after February 8, 1996, the Commission shall adopt rules to require that the rates charged by providers of interexchange telecommunications services to subscribers in rural and high cost areas shall be no higher than the rates charged by each such provider to its subscribers in urban areas. Such rules shall also require that a provider of interstate interexchange telecommunications services shall provide such services to its subscribers in each State at rates no higher than the rates charged to its subscribers in any other State.
+
+(h) Telecommunications services for certain providers
+
+(1) In general
+
+(A) Health care providers for rural areas
+
+A telecommunications carrier shall, upon receiving a bona fide request, provide telecommunications services which are necessary for the provision of health care services in a State, including instruction relating to such services, to any public or nonprofit health care provider that serves persons who reside in rural areas in that State at rates that are reasonably comparable to rates charged for similar services in urban areas in that State. A telecommunications carrier providing service under this paragraph shall be entitled to have an amount equal to the difference, if any, between the rates for services provided to health care providers for rural areas in a State and the rates for similar services provided to other customers in comparable rural areas in that State treated as a service obligation as a part of its obligation to participate in the mechanisms to preserve and advance universal service.
+
+(B) Educational providers and librariesAll telecommunications carriers serving a geographic area shall, upon a bona fide request for any of its services that are within the definition of universal service under subsection (c)(3), provide such services to elementary schools, secondary schools, and libraries for educational purposes at rates less than the amounts charged for similar services to other parties. The discount shall be an amount that the Commission, with respect to interstate services, and the States, with respect to intrastate services, determine is appropriate and necessary to ensure affordable access to and use of such services by such entities. A telecommunications carrier providing service under this paragraph shall—
+
+(i)
+
+ have an amount equal to the amount of the discount treated as an offset to its obligation to contribute to the mechanisms to preserve and advance universal service, or
+
+(ii)
+
+ notwithstanding the provisions of subsection (e) of this section, receive reimbursement utilizing the support mechanisms to preserve and advance universal service.
+
+(2) Advanced servicesThe Commission shall establish competitively neutral rules—
+
+(A)
+
+ to enhance, to the extent technically feasible and economically reasonable, access to advanced telecommunications and information services for all public and nonprofit elementary and secondary school classrooms, health care providers, and libraries; and
+
+(B)
+
+ to define the circumstances under which a telecommunications carrier may be required to connect its network to such public institutional telecommunications users.
+
+(3) Terms and conditions
+
+Telecommunications services and network capacity provided to a public institutional telecommunications user under this subsection may not be sold, resold, or otherwise transferred by such user in consideration for money or any other thing of value.
+
+(4) Eligibility of users
+
+No entity listed in this subsection shall be entitled to preferential rates or treatment as required by this subsection, if such entity operates as a for-profit business, is a school described in paragraph (7)(A) with an endowment of more than $50,000,000, or is a library or library consortium not eligible for assistance from a State library administrative agency under the Library Services and Technology Act [20 U.S.C. 9121 et seq.].
+
+(5) Requirements for certain schools with computers having Internet access
+
+(A) Internet safety
+
+(i) In generalExcept as provided in clause (ii), an elementary or secondary school having computers with Internet access may not receive services at discount rates under paragraph (1)(B) unless the school, school board, local educational agency, or other authority with responsibility for administration of the school—
+
+(I)
+
+ submits to the Commission the certifications described in subparagraphs (B) and (C);
+
+(II)
+
+ submits to the Commission a certification that an Internet safety policy has been adopted and implemented for the school under subsection (l); and
+
+(III)
+
+ ensures the use of such computers in accordance with the certifications.
+
+(ii) Applicability
+
+The prohibition in clause (i) shall not apply with respect to a school that receives services at discount rates under paragraph (1)(B) only for purposes other than the provision of Internet access, Internet service, or internal connections.
+
+(iii) Public notice; hearing
+
+An elementary or secondary school described in clause (i), or the school board, local educational agency, or other authority with responsibility for administration of the school, shall provide reasonable public notice and hold at least one public hearing or meeting to address the proposed Internet safety policy. In the case of an elementary or secondary school other than an elementary school or a secondary school as defined in section 7801 of title 20, the notice and hearing required by this clause may be limited to those members of the public with a relationship to the school.
+
+(B) Certification with respect to minorsA certification under this subparagraph is a certification that the school, school board, local educational agency, or other authority with responsibility for administration of the school—
+
+(i) is enforcing a policy of Internet safety for minors that includes monitoring the online activities of minors and the operation of a technology protection measure with respect to any of its computers with Internet access that protects against access through such computers to visual depictions that are—
+
+(I)
+
+ obscene;
+
+(II)
+
+ child pornography; or
+
+(III)
+
+ harmful to minors;
+
+(ii)
+
+ is enforcing the operation of such technology protection measure during any use of such computers by minors; and
+
+(iii)
+
+ as part of its Internet safety policy is educating minors about appropriate online behavior, including interacting with other individuals on social networking websites and in chat rooms and cyberbullying awareness and response.
+
+(C) Certification with respect to adultsA certification under this paragraph is a certification that the school, school board, local educational agency, or other authority with responsibility for administration of the school—
+
+(i) is enforcing a policy of Internet safety that includes the operation of a technology protection measure with respect to any of its computers with Internet access that protects against access through such computers to visual depictions that are—
+
+(I)
+
+ obscene; or
+
+(II)
+
+ child pornography; and
+
+(ii)
+
+ is enforcing the operation of such technology protection measure during any use of such computers.
+
+(D) Disabling during adult use
+
+An administrator, supervisor, or other person authorized by the certifying authority under subparagraph (A)(i) may disable the technology protection measure concerned, during use by an adult, to enable access for bona fide research or other lawful purpose.
+
+(E) Timing of implementation
+
+(i) In generalSubject to clause (ii) in the case of any school covered by this paragraph as of the effective date of this paragraph under section 1721(h) of the Children’s Internet Protection Act, the certification under subparagraphs (B) and (C) shall be made—
+
+(I)
+
+ with respect to the first program funding year under this subsection following such effective date, not later than 120 days after the beginning of such program funding year; and
+
+(II)
+
+ with respect to any subsequent program funding year, as part of the application process for such program funding year.
+
+(ii) Process
+
+(I) Schools with Internet safety policy and technology protection measures in place
+
+A school covered by clause (i) that has in place an Internet safety policy and technology protection measures meeting the requirements necessary for certification under subparagraphs (B) and (C) shall certify its compliance with subparagraphs (B) and (C) during each annual program application cycle under this subsection, except that with respect to the first program funding year after the effective date of this paragraph under section 1721(h) of the Children’s Internet Protection Act, the certifications shall be made not later than 120 days after the beginning of such first program funding year.
+
+(II) Schools without Internet safety policy and technology protection measures in placeA school covered by clause (i) that does not have in place an Internet safety policy and technology protection measures meeting the requirements necessary for certification under subparagraphs (B) and (C)—
+
+(aa)
+
+ for the first program year after the effective date of this subsection in which it is applying for funds under this subsection, shall certify that it is undertaking such actions, including any necessary procurement procedures, to put in place an Internet safety policy and technology protection measures meeting the requirements necessary for certification under subparagraphs (B) and (C); and
+
+(bb)
+
+ for the second program year after the effective date of this subsection in which it is applying for funds under this subsection, shall certify that it is in compliance with subparagraphs (B) and (C).
+
+Any school that is unable to certify compliance with such requirements in such second program year shall be ineligible for services at discount rates or funding in lieu of services at such rates under this subsection for such second year and all subsequent program years under this subsection, until such time as such school comes into compliance with this paragraph.
+
+(III) Waivers
+
+Any school subject to subclause (II) that cannot come into compliance with subparagraphs (B) and (C) in such second year program may seek a waiver of subclause (II)(bb) if State or local procurement rules or regulations or competitive bidding requirements prevent the making of the certification otherwise required by such subclause. A school, school board, local educational agency, or other authority with responsibility for administration of the school shall notify the Commission of the applicability of such subclause to the school. Such notice shall certify that the school in question will be brought into compliance before the start of the third program year after the effective date of this subsection in which the school is applying for funds under this subsection.
+
+(F) Noncompliance
+
+(i) Failure to submit certification
+
+Any school that knowingly fails to comply with the application guidelines regarding the annual submission of certification required by this paragraph shall not be eligible for services at discount rates or funding in lieu of services at such rates under this subsection.
+
+(ii) Failure to comply with certification
+
+Any school that knowingly fails to ensure the use of its computers in accordance with a certification under subparagraphs (B) and (C) shall reimburse any funds and discounts received under this subsection for the period covered by such certification.
+
+(iii) Remedy of noncompliance
+
+(I) Failure to submit
+
+A school that has failed to submit a certification under clause (i) may remedy the failure by submitting the certification to which the failure relates. Upon submittal of such certification, the school shall be eligible for services at discount rates under this subsection.
+
+(II) Failure to comply
+
+A school that has failed to comply with a certification as described in clause (ii) may remedy the failure by ensuring the use of its computers in accordance with such certification. Upon submittal to the Commission of a certification or other appropriate evidence of such remedy, the school shall be eligible for services at discount rates under this subsection.
+
+(6) Requirements for certain libraries with computers having Internet access
+
+(A) Internet safety
+
+(i) In generalExcept as provided in clause (ii), a library having one or more computers with Internet access may not receive services at discount rates under paragraph (1)(B) unless the library—
+
+(I)
+
+ submits to the Commission the certifications described in subparagraphs (B) and (C); and
+
+(II)
+
+ submits to the Commission a certification that an Internet safety policy has been adopted and implemented for the library under subsection (l); and
+
+(III)
+
+ ensures the use of such computers in accordance with the certifications.
+
+(ii) Applicability
+
+The prohibition in clause (i) shall not apply with respect to a library that receives services at discount rates under paragraph (1)(B) only for purposes other than the provision of Internet access, Internet service, or internal connections.
+
+(iii) Public notice; hearing
+
+A library described in clause (i) shall provide reasonable public notice and hold at least one public hearing or meeting to address the proposed Internet safety policy.
+
+(B) Certification with respect to minorsA certification under this subparagraph is a certification that the library—
+
+(i) is enforcing a policy of Internet safety that includes the operation of a technology protection measure with respect to any of its computers with Internet access that protects against access through such computers to visual depictions that are—
+
+(I)
+
+ obscene;
+
+(II)
+
+ child pornography; or
+
+(III)
+
+ harmful to minors; and
+
+(ii)
+
+ is enforcing the operation of such technology protection measure during any use of such computers by minors.
+
+(C) Certification with respect to adultsA certification under this paragraph is a certification that the library—
+
+(i) is enforcing a policy of Internet safety that includes the operation of a technology protection measure with respect to any of its computers with Internet access that protects against access through such computers to visual depictions that are—
+
+(I)
+
+ obscene; or
+
+(II)
+
+ child pornography; and
+
+(ii)
+
+ is enforcing the operation of such technology protection measure during any use of such computers.
+
+(D) Disabling during adult use
+
+An administrator, supervisor, or other person authorized by the certifying authority under subparagraph (A)(i) may disable the technology protection measure concerned, during use by an adult, to enable access for bona fide research or other lawful purpose.
+
+(E) Timing of implementation
+
+(i) In generalSubject to clause (ii) in the case of any library covered by this paragraph as of the effective date of this paragraph under section 1721(h) of the Children’s Internet Protection Act, the certification under subparagraphs (B) and (C) shall be made—
+
+(I)
+
+ with respect to the first program funding year under this subsection following such effective date, not later than 120 days after the beginning of such program funding year; and
+
+(II)
+
+ with respect to any subsequent program funding year, as part of the application process for such program funding year.
+
+(ii) Process
+
+(I) Libraries with Internet safety policy and technology protection measures in place
+
+A library covered by clause (i) that has in place an Internet safety policy and technology protection measures meeting the requirements necessary for certification under subparagraphs (B) and (C) shall certify its compliance with subparagraphs (B) and (C) during each annual program application cycle under this subsection, except that with respect to the first program funding year after the effective date of this paragraph under section 1721(h) of the Children’s Internet Protection Act, the certifications shall be made not later than 120 days after the beginning of such first program funding year.
+
+(II) Libraries without Internet safety policy and technology protection measures in placeA library covered by clause (i) that does not have in place an Internet safety policy and technology protection measures meeting the requirements necessary for certification under subparagraphs (B) and (C)—
+
+(aa)
+
+ for the first program year after the effective date of this subsection in which it is applying for funds under this subsection, shall certify that it is undertaking such actions, including any necessary procurement procedures, to put in place an Internet safety policy and technology protection measures meeting the requirements necessary for certification under subparagraphs (B) and (C); and
+
+(bb)
+
+ for the second program year after the effective date of this subsection in which it is applying for funds under this subsection, shall certify that it is in compliance with subparagraphs (B) and (C).
+
+Any library that is unable to certify compliance with such requirements in such second program year shall be ineligible for services at discount rates or funding in lieu of services at such rates under this subsection for such second year and all subsequent program years under this subsection, until such time as such library comes into compliance with this paragraph.
+
+(III) Waivers
+
+Any library subject to subclause (II) that cannot come into compliance with subparagraphs (B) and (C) in such second year may seek a waiver of subclause (II)(bb) if State or local procurement rules or regulations or competitive bidding requirements prevent the making of the certification otherwise required by such subclause. A library, library board, or other authority with responsibility for administration of the library shall notify the Commission of the applicability of such subclause to the library. Such notice shall certify that the library in question will be brought into compliance before the start of the third program year after the effective date of this subsection in which the library is applying for funds under this subsection.
+
+(F) Noncompliance
+
+(i) Failure to submit certification
+
+Any library that knowingly fails to comply with the application guidelines regarding the annual submission of certification required by this paragraph shall not be eligible for services at discount rates or funding in lieu of services at such rates under this subsection.
+
+(ii) Failure to comply with certification
+
+Any library that knowingly fails to ensure the use of its computers in accordance with a certification under subparagraphs (B) and (C) shall reimburse all funds and discounts received under this subsection for the period covered by such certification.
+
+(iii) Remedy of noncompliance
+
+(I) Failure to submit
+
+A library that has failed to submit a certification under clause (i) may remedy the failure by submitting the certification to which the failure relates. Upon submittal of such certification, the library shall be eligible for services at discount rates under this subsection.
+
+(II) Failure to comply
+
+A library that has failed to comply with a certification as described in clause (ii) may remedy the failure by ensuring the use of its computers in accordance with such certification. Upon submittal to the Commission of a certification or other appropriate evidence of such remedy, the library shall be eligible for services at discount rates under this subsection.
+
+(7) DefinitionsFor purposes of this subsection:
+
+(A) Elementary and secondary schools
+
+The term “elementary and secondary schools” means elementary schools and secondary schools, as defined in section 7801 of title 20.
+
+(B) Health care providerThe term “health care provider” means—
+
+(i)
+
+ post-secondary educational institutions offering health care instruction, teaching hospitals, and medical schools;
+
+(ii)
+
+ community health centers or health centers providing health care to migrants;
+
+(iii)
+
+ local health departments or agencies;
+
+(iv)
+
+ community mental health centers;
+
+(v)
+
+ not-for-profit hospitals;
+
+(vi)
+
+ rural health clinics;
+
+(vii)
+
+ skilled nursing facilities (as defined in section 395i–3(a) of title 42); and
+
+(viii)
+
+ consortia of health care providers consisting of one or more entities described in clauses (i) through (vii).
+
+(C) Public institutional telecommunications user
+
+The term “public institutional telecommunications user” means an elementary or secondary school, a library, or a health care provider as those terms are defined in this paragraph.
+
+(D) Minor
+
+The term “minor” means any individual who has not attained the age of 17 years.
+
+(E) Obscene
+
+The term “obscene” has the meaning given such term in section 1460 of title 18.
+
+(F) Child pornography
+
+The term “child pornography” has the meaning given such term in section 2256 of title 18.
+
+(G) Harmful to minorsThe term “harmful to minors” means any picture, image, graphic image file, or other visual depiction that—
+
+(i)
+
+ taken as a whole and with respect to minors, appeals to a prurient interest in nudity, sex, or excretion;
+
+(ii)
+
+ depicts, describes, or represents, in a patently offensive way with respect to what is suitable for minors, an actual or simulated sexual act or sexual contact, actual or simulated normal or perverted sexual acts, or a lewd exhibition of the genitals; and
+
+(iii)
+
+ taken as a whole, lacks serious literary, artistic, political, or scientific value as to minors.
+
+(H) Sexual act; sexual contact
+
+The terms “sexual act” and “sexual contact” have the meanings given such terms in section 2246 of title 18.
+
+(I) Technology protection measure
+
+The term “technology protection measure” means a specific technology that blocks or filters Internet access to the material covered by a certification under paragraph (5) or (6) to which such certification relates.
+
+(i) Consumer protection
+
+The Commission and the States should ensure that universal service is available at rates that are just, reasonable, and affordable.
+
+(j) Lifeline assistance
+
+Nothing in this section shall affect the collection, distribution, or administration of the Lifeline Assistance Program provided for by the Commission under regulations set forth in section 69.117 of title 47, Code of Federal Regulations, and other related sections of such title.
+
+(k) Subsidy of competitive services prohibited
+
+A telecommunications carrier may not use services that are not competitive to subsidize services that are subject to competition. The Commission, with respect to interstate services, and the States, with respect to intrastate services, shall establish any necessary cost allocation rules, accounting safeguards, and guidelines to ensure that services included in the definition of universal service bear no more than a reasonable share of the joint and common costs of facilities used to provide those services.
+
+(l) Internet safety policy requirement for schools and libraries
+
+(1) In generalIn carrying out its responsibilities under subsection (h), each school or library to which subsection (h) applies shall—
+
+(A) adopt and implement an Internet safety policy that addresses—
+
+(i)
+
+ access by minors to inappropriate matter on the Internet and World Wide Web;
+
+(ii)
+
+ the safety and security of minors when using electronic mail, chat rooms, and other forms of direct electronic communications;
+
+(iii)
+
+ unauthorized access, including so-called “hacking”, and other unlawful activities by minors online;
+
+(iv)
+
+ unauthorized disclosure, use, and dissemination of personal identification information regarding minors; and
+
+(v)
+
+ measures designed to restrict minors’ access to materials harmful to minors; and
+
+(B)
+
+ provide reasonable public notice and hold at least one public hearing or meeting to address the proposed Internet safety policy.
+
+(2) Local determination of contentA determination regarding what matter is inappropriate for minors shall be made by the school board, local educational agency, library, or other authority responsible for making the determination. No agency or instrumentality of the United States Government may—
+
+(A)
+
+ establish criteria for making such determination;
+
+(B)
+
+ review the determination made by the certifying school, school board, local educational agency, library, or other authority; or
+
+(C)
+
+ consider the criteria employed by the certifying school, school board, local educational agency, library, or other authority in the administration of subsection (h)(1)(B).
+
+(3) Availability for review
+
+Each Internet safety policy adopted under this subsection shall be made available to the Commission, upon request of the Commission, by the school, school board, local educational agency, library, or other authority responsible for adopting such Internet safety policy for purposes of the review of such Internet safety policy by the Commission.
+
+(4) Effective date
+
+This subsection shall apply with respect to schools and libraries on or after the date that is 120 days after December 21, 2000.
+
+(m) Vetting of high-cost fund recipients
+
+(1) DefinitionsIn this subsection—
+
+(A)
+
+ the term “covered funding” means any new offer of high-cost universal service program funding, including funding provided through a reverse competitive bidding mechanism provided under this section, for the deployment of a broadband-capable network and the provision of supported services over the network; and
+
+(B)
+
+ the term “new covered funding award” means an award of covered funding that is made based on an application submitted to the Commission on or after the date on which rules are promulgated under paragraph (2).
+
+(2) Commission rulemaking
+
+Not later than 180 days after May 11, 2026, the Commission shall initiate a rulemaking proceeding to establish a vetting process for applicants for, and other recipients of, a new covered funding award.
+
+(3) Contents
+
+(A) In general
+
+In promulgating rules under paragraph (2), the Commission shall provide that, consistent with principles of technology neutrality, the Commission will only award covered funding to applicants that can demonstrate that they meet the qualifications in subparagraph (B).
+
+(B) Qualifications described
+
+An applicant for a new covered funding award shall include in the initial application a proposal containing sufficient detail and documentation for the Commission to ascertain that the applicant possesses the technical, financial, and operational capabilities, and has a reasonable business plan, to deploy the proposed network and deliver services with the relevant performance characteristics and requirements defined by the Commission and as pledged by the applicant.
+
+(C) Evaluation of proposalThe Commission shall evaluate a proposal described in subparagraph (B) against—
+
+(i)
+
+ reasonable and well-established technical, financial, and operational standards, including the technical standards adopted by the Commission in orders of the Commission relating to Establishing the Digital Opportunity Data Collection (WC Docket No. 19–195) (or orders of the Commission relating to modernizing any successor collection) for purposes of entities that must report broadband availability coverage; and
+
+(ii)
+
+ the applicant’s history of complying with requirements in Commission and other government broadband deployment funding programs.
+
+(D) Penalties for pre-authorization defaults
+
+In adopting rules for any new covered funding award, the Commission shall set a penalty for pre-authorization defaults of at least $9,000 per violation and may not limit the base forfeiture to an amount less than 30 percent of the applicant’s total support, unless the Commission demonstrates the need for lower penalties in a particular instance.
+
+(June 19, 1934, ch. 652, title II, § 254, as added Pub. L. 104–104, title I, § 101(a), Feb. 8, 1996, 110 Stat. 71; amended Pub. L. 104–208, div. A, title I, § 101(e) [title VII, § 709(a)(8)], Sept. 30, 1996, 110 Stat. 3009–233, 3009–313; Pub. L. 106–554, § 1(a)(4) [div. B, title XVII, §§ 1721(a)–(d), 1732], Dec. 21, 2000, 114 Stat. 2763, 2763A–343 to 2763A–350; Pub. L. 107–110, title X, § 1076(hh), Jan. 8, 2002, 115 Stat. 2094; Pub. L. 110–385, title II, § 215, Oct. 10, 2008, 122 Stat. 4104; Pub. L. 114–95, title IX, § 9215(s), Dec. 10, 2015, 129 Stat. 2171; Pub. L. 114–182, title II, § 202(a), June 22, 2016, 130 Stat. 512; Pub. L. 118–89, § 2, May 11, 2026, 140 Stat. 818.)
+
+【中文全译（节译）】
+
+§ 254（普遍服务）
+  （a）一般规则
+    联邦通信委员会（FCC）须建立「普遍服务」
+    机制，确保所有美国人（包括低收入者、农村
+    居民、学校、图书馆、医疗机构）能够以
+    「可负担」的价格获得「基本电信服务」。
+  （b）普遍服务的原则
+    条文列举了六项原则：
+      （1）质量与价格的可比性；
+      （2）接入先进服务；
+      （3）低收入消费者的可负担性；
+      （4）农村与高成本地区的接入；
+      （5）学校、图书馆、医疗机构的接入；
+      （6）公平、非歧视的出资机制。
+  （c）「普遍服务基金」（USF）
+    FCC 须建立 USF，用于补贴：
+      · 高成本地区；
+      · 低收入消费者（Lifeline）；
+      · 学校与图书馆（E-Rate）；
+      · 农村医疗机构。
+  （d）「可负担」的定义
+    条文没有给出「可负担」的具体标准，由
+    FCC 通过规则界定。
+  （e）「出资」
+    USF 的资金来自电信运营商的「贡献」
+    （通常转嫁给用户的话费附加费）。
+
+【逐款分析】
+
+1. 「可负担」的模糊
+   § 254(b)(3) 要求「低收入消费者应获得
+   可负担的电信服务」，但没有定义「可负担」。
+   FCC 通过 Lifeline 计划提供补贴，但补贴
+   金额、资格、覆盖范围，可能不足以让
+   最贫困的家庭负担宽带。
+
+2. Lifeline 的「资格与覆盖」
+   Lifeline 的资格通常与「联邦贫困线 135%」
+   或「参与某些福利计划」挂钩。对「刚刚
+   超过门槛」的家庭，可能不符合资格；对
+   「无证移民」「无固定住所」的人，可能
+   无法申请。
+
+3. USF 的「资金来源」
+   USF 的资金来自电信运营商的「贡献」，通常
+   以「话费附加费」的形式转嫁给用户。这意味着
+   「普遍服务」的成本，部分由低收入用户自己
+   承担——这是一种「累退」的出资结构。
+
+4. E-Rate 与「数字鸿沟」
+   E-Rate 为学校与图书馆提供折扣，但
+   低收入社区的学校可能缺乏「匹配资金」
+   「技术人员」，无法充分利用。
+
+【压榨机制】
+
+  机制一：「可负担」的形式化。
+    法律承诺「可负担」，但没有具体标准；
+    补贴金额可能不足以覆盖实际成本。
+
+  机制二：资格门槛的「排除」。
+    Lifeline 的资格与福利计划挂钩，可能
+    排除「工作贫困」「无证移民」「无固定
+    住所」的人。
+
+  机制三：出资的「累退」。
+    USF 的成本通过话费附加费转嫁，低收入
+    用户承担的比例更高。
+
+  机制四：数字素养的「第二道门槛」。
+    即使有宽带接入，低收入者可能缺乏
+    设备、数字素养、技术支持，无法
+    充分利用。
+
+【判例与实证】
+
+  · 关于 USF 的「可负担」标准，FCC 有
+    多次规则制定与诉讼（待核实）。
+  · 公开数据：FCC 的《Universal Service
+    Monitoring Report》显示，低收入家庭的
+    宽带 adoption rate 低于高收入家庭
+    （估计）。
+
+【改革建议】
+
+  1. 明确「可负担」的标准（如「收入的一定
+     比例」），并定期调整。
+  2. 扩大 Lifeline 的资格，包括「工作贫困」
+     「无固定住所」的人。
+  3. 把 USF 的出资改为「累进」结构，减少
+     低收入用户的负担。
+  4. 提供「设备补贴」与「数字素养培训」，
+     解决「第二道门槛」。
+
+
+================================================================================
+   第二章  选举权：VRA 与 HAVA 的执行缺口
+   §§ 10101、10301、10501
+================================================================================
+
+【原文：§ 10101 投票权】
+(a) Race, color, or previous condition not to affect right to vote; uniform standards for voting qualifications; errors or omissions from papers; literacy tests; agreements between Attorney General and State or local authorities; definitions
+
+(1)
+
+ All citizens of the United States who are otherwise qualified by law to vote at any election by the people in any State, Territory, district, county, city, parish, township, school district, municipality, or other territorial subdivision, shall be entitled and allowed to vote at all such elections, without distinction of race, color, or previous condition of servitude; any constitution, law, custom, usage, or regulation of any State or Territory, or by or under its authority, to the contrary notwithstanding.
+
+(2) No person acting under color of law shall—
+
+(A)
+
+ in determining whether any individual is qualified under State law or laws to vote in any election, apply any standard, practice, or procedure different from the standards, practices, or procedures applied under such law or laws to other individuals within the same county, parish, or similar political subdivision who have been found by State officials to be qualified to vote;
+
+(B)
+
+ deny the right of any individual to vote in any election because of an error or omission on any record or paper relating to any application, registration, or other act requisite to voting, if such error or omission is not material in determining whether such individual is qualified under State law to vote in such election; or
+
+(C)
+
+ employ any literacy test as a qualification for voting in any election unless (i) such test is administered to each individual and is conducted wholly in writing, and (ii) a certified copy of the test and of the answers given by the individual is furnished to him within twenty-five days of the submission of his request made within the period of time during which records and papers are required to be retained and preserved pursuant to title III of the Civil Rights Act of 1960 [52 U.S.C. 20701 et seq.]: Provided, however, That the Attorney General may enter into agreements with appropriate State or local authorities that preparation, conduct, and maintenance of such tests in accordance with the provisions of applicable State or local law, including such special provisions as are necessary in the preparation, conduct, and maintenance of such tests for persons who are blind or otherwise physically handicapped, meet the purposes of this subparagraph and constitute compliance therewith.
+
+(3) For purposes of this subsection—
+
+(A)
+
+ the term “vote” shall have the same meaning as in subsection (e) of this section;
+
+(B)
+
+ the phrase “literacy test” includes any test of the ability to read, write, understand, or interpret any matter.
+
+(b) Intimidation, threats, or coercion
+
+No person, whether acting under color of law or otherwise, shall intimidate, threaten, coerce, or attempt to intimidate, threaten, or coerce any other person for the purpose of interfering with the right of such other person to vote or to vote as he may choose, or of causing such other person to vote for, or not to vote for, any candidate for the office of President, Vice President, presidential elector, Member of the Senate, or Member of the House of Representatives, Delegates or Commissioners from the Territories or possessions, at any general, special, or primary election held solely or in part for the purpose of selecting or electing any such candidate.
+
+(c) Preventive relief; injunction; rebuttable literacy presumption; liability of United States for costs; State as party defendant
+
