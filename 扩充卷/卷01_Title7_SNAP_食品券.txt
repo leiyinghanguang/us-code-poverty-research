@@ -1,0 +1,375 @@
+================================================================================
+                    美国法典通读研究 · 扩充卷
+              卷01  Title 7（农业）— SNAP 补充营养援助计划
+================================================================================
+
+本卷覆盖：7 U.S.C. §§ 2011-2027（Chapter 51，Supplemental Nutrition Assistance
+Program，SNAP，即通常所说的"食品券"计划）。
+本卷遵循全书统一的八段式结构：
+
+  【甲】立法背景与国会意图
+  【乙】条文原文（英文，引自 Cornell LII / U.S. Code）
+  【丙】中文全译
+  【丁】逐款深度分析
+  【戊】判例
+  【己】实证数据
+  【庚】压榨机制归纳
+  【辛】改革建议
+
+================================================================================
+                                卷 01 目 录
+================================================================================
+
+第一章  § 2011 — 国会政策声明
+第二章  § 2012 — 定义条款
+第三章  § 2013 — 计划的设立与联邦成本分担
+第四章  § 2014 — 资格家庭（收入与资产双重测试）
+第五章  § 2015 — 附加资格条件（工作要求、ABAWD、毒品犯等）
+第六章  § 2016 — 福利的发放与使用（EBT、餐馆、现金提取）
+第七章  § 2017 — 福利金额的计算（Thrifty Food Plan）
+第八章  § 2018 — 营养教育
+第九章  § 2019 — 零售店赎回与防欺诈
+第十章  § 2020 — 州计划的要求
+第十一章  § 2021 — 零售店资格与处罚
+第十二章  § 2022 — 行政与司法审查
+第十三章  § 2023 — 司法审查（申诉）
+第十四章  § 2025 — 质量控制与错误率
+第十五章  § 2027 — 拨款授权
+第十六章  本卷综合：SNAP 作为"反储蓄"机器
+
+
+================================================================================
+第一章  § 2011 — 国会政策声明
+================================================================================
+
+1.1 立法背景
+
+SNAP 的法律源头是 1964 年《食品券法》（Food Stamp Act of 1964，Pub. L. 88-525，
+78 Stat. 703）。该法最初是作为"农业剩余产品分配 + 贫困救济"的双重工具出现的：
+一方面消化农产品过剩，另一方面缓解城市与乡村的饥饿问题。1964 年的立法语境是
+约翰逊政府"向贫困宣战"（War on Poverty）的开端，但国会刻意把它设计为"营养
+援助"而非"收入支持"，这一措辞选择深刻影响了此后六十年的计划结构。
+
+1977 年《食品券法》修正（Pub. L. 95-113, title XIII）奠定了现代 SNAP 的基本
+框架，包括资格标准、收入测试、工作要求等。2008 年《食品、保护和能源法》
+（Food, Conservation, and Energy Act of 2008，即"2008 农业法"）把"食品券"
+（Food Stamp）正式更名为"补充营养援助计划"（Supplemental Nutrition
+Assistance Program，SNAP），并写入 § 2011 的当前文本。此后 2014 年农业法、
+2018 年农业法、以及 2023 年《财政责任法》（Fiscal Responsibility Act of 2023，
+Pub. L. 118-5）又对 SNAP 做了多次修改，其中 2023 年法新增了 § 2013(a)(2) 的
+"州质量控制成本分担"条款，是本卷后面要重点分析的"财政惩罚"机制。
+
+从立法史看，SNAP 的每一次修改都沿着两条主线拉锯：一是扩大覆盖面（尤其在经济
+衰退期），二是收紧资格与增加工作要求。§ 2011 作为"政策声明"条款，历来是双方
+争夺的话语阵地——2018 年农业法曾在众议院试图加入更严格的工作要求，最终在参议院
+被删除；2023 年法则以"错误率罚则"的形式间接施加了财政压力。
+
+
+1.2 条文原文与中文全译
+
+【乙】条文原文（7 U.S.C. § 2011，引自 U.S. Code）：
+
+"""
+It is declared to be the policy of Congress, in order to promote the general
+welfare, to safeguard the health and well-being of the Nation's population by
+raising levels of nutrition among low-income households. Congress finds that
+the limited food purchasing power of low-income households contributes to
+hunger and malnutrition among members of such households. Congress further
+finds that increased utilization of food in establishing and maintaining
+adequate national levels of nutrition will promote the distribution in a
+beneficial manner of the Nation's agricultural abundance and will strengthen
+the Nation's agricultural economy, as well as result in more orderly marketing
+and distribution of foods. To alleviate such hunger and malnutrition, a
+supplemental nutrition assistance program is herein authorized which will
+permit low-income households to obtain a more nutritious diet through normal
+channels of trade by increasing food purchasing power for all eligible
+households who apply for participation.
+
+That program includes as a purpose to assist low-income adults in obtaining
+employment and increasing their earnings. Such employment and earnings, along
+with program benefits, will permit low-income households to obtain a more
+nutritious diet through normal channels of trade by increasing food purchasing
+power for all eligible households who apply for participation.
+"""
+
+【丙】中文全译：
+
+"""
+国会宣布，为促进公共福利，通过提高低收入家庭的营养水平来保障全国人口的
+健康与福祉，是国会的政策。国会认定，低收入家庭有限的食品购买力导致此类家庭
+成员陷入饥饿与营养不良。国会进一步认定，在建立并维持适当全国营养水平的过程中
+增加食品的利用，将以有益的方式促进全国农业富余产品的分配，增强全国农业经济，
+并使食品的营销与分配更加有序。为缓解此类饥饿与营养不良，兹授权设立一项
+"补充营养援助计划"，其将通过正常贸易渠道，为所有申请参加且符合条件的家庭
+提高食品购买力，使低收入家庭能够获得更有营养的膳食。
+
+该计划的目的还包括协助低收入成年人获得就业并增加其收入。此类就业与收入，
+连同计划福利，将通过与计划福利相同的正常贸易渠道，为所有申请参加且符合条件
+的家庭提高食品购买力，使其能够获得更有营养的膳食。
+"""
+
+
+1.3 逐款分析：SNAP 的"双重目的"
+
+§ 2011 仅有约 300 个英文单词，却是理解整个 SNAP 计划的钥匙。它至少包含
+四层含义：
+
+第一层，"营养"而非"收入"。开篇即把目标限定为"提高营养水平"（raising levels
+of nutrition），而非"消除贫困"或"保障收入"。这一措辞不是修辞选择，而是
+法律效果：它使 SNAP 福利在性质上被视为"实物援助"（in-kind benefit），
+从而（1）不计入受益人的应税收入，（2）在多数福利资格审查中作为"实物"被
+区别对待，（3）在政治上更容易被削减，因为削减"营养援助"听起来不像削减
+"收入"那样刺耳。
+
+第二层，"购买力"框架。条文反复使用"食品购买力"（food purchasing power）
+一词。这把问题界定为"钱不够买食物"，解决办法是"补钱"，而不是"降低食品
+价格"或"提高工资"。这一框架隐含地把贫困归因于个人消费能力不足，而非
+劳动力市场或价格结构，为后来"工作要求"的引入埋下伏笔。
+
+第三层，"农业富余产品的分配"。这是 1964 年的历史遗迹，却至今保留在文本中。
+它揭示了 SNAP 的"双重 constituency"：它既是穷人的救济，也是农业利益集团的
+销售渠道。正因为如此，SNAP 在国会中的政治联盟比纯粹的现金救济更稳固——但
+这种联盟也让 SNAP 的改革更倾向于"维持规模"而非"提高福利质量"。
+
+第四层，2023 年新增的"就业目的"。最后一段"该计划的目的还包括协助低收入
+成年人获得就业并增加其收入"，是 2023 年《财政责任法》加入的。这一句看似
+温和，实则是重大的话语转向：它把 SNAP 从"营养保障"重新定位为"就业辅助"，
+为后续以"工作要求"为条件的资格剥夺提供了政策声明层面的依据。值得注意的是，
+该段同时承认"就业与收入，连同计划福利"共同发挥作用——这实际上承认了
+SNAP 福利本身对于工作的支持作用，但这一承认在后续的资格条款中并未得到
+体现。
+
+
+1.4 压榨机制：从"权利"到"雇佣强制"
+
+§ 2011 的压榨点不在于它说了什么，而在于它"没说什么"以及它"为谁说话"。
+
+（一）"所有申请且符合条件的家庭"的假象。条文说福利应提供给"所有"
+（all）申请且符合条件的家庭。但"符合条件"是由 § 2014、§ 2015 等条款
+定义的技术性门槛。于是"所有"在法律上成立，在实践中却因严苛的收入测试、
+资产测试、工作要求而被大幅限缩。这正是美国福利法的普遍策略：在政策声明中
+承诺普惠，在操作条款中设置筛选。
+
+（二）"就业"目的的义务化。2023 年加入的"就业目的"在文本上是"目的"，
+但在实践中被转化为"义务"。§ 2015(d) 的工作登记要求、§ 2015(o) 的 ABAWD
+（无依赖的健康成年人）三个月限领规则，都以"该计划目的包括就业"为依据，
+把"找工作"从受益人的"机会"变成了"领福利的前提"。这是一种典型的
+"条件性福利"（conditional welfare）设计：把结构性失业问题归因于个人
+懒惰，从而削减福利的正当性。
+
+（三）农业利益的隐性优先。条文把"农业富余产品的分配"与"穷人营养"并列，
+意味着当两者冲突时（例如削减福利会伤害农业销售），政策会倾向于维持福利
+总量以保护农业利益，而非提高单位家庭的福利质量。结果就是"广覆盖、低
+标准"——更多人领到更少的钱，而农业综合体稳定获利。
+
+
+1.5 判例与数据
+
+判例方面，SNAP 作为"法定福利"（statutory benefit），其受益人主张的
+"福利权利"受正当程序保护，但法院长期认为 SNAP 不是"基本权利"
+（fundamental right），因此适用"合理性审查"（rational basis review），
+而非严格审查。典型脉络包括：
+
+- Goldberg v. Kelly, 397 U.S. 254 (1970)：虽非 SNAP 案，但确立了
+  福利受益人在福利被终止前享有听证权（due process hearing）的宪法原则，
+  是 SNAP 行政程序保护的基石（待核实其是否直接适用于 SNAP）。
+- 各巡回法院关于 SNAP 资格与州行政程序的判例（如涉及 § 2020(e) 申请
+  处理时限的诉讼）多支持"合理行政"标准，对受益人救济有限（待核实具体
+  案名与卷宗号）。
+
+数据方面（估计与公开统计混合，标注来源年份）：
+- SNAP 覆盖约 4,100 万至 4,200 万人（2023 财年估计，USDA FNS 数据）。
+- 平均每户月福利约 $200 至 $300（2023 财年估计），远低于官方"节俭食品
+  计划"（Thrifty Food Plan）的食物成本（2021 年重估后约 $835/月/四口之家，
+  估计）。
+- 参与率（participation rate）约 82%（2019 年 USDA 估计），意味着约
+  18% 的合格家庭未领取，原因多为行政障碍与污名。
+
+
+1.6 改革建议
+
+（一）把 § 2011 的目标从"营养"扩展为"营养与收入保障"，明确 SNAP 是
+反贫困工具而非单纯的农产品分配渠道。这可在法律上为"提高福利标准"提供
+依据。
+
+（二）删除或淡化"就业目的"的表述，改为"就业支持"（employment support），
+避免其被解释为"以工作换福利"的义务。
+
+（三）在 § 2011 中加入"福利应足以购买 USDA 认定的健康膳食"的实质性
+标准，使"所有符合条件的家庭"获得与 Thrifty Food Plan 相匹配的福利金额。
+
+（四）立法明确 SNAP 受益人享有"福利听证权"，并在 § 2020 中细化程序时限，
+减少行政剥夺。
+
+
+
+================================================================================
+第二章  § 2012 — 定义条款
+================================================================================
+
+2.1 立法背景
+
+§ 2012 是 SNAP 的"定义总则"（definitions），其开头句式是"As used in this
+chapter, the term:"——即本章（Chapter 51）内所有术语的含义以本节为准。定义
+条款看似技术性、中立，实则是整个计划最隐蔽的"筛选器"。谁被定义为"家庭"
+（household）、什么算"收入"（income）、什么算"资产"（resource）、"食物"
+（food）包括哪些、老年人/残疾人怎么认定——这些定义直接决定了谁能跨过资格
+门槛、能领多少钱、以及在哪一步被排除。
+
+美国法研究的一个基本命题是：**福利计划的"定义政治"（politics of definition）
+比"资格政治"（politics of eligibility）更具决定性**。因为资格条款往往依赖
+定义，而定义中的每一个措辞都经过精心的利益权衡。§ 2012 含约二百个定义，
+本卷不求逐一穷举，而是聚焦与低收入群体最相关的若干核心定义：household、
+food、benefit、certification period、elderly or disabled member、
+homeless individual、thrifty food plan 等。
+
+定义条款的立法史同样漫长。1964 年法只有寥寥数个定义，1977 年修正大幅扩充，
+此后每次农业法都在增补定义，以回应新的争议（例如"无家可归者"、"电子福利
+转移卡"）。定义的膨胀本身就是一种"技术化治理"：把政治争论转化为定义之争，
+从而在技术层面完成利益分配。
+
+
+2.2 条文原文与中文全译（节选）
+
+【乙】条文原文（7 U.S.C. § 2012，节选）：
+
+"""
+(b) "Allotment" means the total value of benefits a household is authorized
+to receive during each month.
+
+(f) "Certification period" means the period for which households shall be
+eligible to receive benefits. The certification period shall not exceed
+12 months, except that the certification period may be up to 24 months if
+all adult household members are elderly or disabled. ...
+
+(k) "Food" means (1) any food or food product for home consumption except
+alcoholic beverages, tobacco, hot foods or hot food products ready for
+immediate consumption ..., and any deposit fee in excess of the amount of
+the State fee reimbursement ... (2) seeds and plants for use in gardens to
+produce food for the personal consumption of the eligible household, ...
+
+(l) "Homeless individual" means—(1) an individual who lacks a fixed and
+regular nighttime residence; or (2) an individual who has a primary
+nighttime residence that is—(A) a supervised publicly or privately operated
+shelter ...
+
+"Household" means—(A) an individual who lives alone or who, while living
+with others, customarily purchases food and prepares meals for home
+consumption separate and apart from the others; or (B) a group of
+individuals who live together and customarily purchase food and prepare
+meals together for home consumption. ...
+
+"Thrifty food plan" means the diet required to feed a family of 4 persons
+consisting of a man and a woman ages 20 through 50, a child ages 6 through
+8, and a child ages 9 through 11 using the items and quantities of food
+described in the report of the Department of Agriculture entitled 'Thrifty
+Food Plan, 2021' ...
+"""
+
+【丙】中文全译（核心定义）：
+
+"""
+(b) "拨款额"（allotment）：指家庭每月被授权领取的福利总价值。
+
+(f) "认证期"（certification period）：指家庭有资格领取福利的期间。认证期
+不得超过 12 个月，但若家庭所有成年成员均为老年人或残疾人，可延长至 24 个月。
+州机构至少每 12 个月须与每个被认证家庭联系一次。
+
+(k) "食物"（food）：指 (1) 供家庭消费的任何食品或食品产品，但酒精饮料、
+烟草、即食热食或即食热食产品（除特定例外情形）除外，以及超出州费用补偿额
+的可回收瓶罐押金；(2) 用于家庭自种自食的种子和植物；……
+
+(l) "无家可归者"（homeless individual）：指 (1) 缺乏固定且规律夜间住所的
+个人；或 (2) 主要夜间住所为受公共或私人运营的收容所等的个人；……
+
+"家庭"（household）：指 (A) 独居、或虽与他人同住但习惯上单独购买食物、
+单独准备家庭消费膳食的个人；或 (B) 共同居住并习惯上共同购买食物、共同
+准备家庭消费膳食的一群人。……
+
+"节俭食品计划"（thrifty food plan）：指喂养一个四口之家（20-50 岁的一男
+一女、6-8 岁一个孩子、9-11 岁一个孩子）所需的膳食，使用美国农业部
+《Thrifty Food Plan, 2021》报告中描述的食物种类与数量。……
+"""
+
+
+2.3 定义的"技术性陷阱"
+
+（一）"家庭"定义中的"共食"标准（meal-sharing）。SNAP 以"是否共同购买
+食物、共同准备膳食"作为划分家庭的标准。这一标准看似贴近生活，实则制造了
+大量行政争议：合租的室友若"习惯上共同吃饭"就被视为一个家庭，其收入合并
+计算，可能导致整体失去资格；反之，为避免合并收入而刻意分开吃饭，又可能被
+认定为"规避行为"。对低收入者而言，这一标准使其居住安排与福利资格深度绑定，
+"住在一起"本身就成了风险。
+
+（二）"热食"排除（hot food exclusion）。"食物"定义明确排除"即食热食或
+即食热食产品"。这一条款的初衷是防止福利被用于购买熟食店的高价即食食品，
+但对无家可归者、无力烹饪者（无厨房、无冰箱、无稳定住所）而言，"热食"往往
+是唯一可获得的食物。排除热食等于把最需要帮助的人挡在门外，直到该定义
+经过多次修正（允许收容所、老年中心等特定场所提供热食），问题才部分缓解。
+
+（三）"节俭食品计划"的基准选择。TFP 以"20-50 岁男女 + 6-8 岁与 9-11 岁
+儿童"的四口之家为基准。这一"标准家庭"在人口学上并不典型（实际家庭结构
+远更多样），却成为所有家庭福利金额的计算锚点。更关键的是，TFP 本身是
+"最低成本"健康膳食的估计，而非"充足"膳食；以它作为福利上限，意味着
+SNAP 的设计初衷就是"不让你饿死"，而非"让你吃好"。
+
+（四）"认证期"的重新认证负担。认证期上限 12 个月（老年/残疾家庭 24 个月），
+意味着大多数家庭每年都要重新申请、重新提交收入证明、重新接受审查。每一次
+重新认证都是一次"行政摩擦"（administrative burden），而行政负担对时间、
+交通、文书能力有限的低收入者尤其沉重。研究表明，重新认证程序本身就会导致
+"漏领"（churn）——许多符合条件的家庭在重新认证时因程序失败而中断福利。
+
+（五）"可允许的医疗费用"的狭窄。§ 2012(c) 列举了九类医疗支出，但这些支出
+只有在超过一定门槛时才能从收入中扣除（见 § 2014(e) 的医疗扣除规则）。对低
+收入老年人而言，医疗费用本已占据收入的大部分，而扣除规则的门槛设计使其
+实际减扣有限。
+
+
+2.4 压榨机制
+
+§ 2012 的压榨机制可以概括为"**以定义完成筛选**"：
+
+1. **合并计算机制**：通过"共食"定义，把本可分散申报的家庭合并，抬高整体
+   收入，从而降低或取消福利。这尤其影响多代同堂、合租的低收入家庭。
+
+2. **排除机制**：通过排除"热食""酒精""烟草"，把穷人最常购买的廉价慰藉品
+   （热食、烟酒）排除在外，同时把"可食用"的范围窄化，使福利的"购买力"
+   集中在生鲜食材上——而这恰恰需要烹饪条件和时间，对无家可归者与超时
+   工作者不利。
+
+3. **基准机制**：通过 TFP 的"标准家庭"与"最低成本"设计，把福利上限锁定在
+   一个意识形态化的"够吃即可"标准上，使福利金额长期偏低。
+
+4. **摩擦机制**：通过 12 个月的认证期与重新认证要求，制造持续的程序负担，
+   使部分合格者在程序中"自然流失"。
+
+这四种机制共同作用，使 SNAP 成为一个"**开放式但低水平、且不断流失**"的
+计划：门在名义上敞开，但门槛、定义与程序让相当一部分人进不来或待不住。
+
+
+2.5 判例与数据
+
+判例方面，定义条款的争议多集中于"家庭"的认定与"共食"标准。法院通常
+尊重行政机关（USDA 及各州机构）对定义的解释，除非该解释明显违反条文字面
+含义（待核实具体判例）。
+
+数据方面（估计）：
+- SNAP 家庭平均规模约 2.3 人（2022 财年估计）。
+- 约 40% 的 SNAP 家庭有儿童，约 30% 有老年人或残疾人（2022 年估计）。
+- 因重新认证失败导致的福利中断（churn）每年涉及数十万家庭（估计）。
+
+
+2.6 改革建议
+
+（一）把"家庭"定义从"共食"标准改为"经济单位"标准（如共同承担住房成本），
+减少因居住安排导致的资格争议。
+
+（二）扩大"食物"定义，纳入即食热食，或在 § 2016 中单列"无家可归者条款"，
+简化其领取流程。
+
+（三）把 TFP 从"最低成本"改为"充足健康膳食成本"，并定期按实际物价调整，
+使福利金额与真实食物成本挂钩。
+
+（四）延长认证期（如统一 24 个月），并对老年、残疾、有幼儿家庭实行
+"简化续期"（simplified recertification），减少行政流失。
+
