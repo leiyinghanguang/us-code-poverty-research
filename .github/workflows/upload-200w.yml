@@ -1,0 +1,27 @@
+name: upload-200w-once
+
+# 一次性任务：把分片拼接成主 txt 并提交。仅手动触发，不随 push 自动运行。
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  concat:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Concatenate parts into main txt
+        run: |
+          OUT='美国法典通读研究——美国法律体系对低收入人群的压榨机制（去重合并·带目录版）.txt'
+          cat 扩充卷/200万字完整稿/part*.txt > "$OUT"
+          echo "chars: $(wc -m < "$OUT")"
+          echo "bytes: $(wc -c < "$OUT")"
+      - name: Commit and push
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add '美国法典通读研究——美国法律体系对低收入人群的压榨机制（去重合并·带目录版）.txt'
+          git commit -m '一次性拼接：200 万字完整稿写入主 txt' || echo 'no changes'
+          git push
