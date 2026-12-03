@@ -1,0 +1,1177 @@
+================================================================================
+                    美国法典通读研究 · 扩充卷
+              卷01  Title 7（农业）— SNAP 补充营养援助计划
+================================================================================
+
+本卷覆盖：7 U.S.C. §§ 2011-2027（Chapter 51，Supplemental Nutrition Assistance
+Program，SNAP，即通常所说的"食品券"计划）。
+本卷遵循全书统一的八段式结构：
+
+  【甲】立法背景与国会意图
+  【乙】条文原文（英文，引自 Cornell LII / U.S. Code）
+  【丙】中文全译
+  【丁】逐款深度分析
+  【戊】判例
+  【己】实证数据
+  【庚】压榨机制归纳
+  【辛】改革建议
+
+================================================================================
+                                卷 01 目 录
+================================================================================
+
+第一章  § 2011 — 国会政策声明
+第二章  § 2012 — 定义条款
+第三章  § 2013 — 计划的设立与联邦成本分担
+第四章  § 2014 — 资格家庭（收入与资产双重测试）
+第五章  § 2015 — 附加资格条件（工作要求、ABAWD、毒品犯等）
+第六章  § 2016 — 福利的发放与使用（EBT、餐馆、现金提取）
+第七章  § 2017 — 福利金额的计算（Thrifty Food Plan）
+第八章  § 2018 — 营养教育
+第九章  § 2019 — 零售店赎回与防欺诈
+第十章  § 2020 — 州计划的要求
+第十一章  § 2021 — 零售店资格与处罚
+第十二章  § 2022 — 行政与司法审查
+第十三章  § 2023 — 司法审查（申诉）
+第十四章  § 2025 — 质量控制与错误率
+第十五章  § 2027 — 拨款授权
+第十六章  本卷综合：SNAP 作为"反储蓄"机器
+
+
+================================================================================
+第一章  § 2011 — 国会政策声明
+================================================================================
+
+1.1 立法背景
+
+SNAP 的法律源头是 1964 年《食品券法》（Food Stamp Act of 1964，Pub. L. 88-525，
+78 Stat. 703）。该法最初是作为"农业剩余产品分配 + 贫困救济"的双重工具出现的：
+一方面消化农产品过剩，另一方面缓解城市与乡村的饥饿问题。1964 年的立法语境是
+约翰逊政府"向贫困宣战"（War on Poverty）的开端，但国会刻意把它设计为"营养
+援助"而非"收入支持"，这一措辞选择深刻影响了此后六十年的计划结构。
+
+1977 年《食品券法》修正（Pub. L. 95-113, title XIII）奠定了现代 SNAP 的基本
+框架，包括资格标准、收入测试、工作要求等。2008 年《食品、保护和能源法》
+（Food, Conservation, and Energy Act of 2008，即"2008 农业法"）把"食品券"
+（Food Stamp）正式更名为"补充营养援助计划"（Supplemental Nutrition
+Assistance Program，SNAP），并写入 § 2011 的当前文本。此后 2014 年农业法、
+2018 年农业法、以及 2023 年《财政责任法》（Fiscal Responsibility Act of 2023，
+Pub. L. 118-5）又对 SNAP 做了多次修改，其中 2023 年法新增了 § 2013(a)(2) 的
+"州质量控制成本分担"条款，是本卷后面要重点分析的"财政惩罚"机制。
+
+从立法史看，SNAP 的每一次修改都沿着两条主线拉锯：一是扩大覆盖面（尤其在经济
+衰退期），二是收紧资格与增加工作要求。§ 2011 作为"政策声明"条款，历来是双方
+争夺的话语阵地——2018 年农业法曾在众议院试图加入更严格的工作要求，最终在参议院
+被删除；2023 年法则以"错误率罚则"的形式间接施加了财政压力。
+
+
+1.2 条文原文与中文全译
+
+【乙】条文原文（7 U.S.C. § 2011，引自 U.S. Code）：
+
+"""
+It is declared to be the policy of Congress, in order to promote the general
+welfare, to safeguard the health and well-being of the Nation's population by
+raising levels of nutrition among low-income households. Congress finds that
+the limited food purchasing power of low-income households contributes to
+hunger and malnutrition among members of such households. Congress further
+finds that increased utilization of food in establishing and maintaining
+adequate national levels of nutrition will promote the distribution in a
+beneficial manner of the Nation's agricultural abundance and will strengthen
+the Nation's agricultural economy, as well as result in more orderly marketing
+and distribution of foods. To alleviate such hunger and malnutrition, a
+supplemental nutrition assistance program is herein authorized which will
+permit low-income households to obtain a more nutritious diet through normal
+channels of trade by increasing food purchasing power for all eligible
+households who apply for participation.
+
+That program includes as a purpose to assist low-income adults in obtaining
+employment and increasing their earnings. Such employment and earnings, along
+with program benefits, will permit low-income households to obtain a more
+nutritious diet through normal channels of trade by increasing food purchasing
+power for all eligible households who apply for participation.
+"""
+
+【丙】中文全译：
+
+"""
+国会宣布，为促进公共福利，通过提高低收入家庭的营养水平来保障全国人口的
+健康与福祉，是国会的政策。国会认定，低收入家庭有限的食品购买力导致此类家庭
+成员陷入饥饿与营养不良。国会进一步认定，在建立并维持适当全国营养水平的过程中
+增加食品的利用，将以有益的方式促进全国农业富余产品的分配，增强全国农业经济，
+并使食品的营销与分配更加有序。为缓解此类饥饿与营养不良，兹授权设立一项
+"补充营养援助计划"，其将通过正常贸易渠道，为所有申请参加且符合条件的家庭
+提高食品购买力，使低收入家庭能够获得更有营养的膳食。
+
+该计划的目的还包括协助低收入成年人获得就业并增加其收入。此类就业与收入，
+连同计划福利，将通过与计划福利相同的正常贸易渠道，为所有申请参加且符合条件
+的家庭提高食品购买力，使其能够获得更有营养的膳食。
+"""
+
+
+1.3 逐款分析：SNAP 的"双重目的"
+
+§ 2011 仅有约 300 个英文单词，却是理解整个 SNAP 计划的钥匙。它至少包含
+四层含义：
+
+第一层，"营养"而非"收入"。开篇即把目标限定为"提高营养水平"（raising levels
+of nutrition），而非"消除贫困"或"保障收入"。这一措辞不是修辞选择，而是
+法律效果：它使 SNAP 福利在性质上被视为"实物援助"（in-kind benefit），
+从而（1）不计入受益人的应税收入，（2）在多数福利资格审查中作为"实物"被
+区别对待，（3）在政治上更容易被削减，因为削减"营养援助"听起来不像削减
+"收入"那样刺耳。
+
+第二层，"购买力"框架。条文反复使用"食品购买力"（food purchasing power）
+一词。这把问题界定为"钱不够买食物"，解决办法是"补钱"，而不是"降低食品
+价格"或"提高工资"。这一框架隐含地把贫困归因于个人消费能力不足，而非
+劳动力市场或价格结构，为后来"工作要求"的引入埋下伏笔。
+
+第三层，"农业富余产品的分配"。这是 1964 年的历史遗迹，却至今保留在文本中。
+它揭示了 SNAP 的"双重 constituency"：它既是穷人的救济，也是农业利益集团的
+销售渠道。正因为如此，SNAP 在国会中的政治联盟比纯粹的现金救济更稳固——但
+这种联盟也让 SNAP 的改革更倾向于"维持规模"而非"提高福利质量"。
+
+第四层，2023 年新增的"就业目的"。最后一段"该计划的目的还包括协助低收入
+成年人获得就业并增加其收入"，是 2023 年《财政责任法》加入的。这一句看似
+温和，实则是重大的话语转向：它把 SNAP 从"营养保障"重新定位为"就业辅助"，
+为后续以"工作要求"为条件的资格剥夺提供了政策声明层面的依据。值得注意的是，
+该段同时承认"就业与收入，连同计划福利"共同发挥作用——这实际上承认了
+SNAP 福利本身对于工作的支持作用，但这一承认在后续的资格条款中并未得到
+体现。
+
+
+1.4 压榨机制：从"权利"到"雇佣强制"
+
+§ 2011 的压榨点不在于它说了什么，而在于它"没说什么"以及它"为谁说话"。
+
+（一）"所有申请且符合条件的家庭"的假象。条文说福利应提供给"所有"
+（all）申请且符合条件的家庭。但"符合条件"是由 § 2014、§ 2015 等条款
+定义的技术性门槛。于是"所有"在法律上成立，在实践中却因严苛的收入测试、
+资产测试、工作要求而被大幅限缩。这正是美国福利法的普遍策略：在政策声明中
+承诺普惠，在操作条款中设置筛选。
+
+（二）"就业"目的的义务化。2023 年加入的"就业目的"在文本上是"目的"，
+但在实践中被转化为"义务"。§ 2015(d) 的工作登记要求、§ 2015(o) 的 ABAWD
+（无依赖的健康成年人）三个月限领规则，都以"该计划目的包括就业"为依据，
+把"找工作"从受益人的"机会"变成了"领福利的前提"。这是一种典型的
+"条件性福利"（conditional welfare）设计：把结构性失业问题归因于个人
+懒惰，从而削减福利的正当性。
+
+（三）农业利益的隐性优先。条文把"农业富余产品的分配"与"穷人营养"并列，
+意味着当两者冲突时（例如削减福利会伤害农业销售），政策会倾向于维持福利
+总量以保护农业利益，而非提高单位家庭的福利质量。结果就是"广覆盖、低
+标准"——更多人领到更少的钱，而农业综合体稳定获利。
+
+
+1.5 判例与数据
+
+判例方面，SNAP 作为"法定福利"（statutory benefit），其受益人主张的
+"福利权利"受正当程序保护，但法院长期认为 SNAP 不是"基本权利"
+（fundamental right），因此适用"合理性审查"（rational basis review），
+而非严格审查。典型脉络包括：
+
+- Goldberg v. Kelly, 397 U.S. 254 (1970)：虽非 SNAP 案，但确立了
+  福利受益人在福利被终止前享有听证权（due process hearing）的宪法原则，
+  是 SNAP 行政程序保护的基石（待核实其是否直接适用于 SNAP）。
+- 各巡回法院关于 SNAP 资格与州行政程序的判例（如涉及 § 2020(e) 申请
+  处理时限的诉讼）多支持"合理行政"标准，对受益人救济有限（待核实具体
+  案名与卷宗号）。
+
+数据方面（估计与公开统计混合，标注来源年份）：
+- SNAP 覆盖约 4,100 万至 4,200 万人（2023 财年估计，USDA FNS 数据）。
+- 平均每户月福利约 $200 至 $300（2023 财年估计），远低于官方"节俭食品
+  计划"（Thrifty Food Plan）的食物成本（2021 年重估后约 $835/月/四口之家，
+  估计）。
+- 参与率（participation rate）约 82%（2019 年 USDA 估计），意味着约
+  18% 的合格家庭未领取，原因多为行政障碍与污名。
+
+
+1.6 改革建议
+
+（一）把 § 2011 的目标从"营养"扩展为"营养与收入保障"，明确 SNAP 是
+反贫困工具而非单纯的农产品分配渠道。这可在法律上为"提高福利标准"提供
+依据。
+
+（二）删除或淡化"就业目的"的表述，改为"就业支持"（employment support），
+避免其被解释为"以工作换福利"的义务。
+
+（三）在 § 2011 中加入"福利应足以购买 USDA 认定的健康膳食"的实质性
+标准，使"所有符合条件的家庭"获得与 Thrifty Food Plan 相匹配的福利金额。
+
+（四）立法明确 SNAP 受益人享有"福利听证权"，并在 § 2020 中细化程序时限，
+减少行政剥夺。
+
+
+
+================================================================================
+第二章  § 2012 — 定义条款
+================================================================================
+
+2.1 立法背景
+
+§ 2012 是 SNAP 的"定义总则"（definitions），其开头句式是"As used in this
+chapter, the term:"——即本章（Chapter 51）内所有术语的含义以本节为准。定义
+条款看似技术性、中立，实则是整个计划最隐蔽的"筛选器"。谁被定义为"家庭"
+（household）、什么算"收入"（income）、什么算"资产"（resource）、"食物"
+（food）包括哪些、老年人/残疾人怎么认定——这些定义直接决定了谁能跨过资格
+门槛、能领多少钱、以及在哪一步被排除。
+
+美国法研究的一个基本命题是：**福利计划的"定义政治"（politics of definition）
+比"资格政治"（politics of eligibility）更具决定性**。因为资格条款往往依赖
+定义，而定义中的每一个措辞都经过精心的利益权衡。§ 2012 含约二百个定义，
+本卷不求逐一穷举，而是聚焦与低收入群体最相关的若干核心定义：household、
+food、benefit、certification period、elderly or disabled member、
+homeless individual、thrifty food plan 等。
+
+定义条款的立法史同样漫长。1964 年法只有寥寥数个定义，1977 年修正大幅扩充，
+此后每次农业法都在增补定义，以回应新的争议（例如"无家可归者"、"电子福利
+转移卡"）。定义的膨胀本身就是一种"技术化治理"：把政治争论转化为定义之争，
+从而在技术层面完成利益分配。
+
+
+2.2 条文原文与中文全译（节选）
+
+【乙】条文原文（7 U.S.C. § 2012，节选）：
+
+"""
+(b) "Allotment" means the total value of benefits a household is authorized
+to receive during each month.
+
+(f) "Certification period" means the period for which households shall be
+eligible to receive benefits. The certification period shall not exceed
+12 months, except that the certification period may be up to 24 months if
+all adult household members are elderly or disabled. ...
+
+(k) "Food" means (1) any food or food product for home consumption except
+alcoholic beverages, tobacco, hot foods or hot food products ready for
+immediate consumption ..., and any deposit fee in excess of the amount of
+the State fee reimbursement ... (2) seeds and plants for use in gardens to
+produce food for the personal consumption of the eligible household, ...
+
+(l) "Homeless individual" means—(1) an individual who lacks a fixed and
+regular nighttime residence; or (2) an individual who has a primary
+nighttime residence that is—(A) a supervised publicly or privately operated
+shelter ...
+
+"Household" means—(A) an individual who lives alone or who, while living
+with others, customarily purchases food and prepares meals for home
+consumption separate and apart from the others; or (B) a group of
+individuals who live together and customarily purchase food and prepare
+meals together for home consumption. ...
+
+"Thrifty food plan" means the diet required to feed a family of 4 persons
+consisting of a man and a woman ages 20 through 50, a child ages 6 through
+8, and a child ages 9 through 11 using the items and quantities of food
+described in the report of the Department of Agriculture entitled 'Thrifty
+Food Plan, 2021' ...
+"""
+
+【丙】中文全译（核心定义）：
+
+"""
+(b) "拨款额"（allotment）：指家庭每月被授权领取的福利总价值。
+
+(f) "认证期"（certification period）：指家庭有资格领取福利的期间。认证期
+不得超过 12 个月，但若家庭所有成年成员均为老年人或残疾人，可延长至 24 个月。
+州机构至少每 12 个月须与每个被认证家庭联系一次。
+
+(k) "食物"（food）：指 (1) 供家庭消费的任何食品或食品产品，但酒精饮料、
+烟草、即食热食或即食热食产品（除特定例外情形）除外，以及超出州费用补偿额
+的可回收瓶罐押金；(2) 用于家庭自种自食的种子和植物；……
+
+(l) "无家可归者"（homeless individual）：指 (1) 缺乏固定且规律夜间住所的
+个人；或 (2) 主要夜间住所为受公共或私人运营的收容所等的个人；……
+
+"家庭"（household）：指 (A) 独居、或虽与他人同住但习惯上单独购买食物、
+单独准备家庭消费膳食的个人；或 (B) 共同居住并习惯上共同购买食物、共同
+准备家庭消费膳食的一群人。……
+
+"节俭食品计划"（thrifty food plan）：指喂养一个四口之家（20-50 岁的一男
+一女、6-8 岁一个孩子、9-11 岁一个孩子）所需的膳食，使用美国农业部
+《Thrifty Food Plan, 2021》报告中描述的食物种类与数量。……
+"""
+
+
+2.3 定义的"技术性陷阱"
+
+（一）"家庭"定义中的"共食"标准（meal-sharing）。SNAP 以"是否共同购买
+食物、共同准备膳食"作为划分家庭的标准。这一标准看似贴近生活，实则制造了
+大量行政争议：合租的室友若"习惯上共同吃饭"就被视为一个家庭，其收入合并
+计算，可能导致整体失去资格；反之，为避免合并收入而刻意分开吃饭，又可能被
+认定为"规避行为"。对低收入者而言，这一标准使其居住安排与福利资格深度绑定，
+"住在一起"本身就成了风险。
+
+（二）"热食"排除（hot food exclusion）。"食物"定义明确排除"即食热食或
+即食热食产品"。这一条款的初衷是防止福利被用于购买熟食店的高价即食食品，
+但对无家可归者、无力烹饪者（无厨房、无冰箱、无稳定住所）而言，"热食"往往
+是唯一可获得的食物。排除热食等于把最需要帮助的人挡在门外，直到该定义
+经过多次修正（允许收容所、老年中心等特定场所提供热食），问题才部分缓解。
+
+（三）"节俭食品计划"的基准选择。TFP 以"20-50 岁男女 + 6-8 岁与 9-11 岁
+儿童"的四口之家为基准。这一"标准家庭"在人口学上并不典型（实际家庭结构
+远更多样），却成为所有家庭福利金额的计算锚点。更关键的是，TFP 本身是
+"最低成本"健康膳食的估计，而非"充足"膳食；以它作为福利上限，意味着
+SNAP 的设计初衷就是"不让你饿死"，而非"让你吃好"。
+
+（四）"认证期"的重新认证负担。认证期上限 12 个月（老年/残疾家庭 24 个月），
+意味着大多数家庭每年都要重新申请、重新提交收入证明、重新接受审查。每一次
+重新认证都是一次"行政摩擦"（administrative burden），而行政负担对时间、
+交通、文书能力有限的低收入者尤其沉重。研究表明，重新认证程序本身就会导致
+"漏领"（churn）——许多符合条件的家庭在重新认证时因程序失败而中断福利。
+
+（五）"可允许的医疗费用"的狭窄。§ 2012(c) 列举了九类医疗支出，但这些支出
+只有在超过一定门槛时才能从收入中扣除（见 § 2014(e) 的医疗扣除规则）。对低
+收入老年人而言，医疗费用本已占据收入的大部分，而扣除规则的门槛设计使其
+实际减扣有限。
+
+
+2.4 压榨机制
+
+§ 2012 的压榨机制可以概括为"**以定义完成筛选**"：
+
+1. **合并计算机制**：通过"共食"定义，把本可分散申报的家庭合并，抬高整体
+   收入，从而降低或取消福利。这尤其影响多代同堂、合租的低收入家庭。
+
+2. **排除机制**：通过排除"热食""酒精""烟草"，把穷人最常购买的廉价慰藉品
+   （热食、烟酒）排除在外，同时把"可食用"的范围窄化，使福利的"购买力"
+   集中在生鲜食材上——而这恰恰需要烹饪条件和时间，对无家可归者与超时
+   工作者不利。
+
+3. **基准机制**：通过 TFP 的"标准家庭"与"最低成本"设计，把福利上限锁定在
+   一个意识形态化的"够吃即可"标准上，使福利金额长期偏低。
+
+4. **摩擦机制**：通过 12 个月的认证期与重新认证要求，制造持续的程序负担，
+   使部分合格者在程序中"自然流失"。
+
+这四种机制共同作用，使 SNAP 成为一个"**开放式但低水平、且不断流失**"的
+计划：门在名义上敞开，但门槛、定义与程序让相当一部分人进不来或待不住。
+
+
+2.5 判例与数据
+
+判例方面，定义条款的争议多集中于"家庭"的认定与"共食"标准。法院通常
+尊重行政机关（USDA 及各州机构）对定义的解释，除非该解释明显违反条文字面
+含义（待核实具体判例）。
+
+数据方面（估计）：
+- SNAP 家庭平均规模约 2.3 人（2022 财年估计）。
+- 约 40% 的 SNAP 家庭有儿童，约 30% 有老年人或残疾人（2022 年估计）。
+- 因重新认证失败导致的福利中断（churn）每年涉及数十万家庭（估计）。
+
+
+2.6 改革建议
+
+（一）把"家庭"定义从"共食"标准改为"经济单位"标准（如共同承担住房成本），
+减少因居住安排导致的资格争议。
+
+（二）扩大"食物"定义，纳入即食热食，或在 § 2016 中单列"无家可归者条款"，
+简化其领取流程。
+
+（三）把 TFP 从"最低成本"改为"充足健康膳食成本"，并定期按实际物价调整，
+使福利金额与真实食物成本挂钩。
+
+（四）延长认证期（如统一 24 个月），并对老年、残疾、有幼儿家庭实行
+"简化续期"（simplified recertification），减少行政流失。
+
+
+
+================================================================================
+第三章  § 2013 — 计划的设立与联邦成本分担
+================================================================================
+
+3.1 立法背景
+
+§ 2013 是 SNAP 的"设立条款"（establishment clause），其法律地位相当于整个
+计划的"地基"。表面上，它只是授权农业部长"制定并管理"一项补充营养援助
+计划；但在制度设计上，它承载了三个关键功能：其一，确立"联邦—州"的分工
+（联邦出钱，州运行）；其二，规定"拨款额"（allotment）的发放方式；其三，
+（2023 年新增）引入"州质量控制成本分担"（State cost share）机制，从而把
+联邦财政责任与各州的"错误率"（payment error rate）挂钩。
+
+本章要回答的核心问题是：**当一个"联邦出资、州运营"的福利计划被嵌入
+"错误率罚则"之后，谁承担后果？** 答案并不中立——罚则的设计使得人口
+结构复杂、行政资源薄弱的州更容易超标，从而被迫削减福利或提高门槛，最终
+由最脆弱的受益人承担代价。这正是"压榨机制"在计划设立层面的体现。
+
+
+3.2 条文原文与中文全译
+
+【乙】条文原文（7 U.S.C. § 2013(a)(1)，节选）：
+
+"""
+(a) Program
+(1) Establishment
+Subject to the availability of funds appropriated under section 2027 of this
+title, the Secretary is authorized to formulate and administer a supplemental
+nutrition assistance program under which, at the request of the State agency,
+eligible households within the State shall be provided an opportunity to
+obtain a more nutritious diet through the issuance to them of an allotment,
+except that a State may not participate in the supplemental nutrition
+assistance program if the Secretary determines that State or local sales
+taxes are collected within that State on purchases of food made with benefits
+issued under this chapter. The benefits so received by such households shall
+be used only to purchase food from retail food stores which have been
+approved for participation in the supplemental nutrition assistance program.
+Benefits issued and used as provided in this chapter shall be redeemable at
+face value by the Secretary through the facilities of the Treasury of the
+United States.
+"""
+
+【丙】中文全译：
+
+"""
+(a) 计划
+(1) 设立
+在依据本编 § 2027 拨付资金可用的前提下，部长被授权制定并管理一项补充
+营养援助计划。在该计划下，应州机构之请求，州内符合条件的家庭应有机会
+通过向其发放"拨款额"（allotment）而获得更有营养的膳食；但若部长认定
+某州对使用本章福利购买的食物征收州或地方销售税，则该州不得参加补充
+营养援助计划。此类家庭所获福利，仅可用于向经批准参加补充营养援助计划的
+零售食品店购买食物。依本章发放并使用的福利，应由部长通过美国财政部
+的设施按面值兑付。
+"""
+
+
+3.2.1 条文的三重结构
+
+§ 2013(a)(1) 虽然只有一段，却包含三个相互独立的法律要素：
+
+（一）**授权条款**（"the Secretary is authorized to formulate and manage"）。
+这一授权不是绝对的——它附加了"subject to the availability of funds
+appropriated under section 2027"（以拨款可用的前提为条件）。换言之，SNAP
+的"权利"从一开始就是**受拨款约束的权利**（appropriation-contingent
+right），而非宪法意义上的"福利权"。这为国会通过"拨款杠杆"随时收紧福利
+提供了法律基础。
+
+（二）**州参加条款**（"at the request of the State agency"）。联邦并不直接
+向个人发放 SNAP 福利，而是由各州机构申请参加、并负责运行。这一"州中介"
+结构（state intermediary）是 SNAP 行政复杂性的根源：联邦制定规则，州负责
+认证与发放，个人与联邦之间隔着一层州政府。当联邦收紧规则而州缺乏资源执行
+时，负担就落在个人身上。
+
+（三）**销售税排除条款**（"a State may not participate ... if ... sales
+taxes are collected ... on purchases of food made with benefits"）。这是一个
+容易被忽略、却极具象征意义的条款：它要求各州对 SNAP 购买的食物免征销售税，
+否则丧失参加资格。表面上是"保护穷人的购买力"，实际上也表明 SNAP 的收入
+中性设计——福利不被销售税侵蚀，但福利本身也不足以覆盖全部食物成本。
+
+
+3.3 2023 年新增：州质量控制成本分担（State cost share）
+
+2023 年《财政责任法》（Pub. L. 118-5）在 § 2013(a)(2) 中加入了"州质量
+控制激励"（State quality control incentive），这是 SNAP 历史上最重大的
+财政机制变化之一。其核心逻辑是：**各州的"付款错误率"（payment error
+rate）越高，联邦承担的福利成本比例越低，州必须自掏腰包的比例越高。**
+
+【乙】条文原文（§ 2013(a)(2)，节选）：
+
+"""
+(2) State quality control incentive
+(A) Definition of payment error rate
+In this paragraph, the term "payment error rate" has the meaning given the
+term in section 2025(c)(2) of this title.
+
+(B) State cost share
+(i) In generalSubject to clause (iii), beginning in fiscal year 2028, if
+the payment error rate of a State as determined under clause (ii) is—
+(I) less than 6 percent, the Federal share of the cost of the allotment
+described in paragraph (1) for that State in a fiscal year shall be 100
+percent, and the State share shall be 0 percent;
+(II) equal to or greater than 6 percent but less than 8 percent, the
+Federal share ... shall be 95 percent, and the State share shall be 5
+percent;
+(III) equal to or greater than 8 percent but less than 10 percent, the
+Federal share ... shall be 90 percent, and the State share shall be 10
+percent; and
+(IV) equal to or greater than 10 percent, the Federal share ... shall be
+85 percent, and the State share shall be 15 percent.
+"""
+
+【丙】中文全译：
+
+"""
+(2) 州质量控制激励
+(A) 付款错误率的定义
+本段中，"付款错误率"（payment error rate）的含义与本编 § 2025(c)(2) 中
+该术语的含义相同。
+
+(B) 州成本分担
+(i) 一般规定——受第 (iii) 项约束，自 2028 财政年度起，若某州依第 (ii) 项
+确定的付款错误率为：
+(I) 低于 6%，则该州该财政年度第 (1) 段所述拨款额成本的联邦分担比例为
+100%，州分担比例为 0%；
+(II) 等于或高于 6% 但低于 8%，联邦分担比例为 95%，州分担比例为 5%；
+(III) 等于或高于 8% 但低于 10%，联邦分担比例为 90%，州分担比例为 10%；
+(IV) 等于或高于 10%，联邦分担比例为 85%，州分担比例为 15%。
+"""
+
+
+3.3.1 罚则的三层机制
+
+这一条款至少包含三层设计，每一层都对低收入群体不利：
+
+**第一层：错误率的"技术定义"陷阱。** "付款错误率"并非"欺诈率"，而是包括
+"过度发放"（overpayment）与"发放不足"（underpayment）两类错误的综合比率。
+但实践中，"过度发放"（多给了钱）通常被严格追回并计入错误率，而"发放不足"
+（少给了钱）往往不被同等计入或不被追偿。于是，一个州"错误率"高，往往意味着
+该州对复杂个案（如收入波动、临时工、多代同堂）的处理能力不足——而这些恰恰是
+低收入家庭的典型处境。罚则因此惩罚的是"弱者密度高的州"，而非"管理无能的州"。
+
+**第二层：州财政压力的转移。** 当州因错误率超标而需自付 5%–15% 的福利成本，
+州政府面临两个选择：（1）削减行政经费，导致服务更差、错误率更高，形成恶性
+循环；（2）收紧资格标准与提高工作要求，以减少"个案复杂度"，从而降低错误率。
+两条路都把成本转移给了受益人。
+
+**第三层：实施时点的"缓冲"设计。** 条文设有"延迟实施"（delayed
+implementation）条款：若某州 2025 或 2026 财年的错误率乘以 1.5 后达到或
+超过 20%，其实施日期可推迟至 2029 或 2030 财年（§ 2013(a)(2)(B)(iii)）。
+这看似给高风险州"缓冲"，实则把不确定性延长——州在这几年里必须"预测"
+自己的错误率并提前调整，进一步加剧行政焦虑与福利收紧。
+
+
+3.4 印第安居留地食品分配计划（FDPIR）
+
+§ 2013(b) 设立了"印第安居留地食品分配计划"（Food Distribution Program
+on Indian Reservations，FDPIR），作为 SNAP 在居留地的替代/并行方案。其
+核心条款包括：
+
+（一）**并行限制**（§ 2013(b)(2)(C)）：部长不得批准任何允许同一家庭
+"同时"参加 SNAP 与 FDPIR 的计划。这意味着居留地家庭必须在"现金式"的
+SNAP（EBT 卡）与"实物式"的 FDPIR（食品包）之间二选一。
+
+（二）**部落管理权**（§ 2013(b)(2)(B)）：若部长认定某部落组织有能力
+"有效且高效"地管理分配，则该部落组织负责管理。这一条款赋予部落一定的
+自主权，但"部长认定"仍是前置条件，实质控制权仍在联邦。
+
+（三）**行政费用分担**（§ 2013(b)(4)）：部长须支付居留地"不少于 80%"
+的行政与分配成本；若部落组织财政困难或分担构成"重大负担"，部长可豁免
+最多 100% 的非联邦份额。这一豁免条款是对部落财政脆弱性的承认，但也
+反映出 FDPIR 长期资金不足的现实。
+
+（四）**传统食物基金**（§ 2013(b)(6)）：2023 年法新增，授权拨款
+（每年 $5,000,000，估计）用于购买"传统及本地/区域种植的食物"，并要求
+"在可行情况下"至少 50% 由美洲原住民生产者生产。这是一项文化敏感性的
+进步，但拨款规模极小，象征意义大于实质。
+
+FDPIR 的存在本身揭示了一个深层问题：美国原住民是贫困率最高的群体之一
+（估计约 25%，为全国平均的两倍以上），而 SNAP 的"现金化"设计（EBT 卡）
+在交通不便、零售网点稀少的居留地往往难以使用。FDPIR 的"实物分配"在
+交通上更可行，但其"二选一"限制又迫使家庭在两种不完善的方案间取舍。
+
+
+3.5 压榨机制：错误率罚则如何伤害最脆弱州
+
+综合 § 2013 的各条款，可以归纳出 SNAP 设立层面的三种压榨机制：
+
+**机制一：财政联邦主义的"向下转嫁"。** 联邦通过"州成本分担"把财政风险
+下放给州，州再通过"提高门槛、削减服务"把风险下放给个人。这是美国福利
+治理的经典模式——联邦保留"立法权"与"拨款权"，州承担"执行成本"与
+"政治责任"，个人承受"福利削减"的后果。罚则越严，这一转嫁链就越通畅。
+
+**机制二：错误率指标的"逆向选择"。** 由于错误率把"管理难度"（复杂个案）
+与"管理失误"（行政疏漏）混为一谈，罚则实际上惩罚了"服务穷人最多的州"。
+一个州若想降低错误率，最"有效"的办法不是提高管理水平，而是"少收复杂
+个案"——即通过更严的资格审查、更繁琐的申请程序，把难处理的家庭挡在
+门外。结果是"逆向选择"：越需要帮助的人越难进入。
+
+**机制三：原住民与农村地区的"结构性边缘化"。** FDPIR 的"二选一"、
+传统食物基金的象征性拨款、以及 SNAP 在偏远地区零售网点不足的问题，
+共同构成对原住民与农村贫困人口的结构性不利。这些地区的贫困率最高、
+服务可及性最低，却恰恰被"并行限制"与"资金不足"双重挤压。
+
+
+3.6 判例与数据
+
+判例方面，涉及 § 2013 的诉讼多集中于"州参加资格"（如销售税排除条款
+是否可诉）与"错误率罚则的合宪性/合理性"（待核实）。目前尚无针对 2023
+年新增成本分担条款的权威判例（该条款 2028 财年才实施）。
+
+数据方面（估计）：
+- SNAP 联邦年度支出约 1,100 亿至 1,200 亿美元（2023 财年估计，含疫情
+  临时增加部分）。
+- 各州付款错误率中位数约 6%–8%（2022 财年估计，USDA FNS QC 数据）。
+- FDPIR 覆盖约 8 万至 9 万人（估计），主要为美洲原住民。
+- 原住民贫困率约 25%（估计，美国人口普查局 ACS 数据）。
+
+
+3.7 改革建议
+
+（一）**取消或大幅弱化"州成本分担"罚则**，改为"联邦—州共同改进"
+（shared improvement）机制：对错误率高的州提供技术援助与额外行政经费，
+而非削减联邦份额。
+
+（二）**区分"过度发放"与"发放不足"**，把"发放不足"（少给穷人钱）
+纳入错误率计算，使罚则对称，避免只惩罚"多给"而纵容"少给"。
+
+（三）**取消 FDPIR 与 SNAP 的"二选一"限制**，允许居留地家庭按需
+选择或组合，并扩大 FDPIR 的传统食物基金拨款。
+
+（四）**把"销售税排除"扩展为"价格保护"**：不仅免除 SNAP 购买的销售税，
+还应对基本食品实施价格监管或补贴，降低整体食物成本。
+
+（五）**建立"错误率影响评估"**：在实施罚则前，评估其对不同人口结构
+州（尤其高贫困率、高移民比例、高农村比例州）的差异化影响。
+
+
+
+================================================================================
+第四章  § 2014 — 资格家庭（收入与资产双重测试）
+================================================================================
+
+4.1 立法背景
+
+§ 2014 是 SNAP 的"资格宪法"（eligibility constitution）。它规定了三件事：
+（1）谁可以在法律上被视为"符合条件"；（2）收入如何计算（哪些排除、哪些
+扣除）；（3）资产上限是多少。整个 SNAP 的"筛选密度"几乎全部集中在本条。
+从 1977 年修正确立基本框架，到 2008 年农业法引入"指数化调整"，再到
+2023 年《财政责任法》的微调，§ 2014 的每一次修改都在"扩大覆盖"与
+"收紧门槛"之间摇摆，但总体趋势是：**门槛越来越技术化，计算越来越复杂，
+而实质福利水平越来越低。**
+
+本条的核心命题可以这样表述：SNAP 的资格设计把贫困界定为一个"收入与资产
+的二元函数"，但这个函数的分母（扣除项）被刻意收窄，分子（计入收入）被
+刻意扩大，从而使得"符合条件"成为一个需要极高文书能力与运气才能达成的
+技术成就。对低收入家庭而言，§ 2014 不是一个"资格标准"，而是一场
+"证明自己足够穷"的考试。
+
+4.2 收入与资产双重测试（§ 2014(a)(b)(c)）
+
+【乙】条文原文（§ 2014(a)(b)(c)，节选）：
+
+"""
+(a) Income and other financial resources as substantial limiting factors
+... Participation in the supplemental nutrition assistance program shall be
+limited to those households whose incomes and other financial resources,
+held singly or in joint ownership, are determined to be a substantial
+limiting factor in permitting them to obtain a more nutritious diet. ...
+
+(b) Eligibility standards ... the Secretary shall establish uniform national
+standards of eligibility ... No plan of operation submitted by a State agency
+shall be approved unless the standards of eligibility meet those established
+by the Secretary, and no State agency shall impose any other standards of
+eligibility as a condition for participating in the program.
+
+(c) Gross income standardThe income standards of eligibility shall be
+adjusted each October 1 and shall provide that a household shall be
+ineligible to participate in the supplemental nutrition assistance program
+if—
+(1) the household's income (after the exclusions and deductions provided
+for in subsections (d) and (e)) exceeds the poverty line ...
+(42 U.S.C. 9902(2)) ...; and
+(2) in the case of a household that does not include an elderly or disabled
+member, the household's income (after the exclusions provided for in
+subsection (d) but before the deductions provided for in subsection (e))
+exceeds such poverty line by more than 30 per centum.
+"""
+
+【丙】中文全译：
+
+"""
+(a) 收入及其他财务资源作为获取更有营养膳食的实质性限制因素
+……参加补充营养援助计划应限于那些其收入及其他财务资源（单独或共同持有）
+被认定为使其获取更有营养膳食构成实质性限制因素的家庭。……
+
+(b) 资格标准
+……部长应制定统一的全国资格标准……除非州机构提交的运行计划符合部长
+制定的标准，否则不得批准；州机构不得设定任何其他资格标准作为参加该计划
+的条件。
+
+(c) 毛收入标准
+资格的收入标准应于每年 10 月 1 日调整，并规定：若下列情形之一成立，
+家庭即无资格参加补充营养援助计划——
+(1) 家庭的收入（经第 (d) 和第 (e) 款规定的排除与扣除后）超过贫困线
+（依《社区服务综合补助金法》§ 673(2) 定义，42 U.S.C. 9902(2)）……；且
+(2) 对于不含老年人或残疾人的家庭，其收入（经第 (d) 款排除后但未经第 (e)
+款扣除前）超过该贫困线 30% 以上。
+"""
+
+
+4.2.1 "双重测试"的结构
+
+§ 2014(c) 设定了两个层次的收入测试，这是理解 SNAP 资格的关键：
+
+**第一层：毛收入测试（gross income test）**——仅适用于"不含老年人或残疾人
+的家庭"。其标准是"收入（排除后、扣除前）超过贫困线 30%"。以 2023 年
+为例，四口之家的贫困线约 $30,000（估计），则毛收入上限约为 $39,000
+（贫困线的 130%）。这一测试的实质是"先看总收入是否过线"，若过线，
+则无论扣除后多低，都不符合资格。
+
+**第二层：净收入测试（net income test）**——适用于所有家庭，包括含老年人
+或残疾人的家庭。其标准是"收入（经排除与扣除后）超过贫困线"。以四口之家
+为例，净收入上限约为 $30,000（贫困线本身）。
+
+这两个测试的"不对称"极具深意：**老年人/残疾人家庭豁免毛收入测试，但
+仍需通过净收入测试**。豁免毛收入测试的理由是"老年人/残疾人的医疗与护理
+开支应被允许扣除"，但随后在 § 2014(e)(5) 中，医疗费用扣除又被设置了
+"超过 $35/月"的门槛——豁免与扣除相互抵消，实际效果有限。
+
+更重要的是，**毛收入测试的 130% 门槛**本身就把"刚刚过线的工薪家庭"
+排除在外。一个四口之家若父母全职工作、时薪 $15，年收入约 $62,000，
+远超 130% 贫困线，无缘 SNAP；而若只做兼职（每周 25 小时，时薪 $15），
+年收入约 $19,500，可能勉强符合。这意味 SNAP 的资格与"工作时数"高度
+绑定，构成了"福利悬崖"（benefit cliff）——多工作一小时，就可能失去
+全部福利。
+
+
+4.3 净收入的构成：19 类收入排除（§ 2014(d)）
+
+§ 2014(d) 列举了极其详细的"收入排除"清单，即哪些收入**不计入**SNAP
+的"家庭收入"。这些排除看似是对穷人的"照顾"，实则每一项都经过精算，且
+常常伴随严格条件。
+
+【乙】条文原文（§ 2014(d)，节选）：
+
+"""
+(d) Exclusions from incomeHousehold income for purposes of the supplemental
+nutrition assistance program shall include all income from whatever source
+excluding only—
+(1) any gain or benefit which is not in the form of money payable directly
+to a household ...;
+(2) any income in the certification period which is received too
+infrequently or irregularly to be reasonably anticipated, but not in excess
+of $30 in a quarter ...;
+(3) all educational loans on which payment is deferred, grants,
+scholarships, fellowships, veterans' educational benefits, and the like—
+(A) awarded to a household member enrolled at a recognized institution
+of post-secondary education ...;
+(B) to the extent that they do not exceed the amount used for or made
+available as an allowance ... for tuition and mandatory fees ..., books,
+supplies, transportation, and other miscellaneous personal expenses
+(other than living expenses) ...;
+(C) to the extent loans include any origination fees and insurance
+premiums;
+(4) all loans other than educational loans on which repayment is deferred;
+(5) reimbursements which do not exceed expenses actually incurred ...
+"""
+
+【丙】中文全译（节选）：
+
+"""
+(d) 收入排除
+就补充营养援助计划而言，家庭收入应包括来自任何来源的全部收入，但仅排除
+以下各项——
+(1) 并非以直接支付给家庭的金钱形式存在的任何收益或利益……；
+(2) 在认证期内因收到频率过低或不规律而无法合理预期的任何收入，但每季度
+不超过 $30……；
+(3) 所有延期偿还的教育贷款，以及授予在认可高等教育机构、残疾人学校、
+职业教育项目或可完成中学文凭（或其同等学历）项目就读的家庭成员的赠款、
+奖学金、助学金、退伍军人教育福利等——(A) 限于该家庭成员就读上述机构
+或项目；(B) 以不超过该机构、项目或其他授予方为学费及强制性费用
+（含学习相关设备、材料与用品之租赁或购买）、书籍、用品、交通及其他
+杂项个人开支（不含生活开支）所确定的补助金额为限；(C) 以贷款包含
+的任何发起费和保险费为限；
+(4) 除保留偿还的教育贷款外的所有其他贷款；
+(5) 不超过实际支出且不构成家庭收益或利益的报销款项……
+"""
+
+
+4.3.1 排除清单的"精算逻辑"
+
+§ 2014(d) 的排除清单至少体现了三种逻辑：
+
+**逻辑一：区分"收入"与"转移支付/补偿"。** 报销（reimbursement）、贷款
+（loan）不算"收入"，因为它们是"补偿"或"借贷"，非"所得"。这一逻辑在
+理论上合理，但在实践中制造了争议：例如，慈善机构发放的"临时援助"若被
+视为"金钱直接支付"而非"报销"，就可能被计入收入，从而减少 SNAP 福利。
+穷人得到的"善意"，往往被"技术性"地转化为"收入"。
+
+**逻辑二：对"不规​​律收入"的有限宽容。** 第 (2) 项排除"频率过低或不规律"
+的收入，但设了"每季度 $30"的上限。这意味着一个打零工的人，若某月挣了
+$50 的临时工钱，其中超过 $30 的部分就要计入收入。对"零工经济"
+（gig economy）下的低收入者，这一上限等于"每一笔零碎收入都要申报、
+都要扣减福利"。
+
+**逻辑三：教育排除的"生活开支"缺口。** 第 (3)(B) 项明确排除"生活开支"
+（living expenses），只排除学费、书籍、交通等"学习相关"开支。这对
+"半工半读"的低收入学生极其不利：奖学金若覆盖了生活费，则生活费部分
+被计入收入，减少其 SNAP 福利。结果是"越依靠奖学金生活，越难领到食品券"。
+
+此外，§ 2014(d) 的排除清单还包含若干"民生必需"项目（如"无家可归者
+补助"、"能源援助"等，具体见条文后续款项），但这些排除同样伴随严格条件
+与上限。整体而言，排除清单的设计哲学是"**尽量少排除、每个排除都设限**"，
+而非"尽量多保护"。
+
+4.4 扣除项：从毛收入到净收入的"漏斗"（§ 2014(e)）
+
+如果说 § 2014(d) 是"减分子"，那么 § 2014(e) 就是"减分母"——通过一系列
+法定扣除，把"毛收入"逐步降为"净收入"，从而使家庭"看起来更穷"以符合
+资格。主要的扣除项包括：
+
+【乙】条文原文（§ 2014(e)，节选）：
+
+"""
+(e) Deductions from income
+(1) Standard deduction
+(A) In general
+(i) DeductionThe Secretary shall allow a standard deduction ...
+(I) equal to 8.31 percent of the income standard of eligibility
+established under subsection (c)(1); but
+(II) not more than 8.31 percent of the income standard ... for a
+household of 6 members.
+...
+(2) Earned income deduction
+(B) Deduction ... a household with earned income shall be allowed a
+deduction of 20 percent of all earned income to compensate for taxes,
+other mandatory deductions from salary, and work expenses.
+(3) Dependent care deduction ... the actual cost of payments necessary
+for the care of a dependent if the care enables a household member to
+accept or continue employment ...
+(4) Deduction for child support payments ...
+(5) Excess medical expense deduction ... the portion of the actual costs
+of allowable medical expenses ... that exceeds $35 per month.
+(6) Excess shelter expense deduction ... to the extent that the monthly
+amount expended by a household for shelter exceeds an amount equal to 50
+percent of monthly household income after all other applicable deductions
+... the excess shelter expense deduction shall not exceed [a capped
+amount] ...
+"""
+
+【丙】中文全译（节选）：
+
+"""
+(e) 收入扣除
+(1) 标准扣除
+(A) 一般规定
+(i) 扣除——部长应对每个家庭给予标准扣除……(I) 等于依第 (c)(1) 款
+确定的资格收入标准的 8.31%；但 (II) 不超过六口之家的资格收入标准的
+8.31%。……
+
+(2) 劳动收入扣除
+(B) 扣除——有劳动收入的家庭，应允许从全部劳动收入中扣除 20%，以补偿
+税款、其他强制性工资扣除及工作开支。
+
+(3) 受抚养人照料扣除……为使家庭成员能够接受或继续就业、培训或
+预备就业的教育而必需支付的受抚养人照料实际成本。
+
+(4) 子女抚养费扣除……
+
+(5) 超额医疗费用扣除……老年人或残疾人成员实际发生的可允许医疗费用中
+超过每月 $35 的部分。
+
+(6) 超额住房费用扣除……家庭每月住房支出超过"扣除所有其他适用扣除后
+的月收入的 50%"的部分；但对于不含老年人或残疾人的家庭，该扣除不得超过
+[一个封顶金额]……
+"""
+
+
+4.4.1 五类扣除的"递减效应"
+
+§ 2014(e) 的扣除框架有一个**致命的结构缺陷**：扣除额度与"收入"挂钩，
+而低收入家庭的收入本来就很低，因此能扣除的绝对金额有限。
+
+（一）**标准扣除（§ 2014(e)(1)）**：8.31% 的收入标准。以四口之家
+2023 年收入标准约 $30,000 计，标准扣除约 $2,500/月（估计）——这对
+"低报收入"者有利，但对"老实申报"者只是杯水车薪。
+
+（二）**劳动收入扣除（20%）**：这是 SNAP 唯一对"劳动"给予的明确鼓励。
+一个每月挣 $1,000 的工人，可扣除 $200，相当于把"有效收入"降为 $800。
+但 20% 的比例极低——它承认"工作有成本"，却只补偿了成本的一小部分。
+
+（三）**受抚养人照料扣除**：这是对"工作母亲"的关键支持。但条文要求
+"照料使家庭成员能够接受或继续就业"——若母亲只是"想找工作"而非"已就业"，
+可能不符合扣除条件。这实质上惩罚了"求职中的母亲"。
+
+（四）**子女抚养费扣除**：可选择"排除"或"扣除"（§ 2014(e)(4)(A)），
+各州自行选择。这一"选择权"造成跨州不平等：同一笔抚养费，在不同州可能导致
+不同的 SNAP 福利。
+
+（五）**超额医疗费用扣除（§ 2014(e)(5)）**：仅适用于含老年人/残疾人的
+家庭，且"超过 $35/月"的部分才可扣除。$35 的门槛看似很小，但对"每月医疗
+支出 $50"的老年人，实际只扣 $15——而医疗支出往往远超 $50。
+
+（六）**超额住房费用扣除（§ 2014(e)(6)）**——**这是最重要也最"缩水"
+的扣除**。它规定：住房支出超过"其他扣除后月收入 50%"的部分可扣除，但
+对非老年/残疾家庭设有"封顶金额"（cap），且该封顶金额按 CPI 调整。
+2023 年四口之家的封顶金额约 $600–$700/月（估计），而实际房租往往
+$1,500–$2,000/月。这意味着：**一个家庭即使把一半以上收入用于房租，
+也只能按封顶金额扣除，超出部分完全自担。** 这是 SNAP 设计中最尖锐的
+"住房贫困"悖论——越在昂贵城市租房，越得不到足够的住房扣除，福利越少。
+
+4.5 资产限额：历史的"冻结"与"指数化"的假象（§ 2014(g)）
+
+【乙】条文原文（§ 2014(g)，节选）：
+
+"""
+(g) Allowable financial resources
+(1) Total amount.—
+(A) In general.—The Secretary shall prescribe the types and allowable
+amounts of financial resources (liquid and nonliquid assets) an eligible
+household may own, and shall ... assure that a household otherwise
+eligible to participate in the supplemental nutrition assistance program
+will not be eligible to participate if its resources exceed $2,000 (as
+adjusted in accordance with subparagraph (B)), or, in the case of a
+household which consists of or includes an elderly or disabled member, if
+its resources exceed $3,000 (as adjusted ...).
+(B) Adjustment for inflation.—Beginning on October 1, 2008, and each
+October 1 thereafter, the amounts specified in subparagraph (A) shall be
+adjusted and rounded down to the nearest $250 increment ...
+(2) Included assets.—... (B) ... any boat, snowmobile, or airplane used
+for recreational purposes; (ii) any vacation home; ... (iv) ... any
+licensed vehicle ... to the extent that the fair market value of the
+vehicle exceeds $4,650; and (v) any savings account, regardless of whether
+there is a penalty for early withdrawal.
+"""
+
+【丙】中文全译：
+
+"""
+(g) 允许的财务资源
+(1) 总额
+(A) 一般规定——部长应规定符合条件的家庭可拥有的财务资源（流动与非流动
+资产）的种类与允许金额，并应……确保：原本符合补充营养援助计划条件的家庭，
+若其资源超过 $2,000（依 (B) 项调整），则无资格参加；若家庭由老年人或
+残疾人组成或包含此类成员，则资源超过 $3,000（依 (B) 项调整）的，无资格。
+
+(B) 通货膨胀调整——自 2008 年 10 月 1 日起，此后每年 10 月 1 日，应将
+(A) 项规定的金额向下取整至最接近的 $250 档，以反映截至当年 6 月的消费者
+价格指数变化。
+
+(2) 计入的资产——……(B) 包括：(i) 用于娱乐的船只、雪地摩托或飞机；
+(ii) 度假屋；……(iv) 用于家庭交通或获取/维持就业的任何持证车辆，其
+公平市场价值超过 $4,650 的部分；(v) 任何储蓄账户，不论提前支取是否有罚金。
+"""
+
+
+4.5.1 资产限额的"三重不公"
+
+SNAP 的资产限额（$2,000 / $3,000）是本卷最值得批判的条款之一，理由有三：
+
+**第一重：绝对金额的"历史冻结"。** $2,000 这一数字自 1980 年代起就已存在，
+虽在 2008 年后引入"指数化调整"，但调整方式是"向下取整至 $250 档"，且
+仅从 2008 年起算。以 2023 年计，$2,000 的实际购买力已远低于 1980 年代
+（估计缩水约 60%）。这意味着：一个家庭若想攒钱应急（如修车、看病），
+攒到 $2,000 就会被取消 SNAP 资格。**SNAP 在制度上惩罚"储蓄"。**
+
+**第二重：车辆的"惩罚性估值"。** 第 (2)(B)(iv) 项规定，用于交通或就业的
+"持证车辆"若公平市场价值超过 $4,650，超出部分即计入资产。对一个农村
+低收入家庭，一辆可靠的汽车是上班的必需品，而二手车市价往往在 $5,000 以上。
+于是"拥有一辆能上班的车"反而成了"失去食品券"的理由。条文虽设"替代车辆
+津贴"（alternative vehicle allowance）与"豁免用于创收的车辆"，但门槛
+复杂、适用有限。
+
+**第三重：储蓄账户的"零豁免"。** 第 (2)(B)(v) 项规定"任何储蓄账户"均计入
+资产，不论提前支取是否有罚金。这意味着：一个家庭哪怕在银行存了 $500 作为
+"应急金"，也被视为"富有"，可能因此失去 SNAP 资格。**"应急储蓄"——这个
+财务健康的基本要素——在 SNAP 的资产测试中成了"罪证"。**
+
+这三重不公共同构成了 SNAP 的"反储蓄机制"：它要求穷人在"吃饭"与"存钱"
+之间二选一，而两者本应可以兼得。这也是 SNAP 常被批评为"惩罚谨慎"
+（punishing prudence）的原因。
+
+
+
+4.6 数学模拟：一个四口之家能领多少
+
+为了直观理解 § 2014 的实际效果，我们做一个完整的福利计算模拟。假设一个
+四口之家（父母 + 两名子女），住在 48 州的某中等城市，月收入与支出如下
+（数字为 2024 财年估计值，用于说明结构，非个案测算）：
+
+  月毛收入（父亲兼职 + 母亲零工）：$2,400
+  月房租：$1,400
+  月水电：$180
+  月受抚养人照料（幼儿园）：$400
+  月通勤：$100
+  资产：储蓄账户 $1,500（低于 $2,000，符合资格）
+
+计算步骤如下（依据 § 2014(d)(e) 与 § 2017）：
+
+【第一步：毛收入测试】
+四口之家 2024 年贫困线约 $31,200/年（$2,600/月，估计），130% 即约
+$3,380/月。该家庭毛收入 $2,400 < $3,380，**通过毛收入测试**。
+
+【第二步：扣除】
+- 劳动收入扣除 20%：$2,400 × 20% = $480
+- 标准扣除：约 $198/月（8.31% × 四口之家收入标准，估计）
+- 受抚养人照料扣除：$400
+- 超额住房扣除：房租 + 水电 −（扣除其他项后收入的 50%）。
+  先算其他扣除后收入：$2,400 − $480 − $198 − $400 = $1,322。
+  其 50% = $661。住房支出 $1,400 + $180 = $1,580。
+  超额部分 = $1,580 − $661 = $919。
+  **但该扣除封顶约 $672/月（2024 年估计）**，故只能扣 $672。
+
+【第三步：净收入】
+净收入 = $2,400 − $480 − $198 − $400 − $672 = **$650/月**。
+
+【第四步：净收入测试】
+四口之家贫困线 $2,600/月，$650 < $2,600，**通过**。
+
+【第五步：福利金额（§ 2017）】
+最高拨款额（四口之家）$973。按 30% 净收入扣减：
+福利 = $973 − 0.30 × $650 = $973 − $195 = **$778/月**。
+
+【结论】
+这个家庭月收入 $2,400、房租 $1,400（占收入 58%），最终能领到约 $778
+的 SNAP 福利，合计"收入 + 福利" = $3,178/月，人均约 $795/月。
+房租已占去将近一半，剩余用于食物、医疗、交通、教育、储蓄的部分极为有限。
+
+**关键发现**：如果没有"住房扣除封顶"（cap），该家庭本可多扣 $247，
+净收入降为 $403，福利增至 $852——即封顶使其每月少领约 $74。若把封顶
+取消，全国每年多支出可能达数十亿美元，这正是国会设置封顶的财政原因，
+其代价却由租房的低收入家庭承担。
+
+4.7 判例与数据
+
+判例方面，§ 2014 的争议主要集中在"收入如何计算"（尤其自雇与零工收入）
+以及"扣除项是否被正确适用"。相关判例多由联邦地区法院与巡回法院处理，
+法院对行政机关（USDA/州）的计算方法通常给予较大尊重（待核实具体案名与
+卷宗号）。值得注意的一个方向是：当州机构对"零工收入"采用"月度平均"
+而非"实际发生"方式计算时，可能导致某月收入被高估、从而削减福利，受益人
+主张"实际收入"的诉讼已出现（待核实）。
+
+数据方面（估计，2023–2024 财年）：
+- SNAP 平均每户月福利约 $290–$330（含疫情临时提高后回落）。
+- 四口之家最高拨款额约 $973/月，折合每天约 $32（约合人民币 230 元/天，
+  人均 $8/天）。
+- 约 60% 的 SNAP 家庭同时有劳动收入（估计），但劳动收入往往不足以
+  摆脱"福利依赖"。
+- 资产限额 $2,000 自 1986 年前后长期未实质调整（估计），2023 年实际
+  购买力约为 1980 年代的 40%。
+
+4.8 压榨机制：储蓄惩罚与"福利悬崖"
+
+综合 § 2014 各款，可归纳 SNAP 资格设计的三重压榨机制：
+
+**机制一：储蓄惩罚（anti-savings）。** 资产限额 $2,000/$3,000 与
+"储蓄账户零豁免"共同构成对储蓄的惩罚。穷人越努力存钱，越可能失去食品券。
+这直接违背"财务韧性"（financial resilience）的理念——一个家庭若没有
+$500 的应急金，一次失业或一次修车就可能陷入危机，而 SNAP 恰恰在
+"你开始存钱"的那一刻收走了安全网。
+
+**机制二：福利悬崖（benefit cliff）。** 毛收入测试的 130% 门槛，加上
+扣除项的设计，使得"多工作一小时/多挣一美元"可能触发"福利断崖"：
+一个家庭在收入略低于门槛时领取福利，一旦略超门槛，福利瞬间归零，
+且因"悬崖效应"，其"净收入"可能反而下降。这是对"努力工作"的
+**反向激励**——SNAP 在制度上奖励"低收入"，惩罚"脱贫尝试"。
+
+**机制三：行政复杂度作为筛选器。** 19 类收入排除、6 类扣除、资产估值
+规则、收入平均方法……这个复杂度不是"技术细节"，而是"筛选机制"。
+只有具备较高文书能力、稳定时间、交通条件的人，才能完成这套计算并
+持续符合资格。而最需要帮助的人（无家可归者、零工者、多代同堂者）
+恰恰最缺乏这些条件。**复杂度本身就是一道隐形的门槛。**
+
+4.9 改革建议
+
+（一）**取消资产测试**或把资产限额大幅提高（如 $10,000，并按通胀逐年
+调整），同时豁免"应急储蓄账户"（如每人 $2,000 的"财务韧性账户"）。
+
+（二）**取消住房扣除封顶**（cap），让住房支出超过收入 50% 的部分
+全额扣除；或在封顶金额中单列"高成本地区"（高房租城市）的更高标准。
+
+（三）**提高毛收入测试门槛**（如从贫困线的 130% 提高到 185%，与 Medicaid
+扩张标准衔接），并设计"福利递减"（taper）机制，避免"悬崖效应"。
+
+（四）**简化收入计算**：对零工/自雇收入采用"实际收到"而非"月度平均"，
+并允许按季度核对；对"不规律收入"的 $30/季度排除上限予以取消或大幅提高。
+
+（五）**把"受抚养人照料扣除"扩展到"求职中"的母亲**，并承认"求职"
+本身是一种"工作准备"成本。
+
+（六）**对"储蓄惩罚"进行立法纠正**：明确 SNAP 不得因受益人持有
+"应急储蓄"而取消资格，把"储蓄"视为"脱贫"的标志而非"欺骗"的证据。
+
+
+
+================================================================================
+第五章  § 2015 — 附加资格条件（工作要求、ABAWD、重罪犯、学生等）
+================================================================================
+
+5.1 立法背景与本章的"事实纠正"
+
+§ 2015 是 SNAP 资格条款中最庞杂的一节，标题为"Additional specific
+conditions rendering individuals ineligible"（使个人无资格的附加条件）。
+它包括了工作登记、欺诈处罚、学生限制、移民交叉引用、非监护父母配合、
+重罪犯禁领（特定暴力犯罪）、彩票中奖等十余类条件。
+
+**这里必须先做一个重要的事实纠正。** 坊间与部分旧稿常把"毒品重罪犯终身
+禁领食品券"归入 § 2015。经查证 U.S. Code 原文：§ 2015 中并无"毒品重罪
+（drug felony）"条款——§ 2015(b) 是"欺诈与虚假陈述"，§ 2015(r) 是
+"特定暴力重罪犯"（性侵、谋杀等）。真正的"毒品重罪犯禁领"条款位于
+**21 U.S.C. § 862a**（1996 年 PRWORA § 115 新增）。本章将两者一并分析，
+但严格区分法条来源，避免讹传。
+
+5.2 工作登记与 ABAWD 三个月限领（§ 2015(d)(o)）
+
+5.2.1 条文原文
+
+【乙】条文原文（§ 2015(d)(1)，节选）：
+
+"""
+(d) Conditions of participation
+(1) Work requirements.—
+(A) In general.—No physically and mentally fit individual over the age of
+15 and under the age of 60 shall be eligible to participate in the
+supplemental nutrition assistance program if the individual—
+(i) refuses, at the time of application and every 12 months thereafter,
+to register for employment in a manner prescribed by the Secretary;
+(ii) refuses without good cause to participate in an employment and
+training program established under paragraph (4) ...;
+(iii) refuses without good cause to accept an offer of employment ... at
+a wage not less than the higher of—(I) the applicable Federal or State
+minimum wage; or (II) 80 percent of the wage ...;
+(iv) refuses without good cause to provide a State agency with sufficient
+information ...;
+(v) voluntarily and without good cause—(I) quits a job; or (II) reduces
+work effort and, after the reduction, the individual is working less than
+30 hours per week; or
+(vi) fails to comply with section 2029 of this title.
+(B) Household ineligibility.—If an individual who is the head of a
+household becomes ineligible ... the household shall, at the option of the
+State agency, become ineligible ... for a period ... not exceed[ing] the
+lesser of—(i) the duration of the ineligibility of the individual ...; or
+(ii) 180 days.
+"""
+
+【丙】中文全译：
+
+"""
+(d) 参加条件
+(1) 工作要求
+(A) 一般规定——年满 15 岁、未满 60 岁且身心健全的个人，有下列情形之一者，
+不得参加补充营养援助计划：
+(i) 在申请时及此后每 12 个月，拒绝按部长规定的方式登记就业；
+(ii) 无正当理由拒绝参加依第 (4) 款设立的就业与培训项目……；
+(iii) 无正当理由拒绝接受一份工资不低于下列两者中较高者的工作（该工作
+所在场所不得处于罢工或停工状态）：(I) 适用的联邦或州最低工资；或
+(II) 若《1938 年公平劳动标准法》§ 6(a)(1)（29 U.S.C. 206(a)(1)）的
+最低时薪适用时本应适用的工资的 80%……；
+(iv) 无正当理由拒绝向州机构提供足以让其认定个人就业状况或工作可得性的
+信息；
+(v) 无正当理由自愿：(I) 辞职；或 (II) 减少工作投入，且减少后每周工作
+不足 30 小时；或
+(vi) 未能遵守本编 § 2029 的规定。
+
+(B) 家庭无资格——若家庭的户主依 (A) 项丧失参加资格，则经州机构选择，
+该家庭可在州机构确定的一段期间内丧失资格，该期间不超过以下两者中较短者：
+(i) 依 (C) 项确定的个人无资格期间；或 (ii) 180 天。
+"""
+
+5.2.2 ABAWD 的"三个月限领"规则（§ 2015(o)）
+
+【乙】条文原文（§ 2015(o)(2)(4)，节选）：
+
+"""
+(2) Work requirementSubject to the other provisions of this subsection, no
+individual shall be eligible to participate in the supplemental nutrition
+assistance program as a member of any household if, during the preceding
+36-month period, the individual received supplemental nutrition assistance
+program benefits for not less than 3 months (consecutive or otherwise)
+during which the individual did not—
+(A) work 20 hours or more per week, averaged monthly;
+(B) participate in and comply with the requirements of a work program for
+20 hours or more per week ...; or ...
+
+(3) ExceptionsParagraph (2) shall not apply to an individual if the
+individual is—
+(A) under 18, or over 65, years of age;
+(B) medically certified as physically or mentally unfit for employment;
+(C) a parent or other member of a household with responsibility for a
+dependent child under 14 years of age;
+(D) otherwise exempt under subsection (d)(2);
+(E) a pregnant woman;
+(F) an Indian or an Urban Indian ...; or ...
+
+(4) Waiver ... the Secretary may waive the applicability of paragraph (2)
+to any group of individuals in the State if the Secretary makes a
+determination that the area in which the individuals reside—(i) has an
+unemployment rate of over 10 percent; or (ii) is in a noncontiguous State
+and has an unemployment rate that is at or above 1.5 ti
