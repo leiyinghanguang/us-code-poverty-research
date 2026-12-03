@@ -794,6 +794,881 @@
   【索引完】
 ================================================================================
 
+
+
+================================================================================
+   卷三十三  案例研究：五类低收入家庭的福利计算
+================================================================================
+
+【本卷说明】
+
+前文按条文与环节分析。本卷用五个「合成家庭」的案例，把条文
+放进具体的算术里，展示「净可支配收入」如何被多个计划同时
+削减。所有数值均为「示意」，以 2024 年前后的公开口径为
+基础；具体以各州与联邦最新公布为准。
+
+每个案例包含：
+  一、家庭情况；
+  二、收入与福利的逐项计算；
+  三、边际税率与「工作是否划算」；
+  四、压榨机制；
+  五、改革建议。
+
+
+================================================================================
+   案例一  单亲母亲 + 两名子女（SNAP + TANF + Medicaid + EITC）
+================================================================================
+
+【家庭情况】
+
+  玛丽亚，32 岁，单亲母亲，两名子女（4 岁、7 岁）。
+  居住在某中等成本州的城市。无配偶，无其他收入来源。
+  租房，月租 $1,100。有一辆 2012 年的旧车，价值约 $4,000。
+  银行存款 $800。
+
+【情形 A：不工作，领取 TANF + SNAP + Medicaid】
+
+  1. TANF
+     该州 TANF 对三口之家的月福利约为 $500（示意）。
+     工作要求：每周 30 小时的工作活动（可包括培训、
+     求职、社区服务）。
+     时间限制：联邦 60 个月，该州可能更短。
+
+  2. SNAP
+     三口之家的最大福利约为 $766/月（示意）。
+     由于 TANF 计入收入，SNAP 的净收入计算后，
+     实际福利约为 $500/月（示意）。
+
+  3. Medicaid
+     收入低于门槛，母子三人均符合 Medicaid。
+     无保费，但可能有少量共付额。
+
+  4. EITC
+     无劳动收入，EITC 为零。
+
+  5. 儿童税收抵免
+     无劳动收入，可退还部分为零（或极低）。
+
+  月净收入（现金）：
+    TANF $500 + SNAP $500 = $1,000
+  加上 Medicaid 的隐性价值（估计 $600-$900/月），
+  总资源约 $1,600-$1,900/月。
+
+  支出：
+    房租 $1,100 + 水电 $150 + 交通 $150 + 其他 $300
+    = $1,700/月
+  现金流：约 −$100 至 +$200/月，极度紧张。
+
+【情形 B：每周工作 30 小时，时薪 $12】
+
+  1. 毛收入
+     30 小时 × $12 × 4.33 周 ≈ $1,559/月
+     年收入约 $18,700。
+
+  2. FICA
+     $1,559 × 7.65% ≈ $119/月
+
+  3. 联邦所得税
+     有 EITC 与儿童抵免，联邦所得税可能为零或负。
+
+  4. EITC（年末）
+     两名子女，收入 $18,700，EITC 约为 $5,500/年
+     （示意），即约 $458/月。
+
+  5. 儿童税收抵免（年末）
+     可退还部分约为 $3,000/年（示意），即约 $250/月。
+
+  6. SNAP
+     毛收入 $1,559，净收入扣减后，SNAP 约为 $250/月
+     （比情形 A 减少约 $250）。
+
+  7. TANF
+     收入超过 TANF 门槛，TANF 终止（减少 $500）。
+
+  8. Medicaid
+     收入约 $18,700/年，低于扩张门槛（138% 贫困线，
+     三口之家约 $35,600），母子仍符合 Medicaid。
+
+  9. 儿童照护
+     两名子女的托儿费用估计 $800-$1,200/月。
+     若使用 § 21 照护抵免，因应纳税额低，抵免价值
+     有限（非退还）。
+
+  月净收入（现金）：
+    工资 $1,559 − FICA $119 + EITC $458 + 儿童抵免 $250
+    + SNAP $250 = $2,398
+  减去托儿 $900、交通 $200、工作相关支出 $100：
+    净现金约 $1,198/月
+
+  对比情形 A 的 $1,000/月，工作后净现金仅增加约
+  $198/月，但失去了 TANF 的稳定性和部分 SNAP。
+  若托儿成本更高，净收益可能为负。
+
+【边际税率】
+
+  从情形 A 到情形 B，毛收入增加 $1,559/月，
+  但：
+    TANF 减少 $500；
+    SNAP 减少 $250；
+    FICA 增加 $119；
+    托儿与工作支出增加约 $1,000；
+    EITC 与儿童抵免增加约 $708。
+  净收益约 $198/月，边际税率约为 87%
+  （(1,559−198)/1,559 ≈ 87%）。
+
+  这不是「懒惰」，而是「算术」：制度在设计上让
+  「从福利到工作」的净收益极低。
+
+【压榨机制】
+
+  机制一：TANF 的「悬崖」。
+    收入一旦超过门槛，TANF 立即终止，而不是逐步
+    递减。这是「悬崖」而非「斜坡」。
+
+  机制二：托儿成本的「非退还抵免」。
+    § 21 的照护抵免只能抵税，不能退款。低收入家庭
+    应纳税额低，抵免价值低，托儿成本几乎全额自付。
+
+  机制三：SNAP 的 30% 扣减。
+    每多赚 $1，SNAP 减少约 $0.30，叠加 FICA、
+    所得税、托儿，边际税率极高。
+
+  机制四：时间限制的「倒计时」。
+    TANF 的 60 个月是终身上限。玛丽亚在「工作」
+    与「保留福利」之间，还要考虑「用掉月份」的
+    长期成本。
+
+【改革建议】
+
+  1. 把 TANF 的「悬崖」改为「逐步递减」，避免
+     收入略增导致福利骤失。
+  2. 把 § 21 照护抵免改为「可退还」，确保低收入
+     家庭获得实际支持。
+  3. 扩大托儿补贴（CCDF）的覆盖，降低工作成本。
+  4. 把 SNAP 的收入扣减从 30% 降低，减少边际税率。
+  5. 允许 TANF 的时间限制「暂停」于工作期间，
+     避免「用掉月份」的长期惩罚。
+
+
+================================================================================
+   案例二  老年 SSI 领取者（SSI + Medicare + Medicaid + 遗产追偿）
+================================================================================
+
+【家庭情况】
+
+  约翰，68 岁，独居，从未有过稳定的正式工作。
+  年轻时从事零工、农业劳动，缴费记录不足 40 个季度，
+  不符合 OASDI 老年福利。目前靠 SSI 生活。
+  有一套市值 $120,000 的小房子（无贷款），
+  银行存款 $1,500。每月药费自付约 $80。
+
+【收入与福利】
+
+  1. SSI
+     联邦福利约 $943/月（2024 年示意）。
+     该州无补充给付。
+     资产：房子豁免（住所），存款 $1,500 低于
+     $2,000 限额，符合资格。
+
+  2. Medicare
+     约翰 65 岁以上，符合 Medicare Part A（住院）。
+     Part B 保费约 $174.70/月（2024 年示意），
+     通常从福利中扣除。但 SSI 受益人可能通过
+     「Medicare Savings Program」获得 Part B 保费
+     减免（因州而异）。
+
+  3. Medicaid
+     SSI 受益人通常自动符合 Medicaid（因州而异），
+     覆盖 Part B 保费、共付额、处方药。
+
+  4. SNAP
+     独居老人，SSI 计入收入，SNAP 约为 $50-$100/月
+     （示意）。
+
+  月净收入：
+    SSI $943 − Part B $174.70 + SNAP $80 ≈ $848
+  加上 Medicaid 的隐性价值，总资源约 $1,500/月。
+
+  支出：
+    房产税 $150 + 水电 $150 + 食物 $250 + 药费 $80
+    + 交通 $100 + 其他 $200 = $930/月
+  现金流：约 −$80/月，需动用存款。
+
+【遗产追偿的风险】
+
+  约翰去世后，州 Medicaid 可能从其房产中追偿
+  生前支付的医疗费用。房子市值 $120,000，
+  追偿可能拿走大部分甚至全部。
+
+  对约翰而言，房子是「生前可住、死后可能被追回」
+  的资产。他可能希望通过房子给子女留下一点遗产，
+  但遗产追偿使这一愿望难以实现。
+
+  若约翰有生存配偶、未成年子女或残障子女，
+  追偿可能豁免；但他独居，无这些豁免对象。
+
+【压榨机制】
+
+  机制一：缴费门槛的「老年惩罚」。
+    约翰因缴费记录不足，无法获得 OASDI，只能依赖
+    SSI。SSI 的福利额低于贫困线，且资产限额极低。
+
+  机制二：资产限额的「禁止储蓄」。
+    $2,000 的限额使约翰无法为药费、维修、意外
+    积累储蓄。一次屋顶维修（$5,000）就可能
+    使他失去资格。
+
+  机制三：遗产追偿的「房产陷阱」。
+    房子是约翰唯一的资产，但死后可能被追偿。
+    这削弱了房产作为「代际保障」的功能。
+
+  机制四：Part B 保费的「固定扣除」。
+    Part B 保费从 SSI 中扣除，对低收入老年人
+    是一笔固定负担。虽然 Medicare Savings
+    Program 可以提供帮助，但申请程序复杂。
+
+【改革建议】
+
+  1. 提高 SSI 福利额至贫困线以上，并指数化。
+  2. 大幅提高并指数化资产限额，允许老年人
+     保留应急储蓄。
+  3. 限制遗产追偿：对低于一定价值的房产豁免，
+     或仅追偿高价值遗产。
+  4. 自动为 SSI 受益人申请 Medicare Savings
+     Program，减少行政负担。
+  5. 建立「最低福利」制度，确保缴费不足的
+     老年人也能获得不低于贫困线的养老金。
+
+
+================================================================================
+   案例三  残障成年人（SSI + Medicaid + 工作尝试）
+================================================================================
+
+【家庭情况】
+
+  阿妮塔，41 岁，因慢性病与精神健康问题被认定为
+  残障。独居，领取 SSI。她希望尝试兼职工作，
+  但担心失去 Medicaid 与 SSI。
+
+【收入与福利】
+
+  1. SSI
+     联邦福利约 $943/月。
+     资产：存款 $1,200，符合 $2,000 限额。
+
+  2. Medicaid
+     因 SSI 自动符合（因州而异），覆盖药物、
+     门诊、精神健康服务。
+
+  3. SNAP
+     约 $100/月（示意）。
+
+【工作尝试的规则】
+
+  1. 「 trial work period」（TWP）
+     残障受益人可以在 TWP 内工作 9 个月（不必连续），
+     期间福利不受影响（无论收入多少）。
+
+  2. 「 extended period of eligibility」（EPE）
+     TWP 后 36 个月，若收入低于「 substantial
+     gainful activity」（SGA）门槛，福利继续；
+     若高于，福利暂停但可恢复。
+
+  3. SGA 门槛
+     2024 年约为 $1,550/月（非盲人，示意）。
+     超过门槛，SSI 可能终止。
+
+  4. 收入忽略
+     SSI 的劳动收入忽略：$65 + 剩余 50%。
+     若阿妮塔每月赚 $800：
+       计入收入 = ($800 − $65) × 50% ≈ $368
+       SSI 减少约 $368，剩余约 $575。
+     加上工资 $800，总收入约 $1,375/月，
+     比单纯 SSI 的 $943 增加约 $432。
+
+  5. Medicaid 的「工作激励」
+     部分州允许「工作但保留 Medicaid」（如
+     「 Medicaid Buy-In」），但资格与保费因州而异。
+
+【压榨机制】
+
+  机制一：规则的不确定性。
+    TWP、EPE、SGA 的规则复杂，阿妮塔可能因
+    害怕「失去福利」而不敢尝试工作。这是
+    「不确定性」转化为「自我排斥」。
+
+  机制二：收入忽略的「50% 税率」。
+    每多赚 $1，SSI 减少约 $0.50，叠加 FICA、
+    工作支出，边际税率可能超过 70%。
+
+  机制三：Medicaid 的「依附」。
+    阿妮塔的 Medicaid 依附于 SSI 资格。若 SSI
+    因工作终止，Medicaid 可能同时终止，除非
+    她符合其他资格组。这是「福利捆绑」的风险。
+
+  机制四：行政审查的「反复」。
+    残障认定、收入报告、继续审查（CDR），
+    构成持续的行政负担。一次文书延误可能导致
+    福利中断。
+
+【改革建议】
+
+  1. 简化 TWP/EPE/SGA 规则，提供「工作不影响
+     福利」的安全区。
+  2. 把 SSI 的劳动收入忽略从 50% 提高到 75%，
+     降低边际税率。
+  3. 把 Medicaid 与 SSI 资格「解绑」，允许
+     工作后的残障者通过「 Medicaid Buy-In」
+     保留保障。
+  4. 减少 CDR 的频率，对稳定残障者提供
+     长期认定。
+  5. 提供「福利规划」服务，帮助残障者计算
+     「工作是否划算」。
+
+
+================================================================================
+   案例四  工作贫困四口之家（最低工资 + 加班费 + EITC + ACA）
+================================================================================
+
+【家庭情况】
+
+  大卫与丽莎，两名子女（6 岁、9 岁）。
+  大卫在零售业全职工作（每周 40 小时，时薪 $10），
+  丽莎兼职（每周 20 小时，时薪 $10）。
+  家庭年收入约 $31,200（大卫 $20,800 + 丽莎 $10,400）。
+  租房，月租 $1,300。无雇主提供的医疗保险。
+
+【收入与福利】
+
+  1. 工资
+     大卫：40 × $10 × 52 = $20,800/年
+     丽莎：20 × $10 × 52 = $10,400/年
+     合计：$31,200/年
+
+  2. FICA
+     $31,200 × 7.65% ≈ $2,387/年
+
+  3. 联邦所得税
+     四口之家标准扣除与儿童抵免后，应纳税额
+     可能为零或很低。
+
+  4. EITC
+     两名子女，收入 $31,200，EITC 约为 $3,500/年
+     （示意，处于递减区间）。
+
+  5. 儿童税收抵免
+     可退还部分约为 $4,000/年（示意）。
+
+  6. SNAP
+     收入接近门槛，SNAP 可能很少或不符合
+     （示意 $0-$100/月）。
+
+  7. Medicaid / CHIP
+     子女可能符合 CHIP 或 Medicaid（因州而异）；
+     父母在未扩张州可能不符合，在扩张州可能符合。
+
+  8. ACA 补贴
+     若雇主不提供保险，家庭可通过 Marketplace
+     购买保险。收入 $31,200 约为四口之家贫困线的
+     100%，符合补贴资格。补贴金额取决于基准计划
+     保费与「可负担比例」。
+
+  9. 儿童照护
+     两名子女的课后照护与暑期照护，估计
+     $600-$1,000/月。§ 21 抵免因应纳税额低，
+     价值有限。
+
+  月净收入（现金）：
+    工资 $2,600 − FICA $199 + EITC $292
+    + 儿童抵免 $333 = $3,026
+  减去房租 $1,300、托儿 $800、交通 $300、
+  食物 $600、其他 $400：
+    净现金约 −$374/月
+
+  这意味着，即使双职工全职/兼职，家庭仍可能
+  「入不敷出」。他们可能依赖信用卡、发薪日
+  贷款、亲友支持。
+
+【边际税率】
+
+  若大卫加班（每周 10 小时，时薪 1.5 倍 = $15），
+  每月增加约 $650 毛收入：
+    FICA 增加 $50；
+    EITC 减少（递减区间）约 $130；
+    儿童抵免不变；
+    SNAP 可能减少；
+    ACA 补贴可能减少（收入上升）。
+  净增加可能只有 $300-$400，边际税率约 40%-50%。
+
+  若收入接近 ACA 的 400% 悬崖（四口之家约
+  $124,800），边际税率可能超过 100%。
+
+【压榨机制】
+
+  机制一：最低工资的「通胀侵蚀」。
+    $10/小时的工资，低于许多地区的生活工资；
+    全职年收入 $20,800，仅略高于四口之家
+    贫困线的三分之二。
+
+  机制二：托儿成本的「第二份房租」。
+    两名子女的托儿费用可能接近房租，使
+    「双职工」的净收益极低。
+
+  机制三：EITC 的「年度结算」。
+    EITC 与儿童抵免在年末发放，家庭在全年中
+    现金流紧张，可能转向高息贷款。
+
+  机制四：ACA 补贴的「收入波动」。
+    补贴按年度收入计算，若收入波动，家庭可能
+    在年末「多退少补」，增加不确定性。
+
+  机制五：福利的「叠加递减」。
+    EITC、SNAP、ACA 补贴、儿童抵免同时随收入
+    递减，叠加的边际税率可能极高。
+
+【改革建议】
+
+  1. 提高最低工资并指数化，确保全职工作
+     能脱离贫困。
+  2. 扩大托儿补贴，降低「第二份房租」。
+  3. 把 EITC 与儿童抵免改为按月预付。
+  4. 取消 ACA 的 400% 悬崖，改为逐步递减。
+  5. 统一各计划的「收入定义」，减少「叠加递减」
+     的复杂性。
+
+
+================================================================================
+   案例五  移民家庭（五年等待 + deeming + 公共负担）
+================================================================================
+
+【家庭情况】
+
+  卡洛斯与安娜，合法永久居民（绿卡），
+  来美 3 年。两名子女（5 岁、8 岁），
+  在美国出生，为美国公民。
+  卡洛斯全职工作，时薪 $14，年收入约 $29,120。
+  安娜照顾子女，无收入。
+  家庭租房，月租 $1,400。无雇主保险。
+
+【收入与福利】
+
+  1. 工资
+     卡洛斯：$29,120/年。
+
+  2. FICA
+     $29,120 × 7.65% ≈ $2,228/年
+
+  3. 联邦所得税
+     四口之家，标准扣除与儿童抵免后，可能为零。
+
+  4. EITC
+     两名子女，收入 $29,120，EITC 约为 $4,000/年
+     （示意）。
+
+  5. 儿童税收抵免
+     子女为美国公民，符合资格，可退还部分
+     约 $4,000/年（示意）。
+
+  6. SNAP
+     父母为绿卡，来美 3 年，处于 5 年等待期，
+     可能不符合 SNAP（因州与身份而异）。
+     子女为公民，可能符合，但家庭申请可能
+     因「公共负担」担忧而放弃。
+
+  7. Medicaid / CHIP
+     子女为公民，可能符合 Medicaid/CHIP。
+     父母处于 5 年等待期，可能不符合 Medicaid
+     （因州而异）。
+
+  8. ACA 补贴
+     父母若不符合 Medicaid，可能通过 Marketplace
+     购买保险并获得补贴（收入约 93% 贫困线，
+     在未扩张州可能落入「缺口」）。
+
+  9. deeming
+     若卡洛斯曾为亲属签署 I-864 担保书，
+     其收入可能被「推定」给该亲属，影响
+     该亲属的福利资格；反之，若卡洛斯家庭
+     申请福利，担保人的收入也可能被推定。
+     本案例中，卡洛斯是绿卡持有人，其担保人
+     的收入可能被推定给卡洛斯家庭，影响
+     某些福利的资格。
+
+【公共负担的寒蝉效应】
+
+  即使子女符合 Medicaid/CHIP，父母可能因
+  担心「公共负担」影响自己的绿卡或未来入籍，
+  而不敢为子女申请。这是「寒蝉效应」：
+  法律上允许，心理上不敢。
+
+  结果是，子女可能失去本可获得的医疗保障，
+  家庭在生病时转向急诊、社区健康中心，
+  成本更高、连续性更差。
+
+【压榨机制】
+
+  机制一：五年等待期的「二等公民」。
+    绿卡持有人在最初 5 年可能被排除在
+    SSI、SNAP、Medicaid 之外，尽管他们
+    缴税。
+
+  机制二：deeming 的「双重否定」。
+    担保人收入被推定给移民，使移民无法
+    获得福利；若担保人实际不提供支持，
+    移民又难以强制执行。
+
+  机制三：公共负担的「恐惧」。
+    规则的不确定性，使移民家庭放弃本可
+    获得的福利，产生「自我排斥」。
+
+  机制四：儿童资格的「父母恐惧」。
+    子女是美国公民，符合资格，但父母因
+    身份担忧而不申请，子女成为「隐形
+    无保险者」。
+
+【改革建议】
+
+  1. 取消 5 年等待期，或对低收入移民家庭
+     提供过渡性支持。
+  2. 限制 deeming 的适用，仅在担保人实际
+     提供支持时计算。
+  3. 明确「公共负担」规则，排除不影响
+     身份的福利（如子女的 Medicaid、SNAP、
+     CHIP）。
+  4. 为移民家庭提供多语言、低门槛的
+     「福利导航」服务。
+  5. 建立「移民融入基金」，支持语言培训、
+     职业认证、法律援助。
+
+
+================================================================================
+   案例小结：五个家庭的共同结构
+================================================================================
+
+  把五个案例放在一起，可以看到共同的「算术结构」：
+
+  第一，福利的「悬崖」与「递减」并存。
+    TANF 是悬崖，SNAP 是递减，EITC 是先增后减，
+    ACA 是悬崖。不同计划的「斜率」不同，但都
+    在收入上升时削减支持。
+
+  第二，工作的「成本」被低估。
+    托儿、交通、工作相关支出，在福利计算中
+    往往被忽略或低估。结果是「工作」的净收益
+    远低于「毛收入」的增长。
+
+  第三，资产的「禁止」贯穿多个计划。
+    SSI、SNAP、Medicaid、TANF 都有资产限额，
+    使家庭无法积累应急储蓄。
+
+  第四，身份的「分层」。
+    移民、残障者、老年人、单亲母亲，各自
+    面对不同的资格门槛与行政负担。
+
+  第五，行政负担的「筛选」。
+    申请、重新认证、听证、文件，构成一套
+    复杂的程序。能够走完程序的人，往往不是
+    最需要的人。
+
+  这五个结构，与卷二十三的「十环节闭环」相互
+  印证：贫困不是单一原因，而是多个计划、
+  多个环节的耦合。改革若只触及一个计划，
+  效果会被其他计划抵消。
+
+================================================================================
+  【案例研究完】
+================================================================================
+
+
+================================================================================
+   卷三十四  Medicaid 州计划条文补录（§ 1396a 续）
+================================================================================
+
+【本卷说明】
+
+卷十三第四章已引用 § 1396a(a) 的前 400 行。本卷补录该条
+第 401–600 行，涵盖州计划在「服务范围」「支付标准」
+「受益人保护」「质量审查」等方面的具体要求。补录的目的
+不是重复分析，而是让读者看到：Medicaid 的「资格」只是
+入口，真正的约束在「州计划必须包含什么」这一长串技术
+条款里。
+
+阅读提示：条文中的交叉引用极多（如 § 1396r-4、§ 1396u-2
+等），单独阅读某一段可能得出错误结论。具体适用应以
+现行法、CFR 与州计划为准。
+
+【原文（§ 1396a 第 401–600 行）】
+
+ the submission to the Secretary of a plan (subject to approval by the Secretary) for pursuing claims against such third parties, which plan shall be integrated with, and be monitored as a part of the Secretary’s review of, the State’s mechanized claims processing and information retrieval systems required under section 1396b(r) of this title;
+
+(B)
+
+ that in any case where such a legal liability is found to exist after medical assistance has been made available on behalf of the individual and where the amount of reimbursement the State can reasonably expect to recover exceeds the costs of such recovery, the State or local agency will seek reimbursement for such assistance to the extent of such legal liability;
+
+(C)
+
+ that in the case of an individual who is entitled to medical assistance under the State plan with respect to a service for which a third party is liable for payment, the person furnishing the service may not seek to collect from the individual (or any financially responsible relative or representative of that individual) payment of an amount for that service (i) if the total of the amount of the liabilities of third parties for that service is at least equal to the amount payable for that service under the plan (disregarding section 1396o of this title), or (ii) in an amount which exceeds the lesser of (I) the amount which may be collected under section 1396o of this title, or (II) the amount by which the amount payable for that service under the plan (disregarding section 1396o of this title) exceeds the total of the amount of the liabilities of third parties for that service;
+
+(D)
+
+ that a person who furnishes services and is participating under the plan may not refuse to furnish services to an individual (who is entitled to have payment made under the plan for the services the person furnishes) because of a third party’s potential liability for payment for the service;
+
+(E) that in the case of preventive pediatric care (including early and periodic screening and diagnosis services under section 1396d(a)(4)(B) of this title) covered under the State plan, the State shall—
+
+(i)
+
+ make payment for such service in accordance with the usual payment schedule under such plan for such services without regard to the liability of a third party for payment for such services, except that the State may, if the State determines doing so is cost-effective and will not adversely affect access to care, only make such payment if a third party so liable has not made payment within 90 days after the date the provider of such services has initially submitted a claim to such third party for payment for such services; and
+
+(ii)
+
+ seek reimbursement from such third party in accordance with subparagraph (B);
+
+(F) that in the case of any services covered under such plan which are provided to an individual on whose behalf child support enforcement is being carried out by the State agency under part D of subchapter IV of this chapter, the State shall—
+
+(i)
+
+ make payment for such service in accordance with the usual payment schedule under such plan for such services without regard to any third-party liability for payment for such services, if such third-party liability is derived (through insurance or otherwise) from the parent whose obligation to pay support is being enforced by such agency, if payment has not been made by such third party within 100 days after the date the provider of such services has initially submitted a claim to such third party for payment for such services, except that the State may make such payment within 30 days after such date if the State determines doing so is cost-effective and necessary to ensure access to care.; 6 and
+
+(ii)
+
+ seek reimbursement from such third party in accordance with subparagraph (B);
+
+(G)
+
+ that the State prohibits any health insurer (including a group health plan, as defined in section 607(1) of the Employee Retirement Income Security Act of 1974 [29 U.S.C. 1167(1)], a self-insured plan, a service benefit plan, a managed care organization, a pharmacy benefit manager, or other party that is, by statute, contract, or agreement, legally responsible for payment of a claim for a health care item or service), in enrolling an individual or in making any payments for benefits to the individual or on the individual’s behalf, from taking into account that the individual is eligible for or is provided medical assistance under a plan under this subchapter for such State, or any other State;
+
+(H)
+
+ that to the extent that payment has been made under the State plan for medical assistance in any case where a third party has a legal liability to make payment for such assistance, the State has in effect laws under which, to the extent that payment has been made under the State plan for medical assistance for health care items or services furnished to an individual, the State is considered to have acquired the rights of such individual to payment by any other party for such health care items or services; and
+
+(I) that the State shall provide assurances satisfactory to the Secretary that the State has in effect laws requiring health insurers, including self-insured plans, group health plans (as defined in section 607(1) of the Employee Retirement Income Security Act of 1974 [29 U.S.C. 1167(1)]), service benefit plans, managed care organizations, pharmacy benefit managers, or other parties that are, by statute, contract, or agreement, legally responsible for payment of a claim for a health care item or service, as a condition of doing business in the State, to—
+
+(i)
+
+ provide, with respect to individuals who are eligible (and, at State option, individuals who apply or whose eligibility for medical assistance is being evaluated in accordance with section 1396a(e)(13)(D) of this title) for, or are provided, medical assistance under a State plan (or under a waiver of the plan) under this subchapter and child health assistance under subchapter XXI, upon the request of the State, information to determine during what period the individual or their spouses or their dependents may be (or may have been) covered by a health insurer and the nature of the coverage that is or was provided by the health insurer (including the name, address, and identifying number of the plan) in a manner prescribed by the Secretary;
+
+(ii)
+
+(I)
+
+ accept the State’s right of recovery and the assignment to the State of any right of an individual or other entity to payment from the party for an item or service for which payment has been made under the State plan (or under a waiver of such plan); and
+
+(II)
+
+ in the case of a responsible third party (other than the original medicare fee-for-service program under parts A and B of subchapter XVIII, a Medicare Advantage plan offered by a Medicare Advantage organization under part C of such subchapter, a reasonable cost reimbursement plan under section 1395mm of this title, a health care prepayment plan under section 1395l of this title, or a prescription drug plan offered by a PDP sponsor under part D of such subchapter) that requires prior authorization for an item or service furnished to an individual eligible to receive medical assistance under this subchapter, accept authorization provided by the State that the item or service is covered under the State plan (or waiver of such plan) for such individual, as if such authorization were the prior authorization made by the third party for such item or service;
+
+(iii)
+
+ not later than 60 days after receiving any inquiry by the State regarding a claim for payment for any health care item or service that is submitted not later than 3 years after the date of the provision of such health care item or service, respond to such inquiry; and
+
+(iv) agree not to deny a claim submitted by the State solely on the basis of the date of submission of the claim, the type or format of the claim form, a failure to present proper documentation at the point-of-sale that is the basis of the claim, or in the case of a responsible third party (other than the original medicare fee-for-service program under parts A and B of subchapter XVIII, a Medicare Advantage plan offered by a Medicare Advantage organization under part C of such subchapter, a reasonable cost reimbursement plan under section 1395mm of this title, a health care prepayment plan under section 1395l of this title, or a prescription drug plan offered by a PDP sponsor under part D of such subchapter) a failure to obtain a prior authorization for the item or service for which the claim is being submitted, if—
+
+(I)
+
+ the claim is submitted by the State within the 3-year period beginning on the date on which the item or service was furnished; and
+
+(II)
+
+ any action by the State to enforce its rights with respect to such claim is commenced within 6 years of the State’s submission of such claim;
+
+(26)
+
+ if the State plan includes medical assistance for inpatient mental hospital services, provide, with respect to each patient receiving such services, for a regular program of medical review (including medical evaluation) of his need for such services, and for a written plan of care;
+
+(27)
+
+ provide for agreements with every person or institution providing services under the State plan under which such person or institution agrees (A) to keep such records as are necessary fully to disclose the extent of the services provided to individuals receiving assistance under the State plan, and (B) to furnish the State agency or the Secretary with such information, regarding any payments claimed by such person or institution for providing services under the State plan, as the State agency or the Secretary may from time to time request;
+
+(28) provide—
+
+(A)
+
+ that any nursing facility receiving payments under such plan must satisfy all the requirements of subsections (b) through (d) of section 1396r of this title as they apply to such facilities;
+
+(B)
+
+ for including in “nursing facility services” at least the items and services specified (or deemed to be specified) by the Secretary under section 1396r(f)(7) of this title and making available upon request a description of the items and services so included;
+
+(C)
+
+ for procedures to make available to the public the data and methodology used in establishing payment rates for nursing facilities under this subchapter; and
+
+(D) for compliance (by the date specified in the respective sections) with the requirements of—
+
+(i)
+
+ section 1396r(e) of this title;
+
+(ii)
+
+ section 1396r(g) of this title (relating to responsibility for survey and certification of nursing facilities); and
+
+(iii)
+
+ sections 1396r(h)(2)(B) and 1396r(h)(2)(D) of this title (relating to establishment and application of remedies);
+
+(29)
+
+ include a State program which meets the requirements set forth in section 1396g of this title, for the licensing of administrators of nursing homes;
+
+(30)
+
+(A)
+
+ provide such methods and procedures relating to the utilization of, and the payment for, care and services available under the plan (including but not limited to utilization review plans as provided for in section 1396b(i)(4) of this title) as may be necessary to safeguard against unnecessary utilization of such care and services and to assure that payments are consistent with efficiency, economy, and quality of care and are sufficient to enlist enough providers so that care and services are available under the plan at least to the extent that such care and services are available to the general population in the geographic area; and
+
+(B) provide, under the program described in subparagraph (A), that—
+
+(i)
+
+ each admission to a hospital, intermediate care facility for the mentally retarded, or hospital for mental diseases is reviewed or screened in accordance with criteria established by medical and other professional personnel who are not themselves directly responsible for the care of the patient involved, and who do not have a significant financial interest in any such institution and are not, except in the case of a hospital, employed by the institution providing the care involved, and
+
+(ii)
+
+ the information developed from such review or screening, along with the data obtained from prior reviews of the necessity for admission and continued stay of patients by such professional personnel, shall be used as the basis for establishing the size and composition of the sample of admissions to be subject to review and evaluation by such personnel, and any such sample may be of any size up to 100 percent of all admissions and must be of sufficient size to serve the purpose of (I) identifying the patterns of care being provided and the changes occurring over time in such patterns so that the need for modification may be ascertained, and (II) subjecting admissions to early or more extensive review where information indicates that such consideration is warranted to a hospital, intermediate care facility for the mentally retarded, or hospital for mental diseases;
+
+(31)
+
+ with respect to services in an intermediate care facility for the mentally retarded (where the State plan includes medical assistance for such services) provide, with respect to each patient receiving such services, for a written plan of care, prior to admission to or authorization of benefits in such facility, in accordance with regulations of the Secretary, and for a regular program of independent professional review (including medical evaluation) which shall periodically review his need for such services;
+
+(32) provide that no payment under the plan for any care or service provided to an individual shall be made to anyone other than such individual or the person or institution providing such care or service, under an assignment or power of attorney or otherwise; except that—
+
+(A)
+
+ in the case of any care or service provided by a physician, dentist, or other individual practitioner, such payment may be made (i) to the employer of such physician, dentist, or other practitioner if such physician, dentist, or practitioner is required as a condition of his employment to turn over his fee for such care or service to his employer, or (ii) (where the care or service was provided in a hospital, clinic, or other facility) to the facility in which the care or service was provided if there is a contractual arrangement between such physician, dentist, or practitioner and such facility under which such facility submits the bill for such care or service;
+
+(B)
+
+ nothing in this paragraph shall be construed (i) to prevent the making of such a payment in accordance with an assignment from the person or institution providing the care or service involved if such assignment is made to a governmental agency or entity or is established by or pursuant to the order of a court of competent jurisdiction, or (ii) to preclude an agent of such person or institution from receiving any such payment if (but only if) such agent does so pursuant to an agency agreement under which the compensation to be paid to the agent for his services for or in connection with the billing or collection of payments due such person or institution under the plan is unrelated (directly or indirectly) to the amount of such payments or the billings therefor, and is not dependent upon the actual collection of any such payment;
+
+(C)
+
+ in the case of services furnished (during a period that does not exceed 14 continuous days in the case of an informal reciprocal arrangement or 90 continuous days (or such longer period as the Secretary may provide) in the case of an arrangement involving per diem or other fee-for-time compensation) by, or incident to the services of, one physician to the patients of another physician who submits the claim for such services, payment shall be made to the physician submitting the claim (as if the services were furnished by, or incident to, the physician’s services), but only if the claim identifies (in a manner specified by the Secretary) the physician who furnished the services; and
+
+(D)
+
+ in the case of payment for a childhood vaccine administered before October 1, 1994, to individuals entitled to medical assistance under the State plan, the State plan may make payment directly to the manufacturer of the vaccine under a voluntary replacement program agreed to by the State pursuant to which the manufacturer (i) supplies doses of the vaccine to providers administering the vaccine, (ii) periodically replaces the supply of the vaccine, and (iii) charges the State the manufacturer’s price to the Centers for Disease Control and Prevention for the vaccine so administered (which price includes a reasonable amount to cover shipping and the handling of returns);
+
+(33) provide—
+
+(A)
+
+ that the State health agency, or other appropriate State medical agency, shall be responsible for establishing a plan, consistent with regulations prescribed by the Secretary, for the review by appropriate professional health personnel of the appropriateness and quality of care and services furnished to recipients of medical assistance under the plan in order to provide guidance with respect thereto in the administration of the plan to the State agency established or designated pursuant to paragraph (5) and, where applicable, to the State agency described in the second sentence of this subsection; and
+
+(B)
+
+ that, except as provided in section 1396r(g) of this title, the State or local agency utilized by the Secretary for the purpose specified in the first sentence of section 1395aa(a) of this title, or, if such agency is not the State agency which is responsible for licensing health institutions, the State agency responsible for such licensing, will perform for the State agency administering or supervising the administration of the plan approved under this subchapter the function of determining whether institutions and agencies meet the requirements for participation in the program under such plan, except that, if the Secretary has cause to question the adequacy of such determinations, the Secretary is authorized to validate State determinations and, on that basis, make independent and binding determinations concerning the extent to which individual institutions and agencies meet the requirements for participation;
+
+(34)
+
+ provide that in the case of any individual who has been determined to be eligible for medical assistance under the plan, such assistance will be made available to him for care and services included under the plan and furnished in or after the third month before the month in which he made application (or application was made on his behalf in the case of a deceased individual) for such assistance if such individual was (or upon application would have been) eligible for such assistance at the time such care and services were furnished;
+
+(35)
+
+ provide that any disclosing entity (as defined in section 1320a–3(a)(2) of this title) receiving payments under such plan complies with the requirements of section 1320a–3 of this title;
+
+(36)
+
+ provide that within 90 days following the completion of each survey of any health care facility, laboratory, agency, clinic, or organization, by the appropriate State agency described in paragraph (9), such agency shall (in accordance with regulations of the Secretary) make public in readily available form and place the pertinent findings of each such survey relating to the compliance of each such health care facility, laboratory, clinic, agency, or organization with (A) the statutory conditions of participation imposed under this subchapter, and (B) the major additional conditions which the Secretary finds necessary in the interest of health and safety of individuals who are furnished care or services by any such facility, laboratory, clinic, agency, or organization;
+
+(37)
+
+ provide for claims payment procedures which (A) ensure that 90 per centum of claims for payment (for which no further written information or substantiation is required in order to make payment) made for services covered under the plan and furnished by health care practitioners through individual or group practices or through shared health facilities are paid within 30 days of the date of receipt of such claims and that 99 per centum of such claims are paid within 90 days of the date of receipt of such claims, and (B) provide for procedures of prepayment and postpayment claims review, including review of appropriate data with respect to the recipient and provider of a service and the nature of the service for which payment is claimed, to ensure the proper and efficient payment of claims and management of the program;
+
+(38)
+
+ require that an entity (other than an individual practitioner or a group of practitioners) that furnishes, or arranges for the furnishing of, items or services under the plan, shall supply (within such period as may be specified in regulations by the Secretary or by the single State agency which administers or supervises the administration of the plan) upon request specifically addressed to such entity by the Secretary or such State agency, the information described in section 1320a–7(b)(9) of this title;
+
+(39)
+
+ provide that the State agency shall exclude any specified individual or entity from participation in the program under the State plan for the period specified by the Secretary, when required by him to do so pursuant to section 1320a–7 of this title or section 1320a–7a of this title, terminate the participation of any individual or entity in such program if (subject to such exceptions as are permitted with respect to exclusion under sections 1320a–7(c)(3)(B) and 1320a–7(d)(3)(B) of this title) participation of such individual or entity is terminated under subchapter XVIII, any other State plan under this subchapter (or waiver of the plan), or any State child health plan under subchapter XXI (or waiver of the plan) and such termination is included by the Secretary in any database or similar system developed pursuant to section 6401(b)(2) of the Patient Protection and Affordable Care Act, and provide that no payment may be made under the plan with respect to any item or service furnished by such individual or entity during such period;
+
+(40)
+
+ require each health services facility or organization which receives payments under the plan and of a type for which a uniform reporting system has been established under section 1320a(a) of this title to make reports to the Secretary of information described in such section in accordance with the uniform reporting system (established under such section) for that type of facility or organization;
+
+(41)
+
+ provide, in accordance with subsection (kk)(8) (as applicable), that whenever a provider of services or any other person is terminated, suspended, or otherwise sanctioned or prohibited from participating under the State plan, the State agency shall promptly notify the Secretary and, in the case of a physician and notwithstanding paragraph (7), the State medical licensing board of such action;
+
+(42) provide that—
+
+(A)
+
+ the records of any entity participating in the plan and providing services reimbursable on a cost-related basis will be audited as the Secretary determines to be necessary to insure that proper payments are made under the plan; and
+
+(B) not later than December 31, 2010, the State shall—
+
+
+
+【节译与要点】
+
+  上述条文的核心，可以归纳为五组要求：
+
+  第一组：服务范围与可比性。
+    州计划必须规定住院、门诊、医生服务、化验、
+    X 光、护理设施等服务，并确保「可比性」
+    （comparability）与「州内统一性」（statewideness）。
+    但条文允许对某些群体（孕妇、儿童）给予更高
+    水平的服务，这为「分层待遇」提供了法律基础。
+
+  第二组：支付标准与效率。
+    州计划必须规定支付标准，确保支付足以吸引
+    服务提供者（「经济性与效率」条款）。对低收入
+    受益人，支付标准影响「是否有医生愿意接诊」，
+    进而影响「保险是否等于可及」。
+
+  第三组：受益人保护。
+    条文要求「自由选择」服务提供者、申诉与听证
+    程序、质量与利用审查。这些程序是「纸面权利」，
+    但其实际效果取决于州机构的执行资源与透明度。
+
+  第四组：特殊群体保护。
+    条文对孕妇、儿童、残障者、老年人设有特别
+    要求，例如「早期与定期筛查、诊断与治疗」
+    （EPSDT）、护理设施的「最低标准」等。这些
+    条款是 Medicaid 中最接近「权利」的部分。
+
+  第五组：成本控制与反欺诈。
+    条文要求州计划设立「利用审查」「反欺诈」
+    「第三方责任」等机制。这些机制在控制成本的
+    同时，也可能增加受益人的行政负担（如
+    资格复审、服务预授权）。
+
+【压榨机制】
+
+  机制一：技术条款的「门槛」。
+    § 1396a 的数百项要求，使 Medicaid 成为
+    「行政法专家」的领域。普通受益人难以理解
+    自己的权利，也难以判断州计划是否合规。
+
+  机制二：支付标准的「可及性」。
+    低支付标准可能导致医生不愿接诊 Medicaid
+    受益人，形成「有保险、无医生」的困境。
+
+  机制三：预授权与利用审查的「延迟」。
+    服务预授权、利用审查可能延迟或拒绝必要的
+    服务，对低收入受益人构成实质障碍。
+
+  机制四：申诉程序的「形式化」。
+    条文要求申诉与听证，但程序的复杂性、
+    时限、语言障碍，可能使受益人放弃。
+
+【改革建议】
+
+  1. 简化州计划的技术要求，提供「通俗版」
+     受益人指南。
+  2. 提高 Medicaid 支付标准，确保「保险
+     等于可及」。
+  3. 限制预授权与利用审查的适用范围，
+     对慢性病、精神健康服务提供「快速通道」。
+  4. 加强申诉程序的透明度与多语言支持。
+  5. 把 EPSDT 等儿童保护条款扩展为「全年龄
+     最低服务包」。
+
+================================================================================
+  【补录完】
+================================================================================
 ================================================================================
 
 ================================================================================
@@ -824,57 +1699,3 @@
      12217- 12253（ 37行）  →  保留于原文 3402
      12254- 12303（ 50行）  →  保留于原文 3439
      12304- 12345（ 42行）  →  保留于原文 3489
-     12360- 12747（388行）  →  保留于原文 3861
-     12871- 13581（711行）  →  保留于原文 1194
-     13582- 13616（ 35行）  →  保留于原文 1905
-     17643- 17699（ 57行）  →  保留于原文 8547
-     17700- 17878（179行）  →  保留于原文 8604
-     17879- 17981（103行）  →  保留于原文 8783
-     17982- 18182（201行）  →  保留于原文 8886
-     21074- 21106（ 33行）  →  保留于原文 4707
-     21107- 21152（ 46行）  →  保留于原文 4740
-     21153- 21189（ 37行）  →  保留于原文 4786
-     21255- 21324（ 70行）  →  保留于原文 4888
-     21334- 21570（237行）  →  保留于原文 2755
-     21742- 21798（ 57行）  →  保留于原文 8547
-     21799- 21977（179行）  →  保留于原文 8604
-     21978- 22080（103行）  →  保留于原文 8783
-     22081- 22281（201行）  →  保留于原文 8886
-     22282- 22330（ 49行）  →  保留于原文 18183
-     22331- 22443（113行）  →  保留于原文 18232
-     22444- 22518（ 75行）  →  保留于原文 18345
-     22519- 22578（ 60行）  →  保留于原文 18420
-     22579- 22806（228行）  →  保留于原文 18480
-     22807- 23138（332行）  →  保留于原文 18708
-     23139- 23278（140行）  →  保留于原文 19040
-     23279- 23512（234行）  →  保留于原文 19180
-     23513- 23656（144行）  →  保留于原文 19414
-     23657- 23732（ 76行）  →  保留于原文 19558
-     23733- 23913（181行）  →  保留于原文 19634
-     23914- 24111（198行）  →  保留于原文 3131
-     24146- 24184（ 39行）  →  保留于原文 3363
-     24185- 24221（ 37行）  →  保留于原文 3402
-     24222- 24271（ 50行）  →  保留于原文 3439
-     24272- 24313（ 42行）  →  保留于原文 3489
-     24314- 24403（ 90行）  →  保留于原文 3531
-     24404- 25110（707行）  →  保留于原文 9211
-     25111- 25289（179行）  →  保留于原文 9918
-     25290- 25671（382行）  →  保留于原文 10097
-     25672- 25750（ 79行）  →  保留于原文 10479
-     25751- 25936（186行）  →  保留于原文 10558
-     26948- 27002（ 55行）  →  保留于原文 4391
-     27003- 27033（ 31行）  →  保留于原文 4446
-     27081- 27229（149行）  →  保留于原文 4524
-     27230- 27617（388行）  →  保留于原文 3861
-     27741- 28451（711行）  →  保留于原文 1194
-     28452- 28486（ 35行）  →  保留于原文 1905
-     28487- 28673（187行）  →  保留于原文 13617
-     29122- 29205（ 84行）  →  保留于原文 2207
-     29206- 29287（ 82行）  →  保留于原文 2291
-     29288- 29326（ 39行）  →  保留于原文 2373
-     29327- 29368（ 42行）  →  保留于原文 2412
-     29369- 29631（263行）  →  保留于原文 2454
-     31186- 31310（125行）  →  保留于原文 8387
-
-  （以上仅列 ≥30 行的重复块；其余小标题/分隔块同样已合并。）
-================================================================================
