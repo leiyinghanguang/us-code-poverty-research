@@ -1,7 +1,7 @@
 {
-    "source":  "final243.txt",
-    "totalChars":  4300851,
-    "totalBytes":  7455589,
+    "source":  "final244.txt",
+    "totalChars":  4308492,
+    "totalBytes":  7470872,
     "partCount":  94,
     "parts":  [
                   {
@@ -471,8 +471,8 @@
                   },
                   {
                       "name":  "part094.txt",
-                      "bytes":  23549,
-                      "md5":  "42B18CA17BED2E0C34697B0C4C6B7928"
+                      "bytes":  38832,
+                      "md5":  "31724EA59A485968160B420E40F35970"
                   }
               ]
 }
