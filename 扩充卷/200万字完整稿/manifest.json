@@ -1,8 +1,8 @@
 {
-    "source":  "final300.txt",
-    "totalChars":  4727531,
-    "totalBytes":  8311306,
-    "partCount":  104,
+    "source":  "final301.txt",
+    "totalChars":  4734891,
+    "totalBytes":  8326016,
+    "partCount":  105,
     "parts":  [
                   {
                       "name":  "part001.txt",
@@ -521,8 +521,13 @@
                   },
                   {
                       "name":  "part104.txt",
-                      "bytes":  79576,
-                      "md5":  "65272328CBAD2BAAE6B8AF79DBDD4D58"
+                      "bytes":  79975,
+                      "md5":  "2B1A247C1D30A47C067BA741DE4EB8CB"
+                  },
+                  {
+                      "name":  "part105.txt",
+                      "bytes":  14311,
+                      "md5":  "AFA249B5592AF131E02E7A37C7AF6479"
                   }
               ]
 }
