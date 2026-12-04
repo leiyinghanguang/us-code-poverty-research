@@ -1,7 +1,7 @@
 {
-    "source":  "final203.txt",
-    "totalChars":  3996160,
-    "totalBytes":  6847524,
+    "source":  "final204.txt",
+    "totalChars":  4003734,
+    "totalBytes":  6862606,
     "partCount":  86,
     "parts":  [
                   {
@@ -431,8 +431,8 @@
                   },
                   {
                       "name":  "part086.txt",
-                      "bytes":  55315,
-                      "md5":  "C9358C0063F1D0CC4E96702CBBC242B4"
+                      "bytes":  70397,
+                      "md5":  "D85E4B703AA4A73F9402FE1578092D4E"
                   }
               ]
 }
