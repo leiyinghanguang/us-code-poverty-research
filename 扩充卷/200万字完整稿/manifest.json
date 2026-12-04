@@ -1,7 +1,7 @@
 {
-    "source":  "final422.txt",
-    "totalChars":  5663111,
-    "totalBytes":  10196202,
+    "source":  "final423.txt",
+    "totalChars":  5670826,
+    "totalBytes":  10211771,
     "partCount":  128,
     "parts":  [
                   {
@@ -641,8 +641,8 @@
                   },
                   {
                       "name":  "part128.txt",
-                      "bytes":  44988,
-                      "md5":  "ECED7400D55291067639ABB96200BFCA"
+                      "bytes":  60557,
+                      "md5":  "CEF8987C210DAC955E2E7672CE0AB028"
                   }
               ]
 }
