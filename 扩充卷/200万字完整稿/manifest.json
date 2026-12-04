@@ -1,7 +1,7 @@
 {
-    "source":  "final342.txt",
-    "totalChars":  5046078,
-    "totalBytes":  8952469,
+    "source":  "final343.txt",
+    "totalChars":  5053776,
+    "totalBytes":  8967917,
     "partCount":  113,
     "parts":  [
                   {
@@ -561,13 +561,13 @@
                   },
                   {
                       "name":  "part112.txt",
-                      "bytes":  79960,
-                      "md5":  "ADA46DA01C33AF706997B27C1D236536"
+                      "bytes":  79984,
+                      "md5":  "1FB340EAF24D1E4EAFD6EBAD7B251A94"
                   },
                   {
                       "name":  "part113.txt",
-                      "bytes":  988,
-                      "md5":  "98804DD9E5BC6B851F65F7C8BACD8B5D"
+                      "bytes":  16412,
+                      "md5":  "9C286BA4ED8B3FF3B48A0540FEEB2BCE"
                   }
               ]
 }
