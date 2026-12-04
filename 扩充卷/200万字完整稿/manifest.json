@@ -1,8 +1,8 @@
 {
-    "source":  "final434.txt",
-    "totalChars":  5755853,
-    "totalBytes":  10383516,
-    "partCount":  130,
+    "source":  "final435.txt",
+    "totalChars":  5763591,
+    "totalBytes":  10399154,
+    "partCount":  131,
     "parts":  [
                   {
                       "name":  "part001.txt",
@@ -651,8 +651,13 @@
                   },
                   {
                       "name":  "part130.txt",
-                      "bytes":  72359,
-                      "md5":  "4C365A0A1825023E095AF95DCA036930"
+                      "bytes":  79985,
+                      "md5":  "BAA44F11DF24AF878C63EBD98FB33183"
+                  },
+                  {
+                      "name":  "part131.txt",
+                      "bytes":  8012,
+                      "md5":  "021B5CE60FD0DED0115380F46079BFBE"
                   }
               ]
 }
