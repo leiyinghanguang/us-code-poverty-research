@@ -1,7 +1,7 @@
 {
-    "source":  "final52.txt",
-    "totalChars":  2838564,
-    "totalBytes":  4525661,
+    "source":  "final53.txt",
+    "totalChars":  2846489,
+    "totalBytes":  4541763,
     "partCount":  57,
     "parts":  [
                   {
@@ -286,8 +286,8 @@
                   },
                   {
                       "name":  "part057.txt",
-                      "bytes":  52758,
-                      "md5":  "236346F9F711EE37D694EC211BE6C779"
+                      "bytes":  68860,
+                      "md5":  "97C6F0F107D13866E6E2475890D7A996"
                   }
               ]
 }
