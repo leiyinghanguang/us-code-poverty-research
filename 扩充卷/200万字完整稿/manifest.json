@@ -1,7 +1,7 @@
 {
-    "source":  "final302.txt",
-    "totalChars":  4742271,
-    "totalBytes":  8340786,
+    "source":  "final303.txt",
+    "totalChars":  4749642,
+    "totalBytes":  8355529,
     "partCount":  105,
     "parts":  [
                   {
@@ -526,8 +526,8 @@
                   },
                   {
                       "name":  "part105.txt",
-                      "bytes":  29081,
-                      "md5":  "C07B8E80947FC98FD0C399B6AC601850"
+                      "bytes":  43824,
+                      "md5":  "6D98F21B941713FC290E9A31E87C8FF1"
                   }
               ]
 }
