@@ -1,7 +1,7 @@
 {
-    "source":  "final304.txt",
-    "totalChars":  4757021,
-    "totalBytes":  8370296,
+    "source":  "final305.txt",
+    "totalChars":  4764387,
+    "totalBytes":  8385024,
     "partCount":  105,
     "parts":  [
                   {
@@ -526,8 +526,8 @@
                   },
                   {
                       "name":  "part105.txt",
-                      "bytes":  58591,
-                      "md5":  "302AF785F0FC8ECCACC5A1BF4187BEEA"
+                      "bytes":  73319,
+                      "md5":  "34C9F930414D94C7581AD7079E39A267"
                   }
               ]
 }
