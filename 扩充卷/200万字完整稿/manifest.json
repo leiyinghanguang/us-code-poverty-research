@@ -1,8 +1,8 @@
 {
-    "source":  "final102.txt",
-    "totalChars":  3239568,
-    "totalBytes":  5345775,
-    "partCount":  67,
+    "source":  "final103.txt",
+    "totalChars":  3247025,
+    "totalBytes":  5360579,
+    "partCount":  68,
     "parts":  [
                   {
                       "name":  "part001.txt",
@@ -336,8 +336,13 @@
                   },
                   {
                       "name":  "part067.txt",
-                      "bytes":  73095,
-                      "md5":  "52C00E58B7600014AB59773FCFC20D41"
+                      "bytes":  79989,
+                      "md5":  "CA58425DC515BE8E55F6F5BFD0BEAA8D"
+                  },
+                  {
+                      "name":  "part068.txt",
+                      "bytes":  7910,
+                      "md5":  "D9E37CC9AB08A1395E2CADBCF91360EE"
                   }
               ]
 }
