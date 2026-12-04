@@ -1,7 +1,7 @@
 {
-    "source":  "final338.txt",
-    "totalChars":  5015163,
-    "totalBytes":  8890308,
+    "source":  "final339.txt",
+    "totalChars":  5022870,
+    "totalBytes":  8905783,
     "partCount":  112,
     "parts":  [
                   {
@@ -561,8 +561,8 @@
                   },
                   {
                       "name":  "part112.txt",
-                      "bytes":  18787,
-                      "md5":  "D922C8FA0C3B2633DC883CC4CCD1D763"
+                      "bytes":  34262,
+                      "md5":  "43B004CBD15C7413013FCC4FAF38B744"
                   }
               ]
 }
