@@ -1,7 +1,7 @@
 {
-    "source":  "final311.txt",
-    "totalChars":  4808768,
-    "totalBytes":  8473947,
+    "source":  "final312.txt",
+    "totalChars":  4816322,
+    "totalBytes":  8489097,
     "partCount":  107,
     "parts":  [
                   {
@@ -531,13 +531,13 @@
                   },
                   {
                       "name":  "part106.txt",
-                      "bytes":  79979,
-                      "md5":  "C582343B2AC7F97EEC38342707352B91"
+                      "bytes":  79966,
+                      "md5":  "F99AC5FEA433820FFF5AEB1A011853F7"
                   },
                   {
                       "name":  "part107.txt",
-                      "bytes":  2277,
-                      "md5":  "BD2C0BEEBAF186FA63F8593E1E4C0C38"
+                      "bytes":  17440,
+                      "md5":  "DE8FB1A319CB55BDDDC9584CDA321FA2"
                   }
               ]
 }
