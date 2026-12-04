@@ -1,7 +1,7 @@
 {
-    "source":  "final417.txt",
-    "totalChars":  5624453,
-    "totalBytes":  10118280,
+    "source":  "final418.txt",
+    "totalChars":  5632168,
+    "totalBytes":  10133665,
     "partCount":  127,
     "parts":  [
                   {
@@ -636,8 +636,8 @@
                   },
                   {
                       "name":  "part127.txt",
-                      "bytes":  47054,
-                      "md5":  "EC0F1176A31FD9AE8D3EDC652512E94D"
+                      "bytes":  62439,
+                      "md5":  "E0EFF22464A5DC9D1C297B8E4660DB0B"
                   }
               ]
 }
