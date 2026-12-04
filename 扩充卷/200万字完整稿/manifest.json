@@ -1,8 +1,8 @@
 {
-    "source":  "final4.txt",
-    "totalChars":  2093609,
-    "totalBytes":  2852028,
-    "partCount":  36,
+    "source":  "final47.txt",
+    "totalChars":  2798303,
+    "totalBytes":  4443243,
+    "partCount":  56,
     "parts":  [
                   {
                       "name":  "part001.txt",
@@ -181,8 +181,108 @@
                   },
                   {
                       "name":  "part036.txt",
-                      "bytes":  58448,
-                      "md5":  "47F2AA472C5E8D62D0A7E9001DD3FFB9"
+                      "bytes":  79976,
+                      "md5":  "B59B26C1162C546A5C9FA728ADC7766E"
+                  },
+                  {
+                      "name":  "part037.txt",
+                      "bytes":  79924,
+                      "md5":  "E20FD9098EDA685C8B8D28D88DC234C4"
+                  },
+                  {
+                      "name":  "part038.txt",
+                      "bytes":  79932,
+                      "md5":  "4C87D2B5C20D43F5F0537EB14118C12F"
+                  },
+                  {
+                      "name":  "part039.txt",
+                      "bytes":  79976,
+                      "md5":  "ED9DC73F164D19671BD624C9D5152075"
+                  },
+                  {
+                      "name":  "part040.txt",
+                      "bytes":  79969,
+                      "md5":  "E714DCAF768685DDEAD80347D9D248C7"
+                  },
+                  {
+                      "name":  "part041.txt",
+                      "bytes":  79971,
+                      "md5":  "8084DAA22DC2BCA43137D02321AE513D"
+                  },
+                  {
+                      "name":  "part042.txt",
+                      "bytes":  79936,
+                      "md5":  "D391959E6716F29EAA253D7A753FE276"
+                  },
+                  {
+                      "name":  "part043.txt",
+                      "bytes":  79963,
+                      "md5":  "0290BFEC7A1EDB71D75833D457764474"
+                  },
+                  {
+                      "name":  "part044.txt",
+                      "bytes":  79999,
+                      "md5":  "3086427E12FD1A94D7A929488949CEF5"
+                  },
+                  {
+                      "name":  "part045.txt",
+                      "bytes":  79980,
+                      "md5":  "83A399D3CB2D7BDDC4CE7F4BDFFA87CC"
+                  },
+                  {
+                      "name":  "part046.txt",
+                      "bytes":  79973,
+                      "md5":  "BBE3EE81C760EC8974436EA688FDD153"
+                  },
+                  {
+                      "name":  "part047.txt",
+                      "bytes":  79959,
+                      "md5":  "414B20D7694DE7BEE26C3051255FACB8"
+                  },
+                  {
+                      "name":  "part048.txt",
+                      "bytes":  79991,
+                      "md5":  "D52613647EEA39BBC910A70B3FF6EB85"
+                  },
+                  {
+                      "name":  "part049.txt",
+                      "bytes":  79995,
+                      "md5":  "BA089B2D211418C5A18AA8662A439B38"
+                  },
+                  {
+                      "name":  "part050.txt",
+                      "bytes":  79984,
+                      "md5":  "262E12E2899B806B31AC69B60144F3F4"
+                  },
+                  {
+                      "name":  "part051.txt",
+                      "bytes":  79962,
+                      "md5":  "911C00FA41A032816DB1C847DCEC5A93"
+                  },
+                  {
+                      "name":  "part052.txt",
+                      "bytes":  79980,
+                      "md5":  "8F80B1FC69FB27E715CC5DB619133B8D"
+                  },
+                  {
+                      "name":  "part053.txt",
+                      "bytes":  79957,
+                      "md5":  "1B974A053110CB25403BE154BAA0C899"
+                  },
+                  {
+                      "name":  "part054.txt",
+                      "bytes":  79980,
+                      "md5":  "3F973F0FA1FAA7A22067BC9FC607E82B"
+                  },
+                  {
+                      "name":  "part055.txt",
+                      "bytes":  79933,
+                      "md5":  "B5733E5C18CCF813724D470481ABC91E"
+                  },
+                  {
+                      "name":  "part056.txt",
+                      "bytes":  50323,
+                      "md5":  "1CE02F3C6C6F77E68C1C84CE38384213"
                   }
               ]
 }
