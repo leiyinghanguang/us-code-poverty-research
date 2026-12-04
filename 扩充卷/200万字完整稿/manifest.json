@@ -1,7 +1,7 @@
 {
-    "source":  "final368.txt",
-    "totalChars":  5246652,
-    "totalBytes":  9355913,
+    "source":  "final369.txt",
+    "totalChars":  5254380,
+    "totalBytes":  9371525,
     "partCount":  118,
     "parts":  [
                   {
@@ -586,13 +586,13 @@
                   },
                   {
                       "name":  "part117.txt",
-                      "bytes":  79997,
-                      "md5":  "58F26FFCC11F0ACBB58AA2BA7293AE9E"
+                      "bytes":  79985,
+                      "md5":  "F55FF5F26A76D2F31A5603C09FCEA473"
                   },
                   {
                       "name":  "part118.txt",
-                      "bytes":  4502,
-                      "md5":  "5D78080A75BFFAD732880AD44CCC7CC6"
+                      "bytes":  20126,
+                      "md5":  "130EA1BF5C53B1F8C2B9329A5E42C2FB"
                   }
               ]
 }
