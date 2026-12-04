@@ -1,7 +1,7 @@
 {
-    "source":  "final189.txt",
-    "totalChars":  3890235,
-    "totalBytes":  6636641,
+    "source":  "final190.txt",
+    "totalChars":  3897802,
+    "totalBytes":  6651702,
     "partCount":  84,
     "parts":  [
                   {
@@ -416,13 +416,13 @@
                   },
                   {
                       "name":  "part083.txt",
-                      "bytes":  79936,
-                      "md5":  "5057C1EBA73E83F4D3F150BE11BD6972"
+                      "bytes":  79992,
+                      "md5":  "BCAC7B558B668E5D80947F9B81172F15"
                   },
                   {
                       "name":  "part084.txt",
-                      "bytes":  4410,
-                      "md5":  "EB418EAA9C4E019EB8EE5CB3373C8556"
+                      "bytes":  19415,
+                      "md5":  "8482A5F47D7F3EA207CB03F03DBCF8F3"
                   }
               ]
 }
