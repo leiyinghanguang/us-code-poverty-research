@@ -1,7 +1,7 @@
 {
-    "source":  "final433.txt",
-    "totalChars":  5748133,
-    "totalBytes":  10367932,
+    "source":  "final434.txt",
+    "totalChars":  5755853,
+    "totalBytes":  10383516,
     "partCount":  130,
     "parts":  [
                   {
@@ -651,8 +651,8 @@
                   },
                   {
                       "name":  "part130.txt",
-                      "bytes":  56775,
-                      "md5":  "CDB1F8A41D59A57C25D8FA1AB5A304CF"
+                      "bytes":  72359,
+                      "md5":  "4C365A0A1825023E095AF95DCA036930"
                   }
               ]
 }
