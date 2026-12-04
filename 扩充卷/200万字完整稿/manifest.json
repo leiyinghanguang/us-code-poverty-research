@@ -1,7 +1,7 @@
 {
-    "source":  "final284.txt",
-    "totalChars":  4609273,
-    "totalBytes":  8074452,
+    "source":  "final285.txt",
+    "totalChars":  4616723,
+    "totalBytes":  8089432,
     "partCount":  102,
     "parts":  [
                   {
@@ -506,13 +506,13 @@
                   },
                   {
                       "name":  "part101.txt",
-                      "bytes":  79980,
-                      "md5":  "D5F935E7F732DA2239E24C39997094FB"
+                      "bytes":  79987,
+                      "md5":  "6303076DFBACCAF6576D31B48D5D9B79"
                   },
                   {
                       "name":  "part102.txt",
-                      "bytes":  2683,
-                      "md5":  "E0E87FC060D9C73B67D749593731AEAB"
+                      "bytes":  17656,
+                      "md5":  "2F778D53382A7B32CF7374E50E2D719D"
                   }
               ]
 }
