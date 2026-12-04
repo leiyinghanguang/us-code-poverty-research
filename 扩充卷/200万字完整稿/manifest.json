@@ -1,7 +1,7 @@
 {
-    "source":  "final128.txt",
-    "totalChars":  3432295,
-    "totalBytes":  5727202,
+    "source":  "final129.txt",
+    "totalChars":  3439668,
+    "totalBytes":  5741754,
     "partCount":  72,
     "parts":  [
                   {
@@ -361,8 +361,8 @@
                   },
                   {
                       "name":  "part072.txt",
-                      "bytes":  54625,
-                      "md5":  "533BAFD66112FA2E5B2890FD2AEB89F6"
+                      "bytes":  69177,
+                      "md5":  "B41AB243539748357A9DEA37FFEC88F4"
                   }
               ]
 }
