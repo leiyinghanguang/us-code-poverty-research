@@ -1,7 +1,7 @@
 {
-    "source":  "final139.txt",
-    "totalChars":  3513602,
-    "totalBytes":  5887886,
+    "source":  "final140.txt",
+    "totalChars":  3521041,
+    "totalBytes":  5902636,
     "partCount":  74,
     "parts":  [
                   {
@@ -371,8 +371,8 @@
                   },
                   {
                       "name":  "part074.txt",
-                      "bytes":  55377,
-                      "md5":  "109AC7A64ECD2530764F61955F75A688"
+                      "bytes":  70127,
+                      "md5":  "E49ADA394F10B253B35C8108070008A3"
                   }
               ]
 }
