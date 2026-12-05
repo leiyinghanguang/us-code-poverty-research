@@ -1,7 +1,7 @@
 {
-    "source":  "final535.txt",
-    "totalChars":  6580067,
-    "totalBytes":  12091174,
+    "source":  "final536.txt",
+    "totalChars":  6589122,
+    "totalBytes":  12110763,
     "partCount":  152,
     "parts":  [
                   {
@@ -761,8 +761,8 @@
                   },
                   {
                       "name":  "part152.txt",
-                      "bytes":  20535,
-                      "md5":  "C5E2B2F37CBD07895CD588AA88AA703C"
+                      "bytes":  40124,
+                      "md5":  "022C796A82B2E43542B50348AA16769A"
                   }
               ]
 }
