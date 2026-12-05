@@ -1,7 +1,7 @@
 {
-    "source":  "final641.txt",
-    "totalChars":  7564702,
-    "totalBytes":  14242023,
+    "source":  "final642.txt",
+    "totalChars":  7574347,
+    "totalBytes":  14263382,
     "partCount":  179,
     "parts":  [
                   {
@@ -896,8 +896,8 @@
                   },
                   {
                       "name":  "part179.txt",
-                      "bytes":  12124,
-                      "md5":  "61C7157781C8EC58CCD16CAE63AA40BB"
+                      "bytes":  33483,
+                      "md5":  "B81A555E50F657E6F246A7C2AB4F02B5"
                   }
               ]
 }
