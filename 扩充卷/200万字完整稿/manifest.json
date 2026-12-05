@@ -1,7 +1,7 @@
 {
-    "source":  "final595.txt",
-    "totalChars":  7128190,
-    "totalBytes":  13280983,
+    "source":  "final596.txt",
+    "totalChars":  7137385,
+    "totalBytes":  13300992,
     "partCount":  167,
     "parts":  [
                   {
@@ -836,8 +836,8 @@
                   },
                   {
                       "name":  "part167.txt",
-                      "bytes":  10697,
-                      "md5":  "5C0F98A42A24332BC0CE72FEBB81EDF8"
+                      "bytes":  30706,
+                      "md5":  "1EFCED2244E068DC4BD8BBAFC1267930"
                   }
               ]
 }
