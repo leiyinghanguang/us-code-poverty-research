@@ -1,8 +1,8 @@
 {
-    "source":  "final851.txt",
-    "totalChars":  9550417,
-    "totalBytes":  18610852,
-    "partCount":  233,
+    "source":  "final852.txt",
+    "totalChars":  9559530,
+    "totalBytes":  18630664,
+    "partCount":  234,
     "parts":  [
                   {
                       "name":  "part001.txt",
@@ -1166,8 +1166,13 @@
                   },
                   {
                       "name":  "part233.txt",
-                      "bytes":  64081,
-                      "md5":  "F397266FDF60530D1DFDDF75E426C1CC"
+                      "bytes":  79992,
+                      "md5":  "A621ECCD187A2C1BADE550B41D6D716F"
+                  },
+                  {
+                      "name":  "part234.txt",
+                      "bytes":  3901,
+                      "md5":  "E5AFD2247207461FD397E0F393DC0499"
                   }
               ]
 }
