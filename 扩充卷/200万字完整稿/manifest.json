@@ -1,7 +1,7 @@
 {
-    "source":  "final875.txt",
-    "totalChars":  9769011,
-    "totalBytes":  19085986,
+    "source":  "final876.txt",
+    "totalChars":  9778093,
+    "totalBytes":  19105705,
     "partCount":  239,
     "parts":  [
                   {
@@ -1196,8 +1196,8 @@
                   },
                   {
                       "name":  "part239.txt",
-                      "bytes":  59520,
-                      "md5":  "27583F865AB997A7986F35453C6744C9"
+                      "bytes":  79239,
+                      "md5":  "562C8495B9D456B7F867C6E1B19AA743"
                   }
               ]
 }
