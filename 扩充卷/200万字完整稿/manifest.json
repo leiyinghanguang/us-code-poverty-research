@@ -1,7 +1,7 @@
 {
-    "source":  "final495.txt",
-    "totalChars":  6232995,
-    "totalBytes":  11352918,
+    "source":  "final496.txt",
+    "totalChars":  6241395,
+    "totalBytes":  11370546,
     "partCount":  143,
     "parts":  [
                   {
@@ -711,13 +711,13 @@
                   },
                   {
                       "name":  "part142.txt",
-                      "bytes":  79992,
-                      "md5":  "935CAB0DFC54753CFA0C458FA2101EAA"
+                      "bytes":  79970,
+                      "md5":  "8F4B154552B2BD9C9CE1522211EAC70A"
                   },
                   {
                       "name":  "part143.txt",
-                      "bytes":  2101,
-                      "md5":  "6DFD7E5035C3E4908EB5563E9989B2B2"
+                      "bytes":  19751,
+                      "md5":  "6DE4A180B1938D7DD14D52B656FCE519"
                   }
               ]
 }
