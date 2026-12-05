@@ -1,7 +1,7 @@
 {
-    "source":  "final503.txt",
-    "totalChars":  6299745,
-    "totalBytes":  11492592,
+    "source":  "final504.txt",
+    "totalChars":  6308075,
+    "totalBytes":  11510010,
     "partCount":  144,
     "parts":  [
                   {
@@ -721,8 +721,8 @@
                   },
                   {
                       "name":  "part144.txt",
-                      "bytes":  61807,
-                      "md5":  "04C25105BED79CC15A06DB73E7F82635"
+                      "bytes":  79225,
+                      "md5":  "F629E96B8C5F7698E9AB07A049C07C9F"
                   }
               ]
 }
