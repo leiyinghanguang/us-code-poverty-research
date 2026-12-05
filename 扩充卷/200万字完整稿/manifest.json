@@ -1,7 +1,7 @@
 {
-    "source":  "final534.txt",
-    "totalChars":  6571091,
-    "totalBytes":  12071822,
+    "source":  "final535.txt",
+    "totalChars":  6580067,
+    "totalBytes":  12091174,
     "partCount":  152,
     "parts":  [
                   {
@@ -756,13 +756,13 @@
                   },
                   {
                       "name":  "part151.txt",
-                      "bytes":  79989,
-                      "md5":  "8B0B484A1B65E740E1799AB589B9A8BB"
+                      "bytes":  79970,
+                      "md5":  "CDF80D82C3212D06A7243D950DB92AAB"
                   },
                   {
                       "name":  "part152.txt",
-                      "bytes":  1164,
-                      "md5":  "B22AF21F7B33ADB10E7573A3A2EE9343"
+                      "bytes":  20535,
+                      "md5":  "C5E2B2F37CBD07895CD588AA88AA703C"
                   }
               ]
 }
