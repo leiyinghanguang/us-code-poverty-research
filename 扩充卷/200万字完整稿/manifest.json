@@ -1,7 +1,7 @@
 {
-    "source":  "final833.txt",
-    "totalChars":  9386382,
-    "totalBytes":  18254233,
+    "source":  "final834.txt",
+    "totalChars":  9395489,
+    "totalBytes":  18274027,
     "partCount":  229,
     "parts":  [
                   {
@@ -1146,8 +1146,8 @@
                   },
                   {
                       "name":  "part229.txt",
-                      "bytes":  27072,
-                      "md5":  "27941D241058F5F259B38CACE0465CB4"
+                      "bytes":  46866,
+                      "md5":  "BD434F60613D0BF9066A191800E10547"
                   }
               ]
 }
