@@ -1,7 +1,7 @@
 {
-    "source":  "final788.txt",
-    "totalChars":  8973095,
-    "totalBytes":  17353722,
+    "source":  "final789.txt",
+    "totalChars":  8982505,
+    "totalBytes":  17374380,
     "partCount":  218,
     "parts":  [
                   {
@@ -1091,8 +1091,8 @@
                   },
                   {
                       "name":  "part218.txt",
-                      "bytes":  6095,
-                      "md5":  "76640B9E80FA395CCE169667281EE448"
+                      "bytes":  26753,
+                      "md5":  "B60EA2EC3301573C653ADAD1BFD01C1E"
                   }
               ]
 }
