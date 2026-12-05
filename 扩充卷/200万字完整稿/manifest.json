@@ -1,8 +1,8 @@
 {
-    "source":  "final692.txt",
-    "totalChars":  8057319,
-    "totalBytes":  15333450,
-    "partCount":  192,
+    "source":  "final693.txt",
+    "totalChars":  8067077,
+    "totalBytes":  15355148,
+    "partCount":  193,
     "parts":  [
                   {
                       "name":  "part001.txt",
@@ -961,8 +961,13 @@
                   },
                   {
                       "name":  "part192.txt",
-                      "bytes":  64469,
-                      "md5":  "09E346BED24BBF6BEDCFE9A1720458D8"
+                      "bytes":  79844,
+                      "md5":  "F5AF6BABFECC0FAE759F7463E63F94AD"
+                  },
+                  {
+                      "name":  "part193.txt",
+                      "bytes":  6323,
+                      "md5":  "CC8979FB3004AFA412565382772EED16"
                   }
               ]
 }
