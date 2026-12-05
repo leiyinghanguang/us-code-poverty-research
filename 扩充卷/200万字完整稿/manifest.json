@@ -1,7 +1,7 @@
 {
-    "source":  "final526.txt",
-    "totalChars":  6499019,
-    "totalBytes":  11916214,
+    "source":  "final527.txt",
+    "totalChars":  6508068,
+    "totalBytes":  11935785,
     "partCount":  150,
     "parts":  [
                   {
@@ -751,8 +751,8 @@
                   },
                   {
                       "name":  "part150.txt",
-                      "bytes":  5545,
-                      "md5":  "500A779DC4AA95B73FD5DB037879490E"
+                      "bytes":  25116,
+                      "md5":  "2042EC9C2E91F8ACFA1FAADC506A7DD6"
                   }
               ]
 }
