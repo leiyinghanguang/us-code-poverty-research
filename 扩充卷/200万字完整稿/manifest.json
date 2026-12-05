@@ -1,8 +1,8 @@
 {
-    "source":  "final480.txt",
-    "totalChars":  6112814,
-    "totalBytes":  11105955,
-    "partCount":  139,
+    "source":  "final481.txt",
+    "totalChars":  6120658,
+    "totalBytes":  11121915,
+    "partCount":  140,
     "parts":  [
                   {
                       "name":  "part001.txt",
@@ -696,8 +696,13 @@
                   },
                   {
                       "name":  "part139.txt",
-                      "bytes":  75105,
-                      "md5":  "88AB5A4AB7EDE70384775617F901010E"
+                      "bytes":  79994,
+                      "md5":  "85466842AF0D53B0CF04FA249EDB39D5"
+                  },
+                  {
+                      "name":  "part140.txt",
+                      "bytes":  11071,
+                      "md5":  "DF871B43EABAD7CDC57D7C97FA59EC9C"
                   }
               ]
 }
