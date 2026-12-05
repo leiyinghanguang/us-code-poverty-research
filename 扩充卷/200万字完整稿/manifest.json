@@ -1,7 +1,7 @@
 {
-    "source":  "final587.txt",
-    "totalChars":  7054464,
-    "totalBytes":  13120413,
+    "source":  "final588.txt",
+    "totalChars":  7063713,
+    "totalBytes":  13140584,
     "partCount":  165,
     "parts":  [
                   {
@@ -826,8 +826,8 @@
                   },
                   {
                       "name":  "part165.txt",
-                      "bytes":  10079,
-                      "md5":  "6570938E940EB874F935619B56729382"
+                      "bytes":  30250,
+                      "md5":  "3C0DFA51C41B0306CFB554FBFEDD7A14"
                   }
               ]
 }
