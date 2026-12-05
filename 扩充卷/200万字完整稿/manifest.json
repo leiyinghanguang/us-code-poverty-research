@@ -1,7 +1,7 @@
 {
-    "source":  "final497.txt",
-    "totalChars":  6249729,
-    "totalBytes":  11387976,
+    "source":  "final498.txt",
+    "totalChars":  6258070,
+    "totalBytes":  11405427,
     "partCount":  143,
     "parts":  [
                   {
@@ -716,8 +716,8 @@
                   },
                   {
                       "name":  "part143.txt",
-                      "bytes":  37181,
-                      "md5":  "2644A96127EA645BE4A47CD69D01DCA7"
+                      "bytes":  54632,
+                      "md5":  "09D6816FFFFDC304E031D11CC2BB3449"
                   }
               ]
 }
