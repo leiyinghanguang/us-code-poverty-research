@@ -1,8 +1,8 @@
 {
-    "source":  "final928.txt",
-    "totalChars":  10253465,
-    "totalBytes":  20140605,
-    "partCount":  252,
+    "source":  "final929.txt",
+    "totalChars":  10262656,
+    "totalBytes":  20160655,
+    "partCount":  253,
     "parts":  [
                   {
                       "name":  "part001.txt",
@@ -1261,8 +1261,13 @@
                   },
                   {
                       "name":  "part252.txt",
-                      "bytes":  74437,
-                      "md5":  "21A031448C0DB505A471AAF9BC3C023C"
+                      "bytes":  79986,
+                      "md5":  "5157B2CB2DB4448D314F20D1995928E0"
+                  },
+                  {
+                      "name":  "part253.txt",
+                      "bytes":  14501,
+                      "md5":  "6F028E671DF2FB017B11250B93CDFC9C"
                   }
               ]
 }
