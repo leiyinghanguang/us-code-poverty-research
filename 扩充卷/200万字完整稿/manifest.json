@@ -1,7 +1,7 @@
 {
-    "source":  "final1002.txt",
-    "totalChars":  10935599,
-    "totalBytes":  21629833,
+    "source":  "final1003.txt",
+    "totalChars":  10944902,
+    "totalBytes":  21650215,
     "partCount":  271,
     "parts":  [
                   {
@@ -1356,8 +1356,8 @@
                   },
                   {
                       "name":  "part271.txt",
-                      "bytes":  44546,
-                      "md5":  "50EB65B01C02090266C0723683EA81E2"
+                      "bytes":  64928,
+                      "md5":  "FB1ABB7AB466805FB7B0C7A9B18917C2"
                   }
               ]
 }
