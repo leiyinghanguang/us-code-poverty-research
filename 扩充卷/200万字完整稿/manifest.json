@@ -1,7 +1,7 @@
 {
-    "source":  "final981.txt",
-    "totalChars":  10740714,
-    "totalBytes":  21203278,
+    "source":  "final982.txt",
+    "totalChars":  10750015,
+    "totalBytes":  21223643,
     "partCount":  266,
     "parts":  [
                   {
@@ -1331,8 +1331,8 @@
                   },
                   {
                       "name":  "part266.txt",
-                      "bytes":  17619,
-                      "md5":  "E4EA6831DCA21633334FEB1ADE5810D0"
+                      "bytes":  37984,
+                      "md5":  "B1B68ADA8AFB1433C70312B4F79A64E3"
                   }
               ]
 }
