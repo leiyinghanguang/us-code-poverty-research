@@ -1,8 +1,8 @@
 {
-    "source":  "final908.txt",
-    "totalChars":  10070486,
-    "totalBytes":  19742128,
-    "partCount":  247,
+    "source":  "final909.txt",
+    "totalChars":  10079643,
+    "totalBytes":  19762076,
+    "partCount":  248,
     "parts":  [
                   {
                       "name":  "part001.txt",
@@ -1236,8 +1236,13 @@
                   },
                   {
                       "name":  "part247.txt",
-                      "bytes":  75818,
-                      "md5":  "73EDF0D7FDEBA694EBA0751B20096C5D"
+                      "bytes":  79955,
+                      "md5":  "0D37C94FA5BB19A8BF8B677B4125A5CC"
+                  },
+                  {
+                      "name":  "part248.txt",
+                      "bytes":  15811,
+                      "md5":  "3888D89FAD922C743C62F5C33D6FE90A"
                   }
               ]
 }
