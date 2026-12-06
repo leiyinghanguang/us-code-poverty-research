@@ -1,7 +1,7 @@
 {
-    "source":  "final996.txt",
-    "totalChars":  10879811,
-    "totalBytes":  21507631,
+    "source":  "final997.txt",
+    "totalChars":  10889034,
+    "totalBytes":  21527773,
     "partCount":  270,
     "parts":  [
                   {
@@ -1346,13 +1346,13 @@
                   },
                   {
                       "name":  "part269.txt",
-                      "bytes":  79945,
-                      "md5":  "2C85020BADE00FE88112715D8F351F39"
+                      "bytes":  79941,
+                      "md5":  "4CB443B6EB2F2698A179DB049D9268B9"
                   },
                   {
                       "name":  "part270.txt",
-                      "bytes":  2219,
-                      "md5":  "1AAAC620A1D97370B42DBF51D26E6623"
+                      "bytes":  22365,
+                      "md5":  "C45E9FA104F24F0D068F6A9522720B61"
                   }
               ]
 }
