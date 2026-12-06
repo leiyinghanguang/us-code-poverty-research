@@ -1,7 +1,7 @@
 {
-    "source":  "final997.txt",
-    "totalChars":  10889034,
-    "totalBytes":  21527773,
+    "source":  "final998.txt",
+    "totalChars":  10898329,
+    "totalBytes":  21548131,
     "partCount":  270,
     "parts":  [
                   {
@@ -1351,8 +1351,8 @@
                   },
                   {
                       "name":  "part270.txt",
-                      "bytes":  22365,
-                      "md5":  "C45E9FA104F24F0D068F6A9522720B61"
+                      "bytes":  42723,
+                      "md5":  "C98651CF3529EDCE1A1FDCEEB72ADB2D"
                   }
               ]
 }
