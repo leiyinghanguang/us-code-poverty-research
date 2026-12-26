@@ -20,9 +20,11 @@
 |---|---|
 | `ch01-翻译.md` | CHAPTER 1 — ELECTION OF SENATORS AND REPRESENTATIVES（第 1 章 — 參議員與眾議員之選舉），§1–§9（§2、§§3、§4 已刪除） |
 | `ch02-翻译.md` | CHAPTER 2 — ORGANIZATION OF CONGRESS（第 2 章 — 國會之組織），§21–§30b（§25b 已廢止、§§29b、29c 遺漏、§29d 已移轉） |
+| `ch03-翻译.md` | CHAPTER 3 — COMPENSATION AND ALLOWANCES OF MEMBERS（第 3 章 — 國會議員之薪酬與津貼），§31–§59h（本章無正文條文，全為移轉、廢止或遺漏標記） |
 
 ## 進度
 
 - [x] 第 1 章（§1–§9）：已翻譯並上傳。
 - [x] 第 2 章（§21–§30b）：已翻譯並上傳。
-- [ ] 第 3 章（§31 起）：待翻譯。
+- [x] 第 3 章（§31–§59h）：已翻譯並上傳（無正文條文）。
+
