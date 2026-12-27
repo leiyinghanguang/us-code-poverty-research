@@ -121,6 +121,7 @@
 | [`ch88-翻译.md`](ch88-翻译.md) | CHAPTER 88 — RESEARCH（第 88 章 — 研究），§5801–§5943（35 個正文條目，18 個狀態條目） |
 | [`ch89-翻译.md`](ch89-翻译.md) | CHAPTER 89 — PECAN PROMOTION AND RESEARCH（第 89 章 — 美洲山核桃推廣及研究），§6001–§6013 |
 | [`ch90-翻译.md`](ch90-翻译.md) | CHAPTER 90 — MUSHROOM PROMOTION, RESEARCH, AND CONSUMER INFORMATION（第 90 章 — 蘑菇推廣、研究及消費者資訊），§6101–§6112 |
+| [`ch91-翻译.md`](ch91-翻译.md) | CHAPTER 91 — LIME PROMOTION, RESEARCH, AND CONSUMER INFORMATION（第 91 章 — 萊姆推廣、研究及消費者資訊），§6201–§6212 |
 
 ## 進度
 
@@ -227,4 +228,5 @@
 - [x] 第 88 章（§5801–§5943）：已翻譯並上傳。
 - [x] 第 89 章（§6001–§6013）：已翻譯並上傳。
 - [x] 第 90 章（§6101–§6112）：已翻譯並上傳。
-- [ ] 第 91 章（自 §6201 起）：待翻譯。
+- [x] 第 91 章（§6201–§6212）：已翻譯並上傳。
+- [ ] 第 92 章（自 §6301 起）：待翻譯。
