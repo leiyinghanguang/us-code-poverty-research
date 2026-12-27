@@ -80,6 +80,7 @@
 | [`ch48-翻译.md`](ch48-翻译.md) | CHAPTER 48 — HUMANE METHODS OF LIVESTOCK SLAUGHTER（第 48 章 — 牲畜之人道屠宰方法），§1901–§1907（5 個正文條目，2 個狀態條目） |
 | [`ch49-翻译.md`](ch49-翻译.md) | CHAPTER 49 — CONSULTATION ON AGRICULTURAL PROGRAMS（第 49 章 — 農業計畫之諮詢），§1911–§1913 |
 | [`ch50-翻译.md`](ch50-翻译.md) | CHAPTER 50 — AGRICULTURAL CREDIT（第 50 章 — 農業信貸），§1921–§2009ee–3（164 個正文條目，21 個狀態條目） |
+| [`ch51-翻译.md`](ch51-翻译.md) | CHAPTER 51 — SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM（第 51 章 — 補充營養援助計畫），§2011–§2036d（32 個正文條目，2 個狀態條目） |
 
 ## 進度
 
@@ -145,4 +146,4 @@
 - [x] 第 48 章（§1901–§1907）：已翻譯並上傳。
 - [x] 第 49 章（§1911–§1913）：已翻譯並上傳。
 - [x] 第 50 章（§1921–§2009ee–3）：已翻譯並上傳。
-- [ ] 第 51 章（自 §2011 起）：待翻譯。
+- [ ] 第 51 章（§2011–§2036d）：已上傳 §2011–§2013，下一批自 §2014 起。
