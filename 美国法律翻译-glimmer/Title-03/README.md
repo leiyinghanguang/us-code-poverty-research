@@ -22,6 +22,7 @@
 | [`ch02-翻译.md`](ch02-翻译.md) | CHAPTER 2 — OFFICE AND COMPENSATION OF PRESIDENT（第 2 章 — 總統之辦公機構及薪酬），§101–§115 |
 | [`ch03-翻译.md`](ch03-翻译.md) | CHAPTER 3 — REPEALED（第 3 章 — 廢止），§201–§209（無正文條文） |
 | [`ch04-翻译.md`](ch04-翻译.md) | CHAPTER 4 — DELEGATION OF FUNCTIONS（第 4 章 — 職能之委授），§301–§303 |
+| [`ch05-翻译.md`](ch05-翻译.md) | CHAPTER 5 — EXTENSION OF CERTAIN RIGHTS AND PROTECTIONS TO PRESIDENTIAL OFFICES（第 5 章 — 將若干權利與保障擴及總統所屬單位），§401–§471 |
 
 ## 進度
 
@@ -29,4 +30,4 @@
 - [x] 第 2 章（§101–§115）：已翻譯並上傳。
 - [x] 第 3 章（§201–§209）：已翻譯並上傳（無正文條文）。
 - [x] 第 4 章（§301–§303）：已翻譯並上傳。
-- [ ] 第 5 章（自 §401 起）：待翻譯。
+- [x] 第 5 章（§401–§471）：已翻譯並上傳。
