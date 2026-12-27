@@ -82,6 +82,10 @@
 | **H 分編　犯罪紀錄資訊之取得** | |
 | [`ch91-翻译.md`](ch91-翻译.md) | CHAPTER 91 — ACCESS TO CRIMINAL HISTORY RECORDS FOR NATIONAL SECURITY AND OTHER PURPOSES（第 91 章 — 為國家安全及其他目的取得犯罪歷史紀錄），§9101 |
 | [`ch92-翻译.md`](ch92-翻译.md) | CHAPTER 92 — PROHIBITION ON CRIMINAL HISTORY INQUIRIES PRIOR TO CONDITIONAL OFFER（第 92 章 — 禁止在提出附條件錄用要約前查詢犯罪歷史），§9201–§9206 |
+| **I 分編　雜項** | |
+| [`ch95-翻译.md`](ch95-翻译.md) | CHAPTER 95 — PERSONNEL FLEXIBILITIES RELATING TO THE INTERNAL REVENUE SERVICE（第 95 章 — 國內稅收署人事彈性措施），§9501–§9510 |
+| [`ch96-翻译.md`](ch96-翻译.md) | CHAPTER 96 — PERSONNEL FLEXIBILITIES RELATING TO LAND MANAGEMENT AGENCIES（第 96 章 — 土地管理機關人事彈性措施），§9601–§9602 |
+| [`ch97-翻译.md`](ch97-翻译.md) | CHAPTER 97 — DEPARTMENT OF HOMELAND SECURITY（第 97 章 — 國土安全部），§9701 |
 
 ## 進度
 
@@ -138,4 +142,7 @@
 - [x] 第 90 章（§9001–§9009）：已翻譯並上傳。
 - [x] 第 91 章（§9101）：已翻譯並上傳。
 - [x] 第 92 章（§9201–§9206）：已翻譯並上傳。
-- [ ] 第 95 章（自 §9501 起）：待翻譯。
+- [x] 第 95 章（§9501–§9510）：已翻譯並上傳。
+- [x] 第 96 章（§9601–§9602）：已翻譯並上傳。
+- [x] 第 97 章（§9701）：已翻譯並上傳。
+- [ ] 第 98 章（自 §9801 起）：待翻譯。
