@@ -95,6 +95,7 @@
 | [`ch62-翻译.md`](ch62-翻译.md) | CHAPTER 62 — BEEF RESEARCH AND INFORMATION（第 62 章 — 牛肉研究及資訊），§2901–§2918（11 個正文條目，1 個狀態條目） |
 | [`ch63-翻译.md`](ch63-翻译.md) | CHAPTER 63 — FARMER–TO–CONSUMER DIRECT MARKETING（第 63 章 — 農民直接向消費者行銷），§3001–§3007（5 個正文條目，1 個狀態條目） |
 | [`ch64-翻译.md`](ch64-翻译.md) | CHAPTER 64 — AGRICULTURAL RESEARCH, EXTENSION, AND TEACHING（第 64 章 — 農業研究、推廣及教學），§3101–§3371（105 個正文條目，19 個狀態條目） |
+| [`ch65-翻译.md`](ch65-翻译.md) | CHAPTER 65 — WHEAT AND WHEAT FOODS RESEARCH AND NUTRITION EDUCATION（第 65 章 — 小麥及小麥食品研究與營養教育），§3401–§3417 |
 
 ## 進度
 
@@ -175,4 +176,5 @@
 - [x] 第 62 章（§2901–§2918）：已翻譯並上傳。
 - [x] 第 63 章（§3001–§3007）：已翻譯並上傳。
 - [x] 第 64 章（§3101–§3371）：已翻譯並上傳。
-- [ ] 第 65 章（自 §3401 起）：待翻譯。
+- [x] 第 65 章（§3401–§3417）：已翻譯並上傳。
+- [ ] 第 66 章（自 §3501 起）：待翻譯。
