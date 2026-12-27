@@ -69,6 +69,8 @@
 | [`ch51-翻译.md`](ch51-翻译.md) | CHAPTER 51 — HOUSE OF REPRESENTATIVES LEADERSHIP（第 51 章 — 眾議院領導層），§5101–§5162（18 個正文條目，2 個狀態條目） |
 | [`ch53-翻译.md`](ch53-翻译.md) | CHAPTER 53 — HOUSE OF REPRESENTATIVES MEMBERS（第 53 章 — 眾議院議員），§5301–§5352 |
 | [`ch55-翻译.md`](ch55-翻译.md) | CHAPTER 55 — HOUSE OF REPRESENTATIVES OFFICERS AND ADMINISTRATION（第 55 章 — 眾議院職員與行政事務），§5501–§5624 |
+| [`ch61-翻译.md`](ch61-翻译.md) | CHAPTER 61 — SENATE LEADERSHIP（第 61 章 — 參議院領導層），§6101–§6161 |
+| [`ch63-翻译.md`](ch63-翻译.md) | CHAPTER 63 — SENATE MEMBERS（第 63 章 — 參議員），§6301–§6320 |
 
 ## 進度
 
@@ -123,4 +125,6 @@
 - [x] 第 51 章（§5101–§5162）：已翻譯並上傳。
 - [x] 第 53 章（§5301–§5352）：已翻譯並上傳。
 - [x] 第 55 章（§5501–§5624）：已翻譯並上傳。
-- [ ] 第 61 章（自 §6101 起）：待翻譯。
+- [x] 第 61 章（§6101–§6161）：已翻譯並上傳。
+- [x] 第 63 章（§6301–§6320）：已翻譯並上傳。
+- [ ] 第 65 章（自 §6501 起）：待翻譯。
