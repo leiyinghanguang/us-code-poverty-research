@@ -59,6 +59,10 @@
 | [`ch29-翻译.md`](ch29-翻译.md) | CHAPTER 29 — POTATO ACT OF 1935（第 29 章 — 《1935 年馬鈴薯法》），§801–§833（無正文條文） |
 | [`ch30-翻译.md`](ch30-翻译.md) | CHAPTER 30 — ANTI-HOG-CHOLERA SERUM AND HOG-CHOLERA VIRUS（第 30 章 — 抗豬瘟血清及豬瘟病毒），§851–§855 |
 | [`ch31-翻译.md`](ch31-翻译.md) | CHAPTER 31 — RURAL ELECTRIFICATION AND TELEPHONE SERVICE（第 31 章 — 農村電氣化及電話服務），§901–§950cc–2（68 個正文條目，7 個狀態條目） |
+| [`ch31A-翻译.md`](ch31A-翻译.md) | CHAPTER 31A — TELEMEDICINE AND DISTANCE LEARNING SERVICES IN RURAL AREAS（第 31A 章 — 農村地區遠距醫療及遠距教學服務），§950aaa–§950aaa–5 |
+| [`ch32-翻译.md`](ch32-翻译.md) | CHAPTER 32 — PEANUT STATISTICS（第 32 章 — 花生統計），§951–§958（6 個正文條目，2 個狀態條目） |
+| [`ch33-翻译.md`](ch33-翻译.md) | CHAPTER 33 — FARM TENANCY（第 33 章 — 農地租佃），§1000–§1040（20 個正文條目，10 個狀態條目） |
+| [`ch34-翻译.md`](ch34-翻译.md) | CHAPTER 34 — SUGAR PRODUCTION AND CONTROL（第 34 章 — 糖之生產及管制），§1100–§1183（無正文條文） |
 
 ## 進度
 
@@ -103,4 +107,8 @@
 - [x] 第 29 章（§801–§833）：已翻譯並上傳（無正文條文）。
 - [x] 第 30 章（§851–§855）：已翻譯並上傳。
 - [x] 第 31 章（§901–§950cc–2）：已翻譯並上傳。
-- [ ] 第 31A 章（自 §950aaa 起）：待翻譯。
+- [x] 第 31A 章（§950aaa–§950aaa–5）：已翻譯並上傳。
+- [x] 第 32 章（§951–§958）：已翻譯並上傳。
+- [x] 第 33 章（§1000–§1040）：已翻譯並上傳。
+- [x] 第 34 章（§1100–§1183）：已翻譯並上傳（無正文條文）。
+- [ ] 第 35 章（自 §1281 起）：待翻譯。
