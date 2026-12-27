@@ -103,6 +103,9 @@
 | [`ch70-翻译.md`](ch70-翻译.md) | CHAPTER 70 — ANIMAL CANCER RESEARCH（第 70 章 — 動物癌症研究），§3901–§3904 |
 | [`ch71-翻译.md`](ch71-翻译.md) | CHAPTER 71 — AGRICULTURAL TRADE SUSPENSION ADJUSTMENT（第 71 章 — 農業貿易中止之調整），§4001–§4005 |
 | [`ch72-翻译.md`](ch72-翻译.md) | CHAPTER 72 — NATIONAL AGRICULTURAL COST OF PRODUCTION STANDARDS REVIEW BOARD（第 72 章 — 全國農業生產成本標準審查委員會），§4101–§4110（無正文條文） |
+| [`ch73-翻译.md`](ch73-翻译.md) | CHAPTER 73 — FARMLAND PROTECTION POLICY（第 73 章 — 農地保護政策），§4201–§4209 |
+| [`ch74-翻译.md`](ch74-翻译.md) | CHAPTER 74 — FLORAL RESEARCH AND CONSUMER INFORMATION（第 74 章 — 花卉研究及消費者資訊），§4301–§4319 |
+| [`ch75-翻译.md`](ch75-翻译.md) | CHAPTER 75 — INTERNATIONAL CARRIAGE OF PERISHABLE FOODSTUFFS（第 75 章 — 易腐食品之國際運輸），§4401–§4406 |
 
 ## 進度
 
@@ -191,4 +194,7 @@
 - [x] 第 70 章（§3901–§3904）：已翻譯並上傳。
 - [x] 第 71 章（§4001–§4005）：已翻譯並上傳。
 - [x] 第 72 章（§4101–§4110）：已翻譯並上傳（無正文條文）。
-- [ ] 第 73 章（自 §4201 起）：待翻譯。
+- [x] 第 73 章（§4201–§4209）：已翻譯並上傳。
+- [x] 第 74 章（§4301–§4319）：已翻譯並上傳。
+- [x] 第 75 章（§4401–§4406）：已翻譯並上傳。
+- [ ] 第 76 章（自 §4501 起）：待翻譯。
