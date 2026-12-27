@@ -4,7 +4,7 @@
 
 本卷依倉庫所存 Public Law 119-149 發布版翻譯。保留條號、項號及法源引文。編輯注及法典附註不逐字翻譯。中文譯文僅供學習與檢索參考，不具法律效力，請以英文原文為準。
 
-已上傳 1055 個條目（正文 947 個，狀態 108 個）。本卷目錄隨翻譯進度增列。相同條號及合併列示之狀態條目，均依英文底本逐項計算。
+已上傳 1082 個條目（正文 973 個，狀態 109 個）。本卷目錄隨翻譯進度增列。相同條號及合併列示之狀態條目，均依英文底本逐項計算。
 
 ## 章目錄與翻譯進度
 
@@ -61,3 +61,4 @@
 | [第 58 章　被除役或近期除役成員之福利與服務](ch58-翻译.md) | BENEFITS AND SERVICES FOR MEMBERS BEING SEPARATED OR RECENTLY SEPARATED | §1141–§1155 | 已上傳 16 個條目（正文 15 個，狀態 1 個） |
 | [第 59 章　退役](ch59-翻译.md) | SEPARATION | §1161–§1178 | 已上傳 19 個條目（正文 18 個，狀態 1 個） |
 | [第 60 章　因職務表現不佳或因其他特定原因而解聘現役軍官](ch60-翻译.md) | SEPARATION OF REGULAR OFFICERS FOR SUBSTANDARD PERFORMANCE OF DUTY OR FOR CERTAIN OTHER REASONS | §1181–§1187 | 已上傳 7 個條目（正文 6 個，狀態 1 個） |
+| [第 61 章　因身體殘障而退役或除役](ch61-翻译.md) | RETIREMENT OR SEPARATION FOR PHYSICAL DISABILITY | §1201–§1222 | 已上傳 27 個條目（正文 26 個，狀態 1 個） |
