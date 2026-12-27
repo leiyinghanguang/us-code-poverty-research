@@ -53,6 +53,11 @@
 | [`ch25-翻译.md`](ch25-翻译.md) | CHAPTER 25 — EXPORT STANDARDS FOR APPLES（第 25 章 — 蘋果出口標準），§581–§590a |
 | [`ch25A-翻译.md`](ch25A-翻译.md) | CHAPTER 25A — EXPORT STANDARDS FOR GRAPES AND PLUMS（第 25A 章 — 葡萄及李子出口標準），§591–§599 |
 | [`ch26-翻译.md`](ch26-翻译.md) | CHAPTER 26 — AGRICULTURAL ADJUSTMENT（第 26 章 — 農業調整），§601–§659（35 個正文條目，13 個狀態條目） |
+| [`ch26A-翻译.md`](ch26A-翻译.md) | CHAPTER 26A — AGRICULTURAL MARKETING AGREEMENTS（第 26A 章 — 農產品行銷協議），§671–§674 |
+| [`ch27-翻译.md`](ch27-翻译.md) | CHAPTER 27 — COTTON MARKETING（第 27 章 — 棉花行銷），§701–§726（無正文條文） |
+| [`ch28-翻译.md`](ch28-翻译.md) | CHAPTER 28 — TOBACCO INDUSTRY（第 28 章 — 菸草業），§751–§766（無正文條文） |
+| [`ch29-翻译.md`](ch29-翻译.md) | CHAPTER 29 — POTATO ACT OF 1935（第 29 章 — 《1935 年馬鈴薯法》），§801–§833（無正文條文） |
+| [`ch30-翻译.md`](ch30-翻译.md) | CHAPTER 30 — ANTI-HOG-CHOLERA SERUM AND HOG-CHOLERA VIRUS（第 30 章 — 抗豬瘟血清及豬瘟病毒），§851–§855 |
 
 ## 進度
 
@@ -91,4 +96,9 @@
 - [x] 第 25 章（§581–§590a）：已翻譯並上傳。
 - [x] 第 25A 章（§591–§599）：已翻譯並上傳。
 - [x] 第 26 章（§601–§659）：已翻譯並上傳。
-- [ ] 第 26A 章（自 §671 起）：待翻譯。
+- [x] 第 26A 章（§671–§674）：已翻譯並上傳。
+- [x] 第 27 章（§701–§726）：已翻譯並上傳（無正文條文）。
+- [x] 第 28 章（§751–§766）：已翻譯並上傳（無正文條文）。
+- [x] 第 29 章（§801–§833）：已翻譯並上傳（無正文條文）。
+- [x] 第 30 章（§851–§855）：已翻譯並上傳。
+- [ ] 第 31 章（自 §901 起）：待翻譯。
