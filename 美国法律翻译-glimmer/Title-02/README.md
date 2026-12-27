@@ -49,6 +49,10 @@
 | [`ch20-翻译.md`](ch20-翻译.md) | CHAPTER 20 — EMERGENCY POWERS TO ELIMINATE BUDGET DEFICITS（第 20 章 — 消除預算赤字之緊急權力），§900–§922（14 個正文條目，3 個狀態條目） |
 | [`ch20A-翻译.md`](ch20A-翻译.md) | CHAPTER 20A — STATUTORY PAY-AS-YOU-GO（第 20A 章 — 法定現收現付制度），§931–§939 |
 | [`ch21-翻译.md`](ch21-翻译.md) | CHAPTER 21 — CIVIC ACHIEVEMENT AWARD PROGRAM IN HONOR OF OFFICE OF SPEAKER OF HOUSE OF REPRESENTATIVES（第 21 章 — 紀念眾議院議長職位之公民成就獎計畫），§1001–§1004（無正文條文） |
+| [`ch22-翻译.md`](ch22-翻译.md) | CHAPTER 22 — JOHN C. STENNIS CENTER FOR PUBLIC SERVICE TRAINING AND DEVELOPMENT（第 22 章 — 約翰・C・斯坦尼斯公共服務培訓與發展中心），§1101–§1110 |
+| [`ch22A-翻译.md`](ch22A-翻译.md) | CHAPTER 22A — CONGRESSIONAL OFFICE FOR INTERNATIONAL LEADERSHIP（第 22A 章 — 國會國際領導力辦公室），§1151 |
+| [`ch22B-翻译.md`](ch22B-翻译.md) | CHAPTER 22B — HUNGER FELLOWSHIP PROGRAM（第 22B 章 — 反飢餓研修計畫），§1161 |
+| [`ch23-翻译.md`](ch23-翻译.md) | CHAPTER 23 — GOVERNMENT EMPLOYEE RIGHTS（第 23 章 — 政府雇員權利），§1201–§1224（無正文條文） |
 
 ## 進度
 
@@ -83,4 +87,8 @@
 - [x] 第 20 章（§900–§922）：已翻譯並上傳。
 - [x] 第 20A 章（§931–§939）：已翻譯並上傳。
 - [x] 第 21 章（§1001–§1004）：已翻譯並上傳（無正文條文）。
-- [ ] 第 22 章（自 §1101 起）：待翻譯。
+- [x] 第 22 章（§1101–§1110）：已翻譯並上傳。
+- [x] 第 22A 章（§1151）：已翻譯並上傳。
+- [x] 第 22B 章（§1161）：已翻譯並上傳。
+- [x] 第 23 章（§1201–§1224）：已翻譯並上傳（無正文條文）。
+- [ ] 第 24 章（自 §1301 起）：待翻譯。
