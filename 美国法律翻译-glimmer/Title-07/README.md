@@ -117,6 +117,7 @@
 | [`ch84-翻译.md`](ch84-翻译.md) | CHAPTER 84 — NATIONAL NUTRITION MONITORING AND RELATED RESEARCH（第 84 章 — 全國營養監測及相關研究），§5301–§5342 |
 | [`ch85-翻译.md`](ch85-翻译.md) | CHAPTER 85 — ADMINISTRATION OF ENVIRONMENTAL PROGRAMS（第 85 章 — 環境計畫之管理），§5401–§5405 |
 | [`ch86-翻译.md`](ch86-翻译.md) | CHAPTER 86 — WATER QUALITY RESEARCH, EDUCATION, AND COORDINATION（第 86 章 — 水質研究、教育及協調），§5501–§5506（1 個正文條目，1 個狀態條目） |
+| [`ch87-翻译.md`](ch87-翻译.md) | CHAPTER 87 — EXPORT PROMOTION（第 87 章 — 出口促進），§5601–§5723（35 個正文條目，7 個狀態條目） |
 
 ## 進度
 
@@ -219,4 +220,5 @@
 - [x] 第 84 章（§5301–§5342）：已翻譯並上傳。
 - [x] 第 85 章（§5401–§5405）：已翻譯並上傳。
 - [x] 第 86 章（§5501–§5506）：已翻譯並上傳。
-- [ ] 第 87 章（自 §5601 起）：待翻譯。
+- [x] 第 87 章（§5601–§5723）：已翻譯並上傳。
+- [ ] 第 88 章（自 §5801 起）：待翻譯。
