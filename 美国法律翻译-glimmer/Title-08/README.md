@@ -25,4 +25,4 @@
 | [第 13 章　移民歸化局](ch13-翻译.md) | IMMIGRATION AND NATURALIZATION SERVICE | §1551–§1574 | 已上傳 11 個條目（正文 10 個，狀態 1 個） |
 | [第 14 章　對外國人享有福利及公共給付之限制](ch14-翻译.md) | RESTRICTING WELFARE AND PUBLIC BENEFITS FOR ALIENS | §1601–§1646 | 已上傳 19 個條目（正文 19 個，狀態 0 個） |
 | [第 15 章　加強邊境安全及簽證入境改革](ch15-翻译.md) | ENHANCED BORDER SECURITY AND VISA ENTRY REFORM | §1701–§1778 | 已上傳 33 個條目（正文 33 個，狀態 0 個） |
-| [第 16 章　移民規費](ch16-翻译.md) | IMMIGRATION FEES | §1801–§1815 | 已至 §1811（11／15），下一條 §1812 |
+| [第 16 章　移民規費](ch16-翻译.md) | IMMIGRATION FEES | §1801–§1815 | 已上傳 15 個條目（正文 15 個，狀態 0 個） |
