@@ -54,6 +54,8 @@
 | [`ch22B-翻译.md`](ch22B-翻译.md) | CHAPTER 22B — HUNGER FELLOWSHIP PROGRAM（第 22B 章 — 反飢餓研修計畫），§1161 |
 | [`ch23-翻译.md`](ch23-翻译.md) | CHAPTER 23 — GOVERNMENT EMPLOYEE RIGHTS（第 23 章 — 政府雇員權利），§1201–§1224（無正文條文） |
 | [`ch24-翻译.md`](ch24-翻译.md) | CHAPTER 24 — CONGRESSIONAL ACCOUNTABILITY（第 24 章 — 國會問責），§1301–§1438（51 個正文條目，2 個狀態條目） |
+| [`ch25-翻译.md`](ch25-翻译.md) | CHAPTER 25 — UNFUNDED MANDATES REFORM（第 25 章 — 未提供經費之強制性規定改革），§1501–§1571 |
+| [`ch26-翻译.md`](ch26-翻译.md) | CHAPTER 26 — DISCLOSURE OF LOBBYING ACTIVITIES（第 26 章 — 遊說資訊揭露），§1601–§1614 |
 
 ## 進度
 
@@ -93,4 +95,6 @@
 - [x] 第 22B 章（§1161）：已翻譯並上傳。
 - [x] 第 23 章（§1201–§1224）：已翻譯並上傳（無正文條文）。
 - [x] 第 24 章（§1301–§1438）：已翻譯並上傳。
-- [ ] 第 25 章（自 §1501 起）：待翻譯。
+- [x] 第 25 章（§1501–§1571）：已翻譯並上傳。
+- [x] 第 26 章（§1601–§1614）：已翻譯並上傳。
+- [ ] 第 27 章（自 §1701 起）：待翻譯。
