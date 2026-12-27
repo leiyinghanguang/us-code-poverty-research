@@ -9,7 +9,7 @@
 
 ## 翻譯範圍與原則
 
-- 本章翻譯只包含各條的**正文條文**，保留條號、項號與引用出處（Pub. L. / Stat. 引用保留原文形式）。
+- 本卷翻譯只包含各條的**正文條文**，保留條號、項號與引用出處（Pub. L. / Stat. 引用保留原文形式）。
 - `Editorial Notes`（編輯注）、`Statutory Notes and Related Subsidiaries`（法典附註與相關附屬條款）為編輯性／歷史性註釋，**不逐字翻譯**，僅在章首標明。
 - 專有名詞第一次出現時保留英文原文括註。
 - 翻譯日期與進度見 `../README.md` 的進度表。
@@ -18,10 +18,10 @@
 
 | 檔案 | 對應原文 |
 |---|---|
-| `ch01-翻译.md` | CHAPTER 1 — ELECTION OF SENATORS AND REPRESENTATIVES（第 1 章 — 參議員與眾議員之選舉），§1–§9（§2、§§3、§4 已刪除） |
-| `ch02-翻译.md` | CHAPTER 2 — ORGANIZATION OF CONGRESS（第 2 章 — 國會之組織），§21–§30b（§25b 已廢止、§§29b、29c 遺漏、§29d 已移轉） |
-| `ch03-翻译.md` | CHAPTER 3 — COMPENSATION AND ALLOWANCES OF MEMBERS（第 3 章 — 國會議員之薪酬與津貼），§31–§59h（本章無正文條文，全為移轉、廢止或遺漏標記） |
-| `ch04-翻译.md` | CHAPTER 4 — OFFICERS AND EMPLOYEES OF SENATE AND HOUSE OF REPRESENTATIVES（第 4 章 — 參眾兩院之職員與雇員），§60–§130l（本章無正文條文，全為移轉、廢止或遺漏標記） |
+| [`ch01-翻译.md`](ch01-翻译.md) | CHAPTER 1 — ELECTION OF SENATORS AND REPRESENTATIVES（第 1 章 — 參議員與眾議員之選舉），§1–§9（§2、§§3、§4 已刪除） |
+| [`ch02-翻译.md`](ch02-翻译.md) | CHAPTER 2 — ORGANIZATION OF CONGRESS（第 2 章 — 國會之組織），§21–§30b（§25b 已廢止、§§29b、29c 遺漏、§29d 已移轉） |
+| [`ch03-翻译.md`](ch03-翻译.md) | CHAPTER 3 — COMPENSATION AND ALLOWANCES OF MEMBERS（第 3 章 — 國會議員之薪酬與津貼），§31–§59h（本章無正文條文，全為移轉、廢止或遺漏標記） |
+| [`ch04-翻译.md`](ch04-翻译.md) | CHAPTER 4 — OFFICERS AND EMPLOYEES OF SENATE AND HOUSE OF REPRESENTATIVES（第 4 章 — 參眾兩院之職員與雇員），§60–§130l（本章無正文條文，全為移轉、廢止或遺漏標記） |
 | [`ch05-翻译.md`](ch05-翻译.md) | CHAPTER 5 — LIBRARY OF CONGRESS（第 5 章 — 國會圖書館），§131–§186（全章，108 個正文條目，12 個廢止或遺漏條目） |
 | [`ch06-翻译.md`](ch06-翻译.md) | CHAPTER 6 — CONGRESSIONAL AND COMMITTEE PROCEDURE; INVESTIGATIONS（第 6 章 — 國會與委員會程序及調查），§190–§199（17 個正文條目，8 個狀態條目） |
 | [`ch07-翻译.md`](ch07-翻译.md) | CHAPTER 7 — CONTESTED ELECTIONS（第 7 章 — 選舉爭訟），§201–§226（無正文條文） |
@@ -71,8 +71,11 @@
 | [`ch55-翻译.md`](ch55-翻译.md) | CHAPTER 55 — HOUSE OF REPRESENTATIVES OFFICERS AND ADMINISTRATION（第 55 章 — 眾議院職員與行政事務），§5501–§5624 |
 | [`ch61-翻译.md`](ch61-翻译.md) | CHAPTER 61 — SENATE LEADERSHIP（第 61 章 — 參議院領導層），§6101–§6161 |
 | [`ch63-翻译.md`](ch63-翻译.md) | CHAPTER 63 — SENATE MEMBERS（第 63 章 — 參議員），§6301–§6320 |
+| [`ch65-翻译.md`](ch65-翻译.md) | CHAPTER 65 — SENATE OFFICERS AND ADMINISTRATION（第 65 章 — 參議院職員與行政事務），§6501–§6654（83 個正文條目，5 個狀態條目） |
 
 ## 進度
+
+本卷所列 54 章均已上傳，末條為第 65 章 §6654。章號及條號依英文底本編排，包含字母章號及跳號。
 
 - [x] 第 1 章（§1–§9）：已翻譯並上傳。
 - [x] 第 2 章（§21–§30b）：已翻譯並上傳。
@@ -127,4 +130,4 @@
 - [x] 第 55 章（§5501–§5624）：已翻譯並上傳。
 - [x] 第 61 章（§6101–§6161）：已翻譯並上傳。
 - [x] 第 63 章（§6301–§6320）：已翻譯並上傳。
-- [ ] 第 65 章（自 §6501 起）：待翻譯。
+- [x] 第 65 章（§6501–§6654）：已翻譯並上傳。
