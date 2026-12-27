@@ -24,6 +24,11 @@
 | [`ch04-翻译.md`](ch04-翻译.md) | CHAPTER 4 — NAVAL STORES（第 4 章 — 松脂製品），§91–§99 |
 | [`ch05-翻译.md`](ch05-翻译.md) | CHAPTER 5 — IMPORTATION OF ADULTERATED SEEDS（第 5 章 — 摻雜種子之進口），§111–§116（無正文條文） |
 | [`ch06-翻译.md`](ch06-翻译.md) | CHAPTER 6 — INSECTICIDES AND ENVIRONMENTAL PESTICIDE CONTROL（第 6 章 — 殺蟲劑及環境農藥管制），§121–§136y（36 個正文條目，4 個狀態條目） |
+| [`ch06A-翻译.md`](ch06A-翻译.md) | CHAPTER 6A — NATIONAL LABORATORY ACCREDITATION（第 6A 章 — 全國實驗室認可），§138–§138i |
+| [`ch07-翻译.md`](ch07-翻译.md) | CHAPTER 7 — INSECT PESTS GENERALLY（第 7 章 — 蟲害一般規定），§141–§149（無正文條文） |
+| [`ch07A-翻译.md`](ch07A-翻译.md) | CHAPTER 7A — GOLDEN NEMATODE（第 7A 章 — 馬鈴薯金線蟲），§150–§150g（無正文條文） |
+| [`ch07B-翻译.md`](ch07B-翻译.md) | CHAPTER 7B — PLANT PESTS（第 7B 章 — 植物有害生物），§150aa–§150jj（無正文條文） |
+| [`ch08-翻译.md`](ch08-翻译.md) | CHAPTER 8 — NURSERY STOCK AND OTHER PLANTS AND PLANT PRODUCTS（第 8 章 — 苗木及其他植物與植物產品），§151–§167（無正文條文） |
 
 ## 進度
 
@@ -33,4 +38,9 @@
 - [x] 第 4 章（§91–§99）：已翻譯並上傳。
 - [x] 第 5 章（§111–§116）：已翻譯並上傳（無正文條文）。
 - [x] 第 6 章（§121–§136y）：已翻譯並上傳。
-- [ ] 第 6A 章（自 §138 起）：待翻譯。
+- [x] 第 6A 章（§138–§138i）：已翻譯並上傳。
+- [x] 第 7 章（§141–§149）：已翻譯並上傳（無正文條文）。
+- [x] 第 7A 章（§150–§150g）：已翻譯並上傳（無正文條文）。
+- [x] 第 7B 章（§150aa–§150jj）：已翻譯並上傳（無正文條文）。
+- [x] 第 8 章（§151–§167）：已翻譯並上傳（無正文條文）。
+- [ ] 第 8A 章（自 §171 起）：待翻譯。
