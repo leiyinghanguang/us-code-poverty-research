@@ -47,6 +47,8 @@
 | [`ch19-翻译.md`](ch19-翻译.md) | CHAPTER 19 — CONGRESSIONAL AWARD PROGRAM（第 19 章 — 國會獎章計畫），§801–§817c（8 個正文條目，1 個狀態條目） |
 | [`ch19A-翻译.md`](ch19A-翻译.md) | CHAPTER 19A — JOHN HEINZ COMPETITIVE EXCELLENCE AWARD（第 19A 章 — 約翰・海因茲競爭卓越獎），§831 |
 | [`ch20-翻译.md`](ch20-翻译.md) | CHAPTER 20 — EMERGENCY POWERS TO ELIMINATE BUDGET DEFICITS（第 20 章 — 消除預算赤字之緊急權力），§900–§922（14 個正文條目，3 個狀態條目） |
+| [`ch20A-翻译.md`](ch20A-翻译.md) | CHAPTER 20A — STATUTORY PAY-AS-YOU-GO（第 20A 章 — 法定現收現付制度），§931–§939 |
+| [`ch21-翻译.md`](ch21-翻译.md) | CHAPTER 21 — CIVIC ACHIEVEMENT AWARD PROGRAM IN HONOR OF OFFICE OF SPEAKER OF HOUSE OF REPRESENTATIVES（第 21 章 — 紀念眾議院議長職位之公民成就獎計畫），§1001–§1004（無正文條文） |
 
 ## 進度
 
@@ -79,4 +81,6 @@
 - [x] 第 19 章（§801–§817c）：已翻譯並上傳。
 - [x] 第 19A 章（§831）：已翻譯並上傳。
 - [x] 第 20 章（§900–§922）：已翻譯並上傳。
-- [ ] 第 20A 章（自 §931 起）：待翻譯。
+- [x] 第 20A 章（§931–§939）：已翻譯並上傳。
+- [x] 第 21 章（§1001–§1004）：已翻譯並上傳（無正文條文）。
+- [ ] 第 22 章（自 §1101 起）：待翻譯。
