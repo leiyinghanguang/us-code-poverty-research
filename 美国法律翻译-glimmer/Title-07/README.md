@@ -92,6 +92,8 @@
 | [`ch59-翻译.md`](ch59-翻译.md) | CHAPTER 59 — RURAL FIRE PROTECTION, DEVELOPMENT, AND SMALL FARM RESEARCH AND EDUCATION（第 59 章 — 農村防火、發展及小型農場研究與教育），§2651–§2671（10 個正文條目，4 個狀態條目） |
 | [`ch60-翻译.md`](ch60-翻译.md) | CHAPTER 60 — EGG RESEARCH AND CONSUMER INFORMATION（第 60 章 — 蛋品研究及消費者資訊），§2701–§2718 |
 | [`ch61-翻译.md`](ch61-翻译.md) | CHAPTER 61 — NOXIOUS WEEDS（第 61 章 — 有害雜草），§2801–§2814（1 個正文條目，1 個狀態條目） |
+| [`ch62-翻译.md`](ch62-翻译.md) | CHAPTER 62 — BEEF RESEARCH AND INFORMATION（第 62 章 — 牛肉研究及資訊），§2901–§2918（11 個正文條目，1 個狀態條目） |
+| [`ch63-翻译.md`](ch63-翻译.md) | CHAPTER 63 — FARMER–TO–CONSUMER DIRECT MARKETING（第 63 章 — 農民直接向消費者行銷），§3001–§3007（5 個正文條目，1 個狀態條目） |
 
 ## 進度
 
@@ -169,4 +171,6 @@
 - [x] 第 59 章（§2651–§2671）：已翻譯並上傳。
 - [x] 第 60 章（§2701–§2718）：已翻譯並上傳。
 - [x] 第 61 章（§2801–§2814）：已翻譯並上傳。
-- [ ] 第 62 章（自 §2901 起）：待翻譯。
+- [x] 第 62 章（§2901–§2918）：已翻譯並上傳。
+- [x] 第 63 章（§3001–§3007）：已翻譯並上傳。
+- [ ] 第 64 章（自 §3101 起）：待翻譯。
