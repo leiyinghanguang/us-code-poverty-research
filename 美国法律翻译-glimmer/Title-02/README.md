@@ -46,6 +46,7 @@
 | [`ch18-翻译.md`](ch18-翻译.md) | CHAPTER 18 — LEGISLATIVE PERSONNEL FINANCIAL DISCLOSURE REQUIREMENTS（第 18 章 — 立法部門人員財務揭露要求），§701–§709（無正文條文） |
 | [`ch19-翻译.md`](ch19-翻译.md) | CHAPTER 19 — CONGRESSIONAL AWARD PROGRAM（第 19 章 — 國會獎章計畫），§801–§817c（8 個正文條目，1 個狀態條目） |
 | [`ch19A-翻译.md`](ch19A-翻译.md) | CHAPTER 19A — JOHN HEINZ COMPETITIVE EXCELLENCE AWARD（第 19A 章 — 約翰・海因茲競爭卓越獎），§831 |
+| [`ch20-翻译.md`](ch20-翻译.md) | CHAPTER 20 — EMERGENCY POWERS TO ELIMINATE BUDGET DEFICITS（第 20 章 — 消除預算赤字之緊急權力），§900–§922（14 個正文條目，3 個狀態條目） |
 
 ## 進度
 
@@ -77,4 +78,5 @@
 - [x] 第 18 章（§701–§709）：已翻譯並上傳（無正文條文）。
 - [x] 第 19 章（§801–§817c）：已翻譯並上傳。
 - [x] 第 19A 章（§831）：已翻譯並上傳。
-- [ ] 第 20 章（自 §900 起）：待翻譯。
+- [x] 第 20 章（§900–§922）：已翻譯並上傳。
+- [ ] 第 20A 章（自 §931 起）：待翻譯。
