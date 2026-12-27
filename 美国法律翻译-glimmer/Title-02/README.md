@@ -38,6 +38,9 @@
 | [`ch12-翻译.md`](ch12-翻译.md) | CHAPTER 12 — CONTESTED ELECTIONS（第 12 章 — 選舉爭訟），§381–§396 |
 | [`ch13-翻译.md`](ch13-翻译.md) | CHAPTER 13 — JOINT COMMITTEE ON CONGRESSIONAL OPERATIONS（第 13 章 — 國會運作聯席委員會），§411–§417（無正文條文） |
 | [`ch14-翻译.md`](ch14-翻译.md) | CHAPTER 14 — FEDERAL ELECTION CAMPAIGNS（第 14 章 — 聯邦選舉競選活動），§431–§457（無正文條文） |
+| [`ch15-翻译.md`](ch15-翻译.md) | CHAPTER 15 — OFFICE OF TECHNOLOGY ASSESSMENT（第 15 章 — 技術評估辦公室），§471–§481（10 個正文條目，1 個狀態條目） |
+| [`ch16-翻译.md`](ch16-翻译.md) | CHAPTER 16 — CONGRESSIONAL MAILING STANDARDS（第 16 章 — 國會郵寄標準），§501–§506 |
+| [`ch17-翻译.md`](ch17-翻译.md) | CHAPTER 17 — CONGRESSIONAL BUDGET OFFICE（第 17 章 — 國會預算辦公室），§601–§613（13 個正文條目，1 個狀態條目） |
 
 ## 進度
 
@@ -61,4 +64,7 @@
 - [x] 第 12 章（§381–§396）：已翻譯並上傳。
 - [x] 第 13 章（§411–§417）：已翻譯並上傳（無正文條文）。
 - [x] 第 14 章（§431–§457）：已翻譯並上傳（無正文條文）。
-- [ ] 第 15 章（自 §471 起）：待翻譯。
+- [x] 第 15 章（§471–§481）：已翻譯並上傳。
+- [x] 第 16 章（§501–§506）：已翻譯並上傳。
+- [x] 第 17 章（§601–§613）：已翻譯並上傳。
+- [ ] 第 17A 章（自 §621 起）：待翻譯。
