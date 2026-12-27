@@ -42,6 +42,7 @@
 | [`ch18-翻译.md`](ch18-翻译.md) | CHAPTER 18 — COOPERATIVE MARKETING（第 18 章 — 合作行銷），§451–§457 |
 | [`ch19-翻译.md`](ch19-翻译.md) | CHAPTER 19 — COTTON STATISTICS AND ESTIMATES（第 19 章 — 棉花統計及估計），§471–§476（12 個正文條目，1 個狀態條目） |
 | [`ch20-翻译.md`](ch20-翻译.md) | CHAPTER 20 — DUMPING OR DESTRUCTION OF INTERSTATE PRODUCE（第 20 章 — 州際農產品之傾倒或銷毀），§491–§497（6 個正文條目，1 個狀態條目） |
+| [`ch20A-翻译.md`](ch20A-翻译.md) | CHAPTER 20A — PERISHABLE AGRICULTURAL COMMODITIES（第 20A 章 — 易腐農產品），§499a–§499t（19 個正文條目，2 個狀態條目） |
 
 ## 進度
 
@@ -69,4 +70,5 @@
 - [x] 第 18 章（§451–§457）：已翻譯並上傳。
 - [x] 第 19 章（§471–§476）：已翻譯並上傳。
 - [x] 第 20 章（§491–§497）：已翻譯並上傳。
-- [ ] 第 20A 章（自 §499a 起）：待翻譯。
+- [x] 第 20A 章（§499a–§499t）：已翻譯並上傳。
+- [ ] 第 21 章（自 §501 起）：待翻譯。
