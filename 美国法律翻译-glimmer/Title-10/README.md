@@ -4,7 +4,7 @@
 
 本卷依倉庫所存 Public Law 119-149 發布版翻譯。保留條號、項號及法源引文。編輯注及法典附註不逐字翻譯。中文譯文僅供學習與檢索參考，不具法律效力，請以英文原文為準。
 
-已上傳 390 個條目（正文 324 個，狀態 66 個）。本卷目錄隨翻譯進度增列。相同條號及合併列示之狀態條目，均依英文底本逐項計算。
+已上傳 399 個條目（正文 333 個，狀態 66 個）。本卷目錄隨翻譯進度增列。相同條號及合併列示之狀態條目，均依英文底本逐項計算。
 
 ## 章目錄與翻譯進度
 
@@ -36,4 +36,5 @@
 | [第 31 章　入伍](ch31-翻译.md) | ENLISTMENTS | §501–§520c | 已上傳 23 個條目（正文 21 個，狀態 2 個） |
 | [第 32 章　軍官員額及按階級分配](ch32-翻译.md) | OFFICER STRENGTH AND DISTRIBUTION IN GRADE | §521–§528 | 已上傳 9 個條目（正文 6 個，狀態 3 個） |
 | [第 33 章　准尉以上階級正規軍官之初任](ch33-翻译.md) | ORIGINAL APPOINTMENTS OF REGULAR OFFICERS IN GRADES ABOVE WARRANT OFFICER GRADES | §531–§565 | 已上傳 5 個條目（正文 4 個，狀態 1 個） |
-| 第 33A 章　准尉現役名冊所列人員之任命、晉升及非自願離職與退役 | APPOINTMENT, PROMOTION, AND INVOLUNTARY SEPARATION AND RETIREMENT FOR MEMBERS ON THE WARRANT OFFICER ACTIVE-DUTY LIST | §571–§583 | 待翻譯 |
+| [第 33A 章　准尉現役名冊所列人員之任命、晉升及非自願離職與退役](ch33A-翻译.md) | APPOINTMENT, PROMOTION, AND INVOLUNTARY SEPARATION AND RETIREMENT FOR MEMBERS ON THE WARRANT OFFICER ACTIVE-DUTY LIST | §571–§583 | 翻譯中（9／14），下一條 §580 |
+| 第 34 章　後備軍官之任命 | APPOINTMENTS AS RESERVE OFFICERS | §591 | 待翻譯 |
