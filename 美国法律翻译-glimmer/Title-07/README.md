@@ -77,6 +77,8 @@
 | [`ch45-翻译.md`](ch45-翻译.md) | CHAPTER 45 — SOIL BANK PROGRAM（第 45 章 — 土壤銀行計畫），§1801–§1838（2 個正文條目，4 個狀態條目） |
 | [`ch46-翻译.md`](ch46-翻译.md) | CHAPTER 46 — SURPLUS DISPOSAL OF AGRICULTURAL COMMODITIES（第 46 章 — 剩餘農產品之處置），§1851–§1860（5 個正文條目，5 個狀態條目） |
 | [`ch47-翻译.md`](ch47-翻译.md) | CHAPTER 47 — INTERCHANGE OF DEPARTMENT OF AGRICULTURE AND STATE EMPLOYEES（第 47 章 — 農業部與國務院雇員之交流），§1881–§1888（無正文條文） |
+| [`ch48-翻译.md`](ch48-翻译.md) | CHAPTER 48 — HUMANE METHODS OF LIVESTOCK SLAUGHTER（第 48 章 — 牲畜之人道屠宰方法），§1901–§1907（5 個正文條目，2 個狀態條目） |
+| [`ch49-翻译.md`](ch49-翻译.md) | CHAPTER 49 — CONSULTATION ON AGRICULTURAL PROGRAMS（第 49 章 — 農業計畫之諮詢），§1911–§1913 |
 
 ## 進度
 
@@ -139,4 +141,6 @@
 - [x] 第 45 章（§1801–§1838）：已翻譯並上傳。
 - [x] 第 46 章（§1851–§1860）：已翻譯並上傳。
 - [x] 第 47 章（§1881–§1888）：已翻譯並上傳（無正文條文）。
-- [ ] 第 48 章（自 §1901 起）：待翻譯。
+- [x] 第 48 章（§1901–§1907）：已翻譯並上傳。
+- [x] 第 49 章（§1911–§1913）：已翻譯並上傳。
+- [ ] 第 50 章（自 §1921 起）：待翻譯。
