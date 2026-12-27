@@ -68,6 +68,8 @@
 | [`ch36-翻译.md`](ch36-翻译.md) | CHAPTER 36 — CROP INSURANCE（第 36 章 — 農作物保險），§1501–§1531（29 個正文條目，2 個狀態條目） |
 | [`ch37-翻译.md`](ch37-翻译.md) | CHAPTER 37 — SEEDS（第 37 章 — 種子），§1551–§1611（34 個正文條目，1 個狀態條目） |
 | [`ch38-翻译.md`](ch38-翻译.md) | CHAPTER 38 — DISTRIBUTION AND MARKETING OF AGRICULTURAL PRODUCTS（第 38 章 — 農產品之分配及行銷），§1621–§1639s（58 個正文條目，5 個狀態條目） |
+| [`ch39-翻译.md`](ch39-翻译.md) | CHAPTER 39 — STABILIZATION OF INTERNATIONAL WHEAT MARKET（第 39 章 — 國際小麥市場之穩定），§1641–§1642 |
+| [`ch40-翻译.md`](ch40-翻译.md) | CHAPTER 40 — HALOGETON GLOMERATUS CONTROL（第 40 章 — 鹽生草（Halogeton glomeratus）之防治），§1651–§1656（無正文條文） |
 
 ## 進度
 
@@ -121,4 +123,6 @@
 - [x] 第 36 章（§1501–§1531）：已翻譯並上傳。
 - [x] 第 37 章（§1551–§1611）：已翻譯並上傳。
 - [x] 第 38 章（§1621–§1639s）：已翻譯並上傳。
-- [ ] 第 39 章（自 §1641 起）：待翻譯。
+- [x] 第 39 章（§1641–§1642）：已翻譯並上傳。
+- [x] 第 40 章（§1651–§1656）：已翻譯並上傳（無正文條文）。
+- [ ] 第 41 章（自 §1691 起）：待翻譯。
