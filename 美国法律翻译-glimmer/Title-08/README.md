@@ -23,6 +23,6 @@
 | [第 11 章　國籍](ch11-翻译.md) | NATIONALITY | §501–§1006 | 已上傳 15 個狀態條目，無正文條文 |
 | [第 12 章　移民與國籍](ch12-翻译.md) | IMMIGRATION AND NATIONALITY | §1101–§1537 | 已上傳 232 個條目（正文 209 個，狀態 23 個） |
 | [第 13 章　移民歸化局](ch13-翻译.md) | IMMIGRATION AND NATURALIZATION SERVICE | §1551–§1574 | 已上傳 11 個條目（正文 10 個，狀態 1 個） |
-| [第 14 章　對外國人享有福利及公共給付之限制](ch14-翻译.md) | RESTRICTING WELFARE AND PUBLIC BENEFITS FOR ALIENS | §1601–§1646 | 已至 §1625（11／19），下一條 §1631 |
+| [第 14 章　對外國人享有福利及公共給付之限制](ch14-翻译.md) | RESTRICTING WELFARE AND PUBLIC BENEFITS FOR ALIENS | §1601–§1646 | 已至 §1632（13／19），下一條 §1641 |
 | 第 15 章　加強邊境安全及簽證入境改革 | ENHANCED BORDER SECURITY AND VISA ENTRY REFORM | §1701–§1778 | 待翻譯 |
 | 第 16 章　移民規費 | IMMIGRATION FEES | §1801–§1815 | 待翻譯 |
