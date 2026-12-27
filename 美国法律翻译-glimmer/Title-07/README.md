@@ -114,6 +114,9 @@
 | [`ch81-翻译.md`](ch81-翻译.md) | CHAPTER 81 — NATIONAL COMMISSION ON AGRICULTURE AND RURAL DEVELOPMENT POLICY（第 81 章 — 全國農業及農村發展政策委員會），§5001–§5007（無正文條文） |
 | [`ch82-翻译.md`](ch82-翻译.md) | CHAPTER 82 — STATE AGRICULTURAL LOAN MEDIATION PROGRAMS（第 82 章 — 州農業貸款調解計畫），§5101–§5106 |
 | [`ch83-翻译.md`](ch83-翻译.md) | CHAPTER 83 — AGRICULTURAL COMPETITIVENESS AND TRADE（第 83 章 — 農業競爭力及貿易），§5201–§5235（7 個正文條目，3 個狀態條目） |
+| [`ch84-翻译.md`](ch84-翻译.md) | CHAPTER 84 — NATIONAL NUTRITION MONITORING AND RELATED RESEARCH（第 84 章 — 全國營養監測及相關研究），§5301–§5342 |
+| [`ch85-翻译.md`](ch85-翻译.md) | CHAPTER 85 — ADMINISTRATION OF ENVIRONMENTAL PROGRAMS（第 85 章 — 環境計畫之管理），§5401–§5405 |
+| [`ch86-翻译.md`](ch86-翻译.md) | CHAPTER 86 — WATER QUALITY RESEARCH, EDUCATION, AND COORDINATION（第 86 章 — 水質研究、教育及協調），§5501–§5506（1 個正文條目，1 個狀態條目） |
 
 ## 進度
 
@@ -213,4 +216,7 @@
 - [x] 第 81 章（§5001–§5007）：已翻譯並上傳（無正文條文）。
 - [x] 第 82 章（§5101–§5106）：已翻譯並上傳。
 - [x] 第 83 章（§5201–§5235）：已翻譯並上傳。
-- [ ] 第 84 章（自 §5301 起）：待翻譯。
+- [x] 第 84 章（§5301–§5342）：已翻譯並上傳。
+- [x] 第 85 章（§5401–§5405）：已翻譯並上傳。
+- [x] 第 86 章（§5501–§5506）：已翻譯並上傳。
+- [ ] 第 87 章（自 §5601 起）：待翻譯。
