@@ -79,6 +79,9 @@
 | [`ch89A-翻译.md`](ch89A-翻译.md) | CHAPTER 89A — ENHANCED DENTAL BENEFITS（第 89A 章 — 增補牙科福利），§8951–§8962 |
 | [`ch89B-翻译.md`](ch89B-翻译.md) | CHAPTER 89B — ENHANCED VISION BENEFITS（第 89B 章 — 增補視力保健福利），§8981–§8992 |
 | [`ch90-翻译.md`](ch90-翻译.md) | CHAPTER 90 — LONG-TERM CARE INSURANCE（第 90 章 — 長期照護保險），§9001–§9009 |
+| **H 分編　犯罪紀錄資訊之取得** | |
+| [`ch91-翻译.md`](ch91-翻译.md) | CHAPTER 91 — ACCESS TO CRIMINAL HISTORY RECORDS FOR NATIONAL SECURITY AND OTHER PURPOSES（第 91 章 — 為國家安全及其他目的取得犯罪歷史紀錄），§9101 |
+| [`ch92-翻译.md`](ch92-翻译.md) | CHAPTER 92 — PROHIBITION ON CRIMINAL HISTORY INQUIRIES PRIOR TO CONDITIONAL OFFER（第 92 章 — 禁止在提出附條件錄用要約前查詢犯罪歷史），§9201–§9206 |
 
 ## 進度
 
@@ -133,4 +136,6 @@
 - [x] 第 89A 章（§8951–§8962）：已翻譯並上傳。
 - [x] 第 89B 章（§8981–§8992）：已翻譯並上傳。
 - [x] 第 90 章（§9001–§9009）：已翻譯並上傳。
-- [ ] 第 91 章（自 §9101 起）：待翻譯。
+- [x] 第 91 章（§9101）：已翻譯並上傳。
+- [x] 第 92 章（§9201–§9206）：已翻譯並上傳。
+- [ ] 第 95 章（自 §9501 起）：待翻譯。
