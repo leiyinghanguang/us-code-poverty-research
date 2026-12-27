@@ -31,6 +31,9 @@
 | [`ch08-翻译.md`](ch08-翻译.md) | CHAPTER 8 — NURSERY STOCK AND OTHER PLANTS AND PLANT PRODUCTS（第 8 章 — 苗木及其他植物與植物產品），§151–§167（無正文條文） |
 | [`ch08A-翻译.md`](ch08A-翻译.md) | CHAPTER 8A — RUBBER AND OTHER CRITICAL AGRICULTURAL MATERIALS（第 8A 章 — 橡膠及其他關鍵農業原料），§171–§178n（20 個正文條目，1 個狀態條目） |
 | [`ch09-翻译.md`](ch09-翻译.md) | CHAPTER 9 — PACKERS AND STOCKYARDS（第 9 章 — 肉品加工業者及牲畜交易場），§181–§231（53 個正文條目，4 個狀態條目） |
+| [`ch10-翻译.md`](ch10-翻译.md) | CHAPTER 10 — WAREHOUSES（第 10 章 — 倉庫），§241–§256 |
+| [`ch11-翻译.md`](ch11-翻译.md) | CHAPTER 11 — HONEYBEES（第 11 章 — 蜜蜂），§281–§286 |
+| [`ch12-翻译.md`](ch12-翻译.md) | CHAPTER 12 — ASSOCIATIONS OF AGRICULTURAL PRODUCTS PRODUCERS（第 12 章 — 農產品生產者協會），§291–§292 |
 
 ## 進度
 
@@ -47,4 +50,7 @@
 - [x] 第 8 章（§151–§167）：已翻譯並上傳（無正文條文）。
 - [x] 第 8A 章（§171–§178n）：已翻譯並上傳。
 - [x] 第 9 章（§181–§231）：已翻譯並上傳。
-- [ ] 第 10 章（自 §241 起）：待翻譯。
+- [x] 第 10 章（§241–§256）：已翻譯並上傳。
+- [x] 第 11 章（§281–§286）：已翻譯並上傳。
+- [x] 第 12 章（§291–§292）：已翻譯並上傳。
+- [ ] 第 13 章（自 §301 起）：待翻譯。
