@@ -4,7 +4,7 @@
 
 本卷依倉庫所存 Public Law 119-149 發布版翻譯。保留條號、項號及法源引文。編輯注及法典附註不逐字翻譯。中文譯文僅供學習與檢索參考，不具法律效力，請以英文原文為準。
 
-已上傳 444 個條目（正文 378 個，狀態 66 個）。本卷目錄隨翻譯進度增列。相同條號及合併列示之狀態條目，均依英文底本逐項計算。
+已上傳 453 個條目（正文 386 個，狀態 67 個）。本卷目錄隨翻譯進度增列。相同條號及合併列示之狀態條目，均依英文底本逐項計算。
 
 ## 章目錄與翻譯進度
 
@@ -39,5 +39,5 @@
 | [第 33A 章　准尉現役名冊所列人員之任命、晉升及非自願離職與退役](ch33A-翻译.md) | APPOINTMENT, PROMOTION, AND INVOLUNTARY SEPARATION AND RETIREMENT FOR MEMBERS ON THE WARRANT OFFICER ACTIVE-DUTY LIST | §571–§583 | 已上傳 14 個條目（正文 14 個，狀態 0 個） |
 | [第 34 章　後備軍官之任命](ch34-翻译.md) | APPOINTMENTS AS RESERVE OFFICERS | §591 | 已上傳 1 個條目（正文 1 個，狀態 0 個） |
 | [第 35 章　軍官階級之臨時任命](ch35-翻译.md) | TEMPORARY APPOINTMENTS IN OFFICER GRADES | §601–§605 | 已上傳 5 個條目（正文 5 個，狀態 0 個） |
-| [第 36 章　現役名冊所列軍官之晉升、離職及非自願退役](ch36-翻译.md) | PROMOTION, SEPARATION, AND INVOLUNTARY RETIREMENT OF OFFICERS ON THE ACTIVE-DUTY LIST | §611–§649k | 翻譯中（34／54），下一條 §639 |
+| [第 36 章　現役名冊所列軍官之晉升、離職及非自願退役](ch36-翻译.md) | PROMOTION, SEPARATION, AND INVOLUNTARY RETIREMENT OF OFFICERS ON THE ACTIVE-DUTY LIST | §611–§649k | 翻譯中（43／54），下一條 §649a |
 | 第 37 章　一般服役要求 | GENERAL SERVICE REQUIREMENTS | §651–§658 | 待翻譯 |
