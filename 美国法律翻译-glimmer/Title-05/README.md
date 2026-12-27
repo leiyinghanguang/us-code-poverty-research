@@ -88,6 +88,11 @@
 | [`ch97-翻译.md`](ch97-翻译.md) | CHAPTER 97 — DEPARTMENT OF HOMELAND SECURITY（第 97 章 — 國土安全部），§9701 |
 | [`ch98-翻译.md`](ch98-翻译.md) | CHAPTER 98 — NATIONAL AERONAUTICS AND SPACE ADMINISTRATION（第 98 章 — 國家航空暨太空總署），§9801–§9815 |
 | [`ch99-翻译.md`](ch99-翻译.md) | CHAPTER 99 — DEPARTMENT OF DEFENSE PERSONNEL AUTHORITIES（第 99 章 — 國防部人事權限），§9901–§9905 |
+| [`ch101-翻译.md`](ch101-翻译.md) | CHAPTER 101 — FEDERAL EMERGENCY MANAGEMENT AGENCY PERSONNEL（第 101 章 — 聯邦緊急事務管理署人員），§10101–§10106 |
+| [`ch102-翻译.md`](ch102-翻译.md) | CHAPTER 102 — UNITED STATES SECRET SERVICE UNIFORMED DIVISION PERSONNEL（第 102 章 — 美國特勤局制服警察部隊人員），§10201–§10210 |
+| [`ch103-翻译.md`](ch103-翻译.md) | CHAPTER 103 — DEPARTMENT OF STATE（第 103 章 — 國務院），§10301–§10302 |
+| **J 分編　加強人員安全方案** | |
+| [`ch110-翻译.md`](ch110-翻译.md) | CHAPTER 110 — ENHANCED PERSONNEL SECURITY PROGRAMS（第 110 章 — 強化人員安全計畫），§11001 |
 
 ## 進度
 
@@ -149,4 +154,8 @@
 - [x] 第 97 章（§9701）：已翻譯並上傳。
 - [x] 第 98 章（§9801–§9815）：已翻譯並上傳。
 - [x] 第 99 章（§9901–§9905）：已翻譯並上傳。
-- [ ] 第 101 章（自 §10101 起）：待翻譯。
+- [x] 第 101 章（§10101–§10106）：已翻譯並上傳。
+- [x] 第 102 章（§10201–§10210）：已翻譯並上傳。
+- [x] 第 103 章（§10301–§10302）：已翻譯並上傳。
+- [x] 第 110 章（§11001）：已翻譯並上傳。
+- [ ] 第 131 章（自 §13101 起）：待翻譯。
