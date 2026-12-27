@@ -44,6 +44,9 @@
 | [`ch33-翻译.md`](ch33-翻译.md) | CHAPTER 33 — EXAMINATION, SELECTION, AND PLACEMENT（第 33 章 — 考試、甄選及任用），§3301–§3397（76 個正文條目，5 個狀態條目） |
 | [`ch34-翻译.md`](ch34-翻译.md) | CHAPTER 34 — PART-TIME CAREER EMPLOYMENT OPPORTUNITIES（第 34 章 — 部分工時之常任職位雇用機會），§3401–§3408（7 個正文條目，1 個狀態條目） |
 | [`ch35-翻译.md`](ch35-翻译.md) | CHAPTER 35 — RETENTION PREFERENCE, VOLUNTARY SEPARATION INCENTIVE PAYMENTS, RESTORATION, AND REEMPLOYMENT（第 35 章 — 留用優先權、自願離職獎勵金、復職及再雇用），§3501–§3598 |
+| [`ch37-翻译.md`](ch37-翻译.md) | CHAPTER 37 — INFORMATION TECHNOLOGY EXCHANGE PROGRAM（第 37 章 — 資訊技術交流計畫），§3701–§3707 |
+| **C 分編　雇員績效** | |
+| [`ch41-翻译.md`](ch41-翻译.md) | CHAPTER 41 — TRAINING（第 41 章 — 訓練），§4101–§4121（18 個正文條目，3 個狀態條目） |
 
 ## 進度
 
@@ -68,4 +71,6 @@
 - [x] 第 33 章（§3301–§3397）：已翻譯並上傳。
 - [x] 第 34 章（§3401–§3408）：已翻譯並上傳。
 - [x] 第 35 章（§3501–§3598）：已翻譯並上傳。
-- [ ] 第 37 章（自 §3701 起）：待翻譯。
+- [x] 第 37 章（§3701–§3707）：已翻譯並上傳。
+- [x] 第 41 章（§4101–§4121）：已翻譯並上傳。
+- [ ] 第 43 章（自 §4301 起）：待翻譯。
