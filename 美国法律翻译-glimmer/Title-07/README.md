@@ -50,6 +50,8 @@
 | [`ch22-翻译.md`](ch22-翻译.md) | CHAPTER 22 — AGRICULTURAL MARKETING（第 22 章 — 農產品行銷），§521–§535（無正文條文） |
 | [`ch23-翻译.md`](ch23-翻译.md) | CHAPTER 23 — FOREIGN AGRICULTURAL SERVICE（第 23 章 — 海外農業局），§541–§545（無正文條文） |
 | [`ch24-翻译.md`](ch24-翻译.md) | CHAPTER 24 — PERISHABLE AGRICULTURAL COMMODITIES（第 24 章 — 易腐農產品），§551–§568（無正文條文） |
+| [`ch25-翻译.md`](ch25-翻译.md) | CHAPTER 25 — EXPORT STANDARDS FOR APPLES（第 25 章 — 蘋果出口標準），§581–§590a |
+| [`ch25A-翻译.md`](ch25A-翻译.md) | CHAPTER 25A — EXPORT STANDARDS FOR GRAPES AND PLUMS（第 25A 章 — 葡萄及李子出口標準），§591–§599 |
 
 ## 進度
 
@@ -85,4 +87,6 @@
 - [x] 第 22 章（§521–§535）：已翻譯並上傳（無正文條文）。
 - [x] 第 23 章（§541–§545）：已翻譯並上傳（無正文條文）。
 - [x] 第 24 章（§551–§568）：已翻譯並上傳（無正文條文）。
-- [ ] 第 25 章（自 §581 起）：待翻譯。
+- [x] 第 25 章（§581–§590a）：已翻譯並上傳。
+- [x] 第 25A 章（§591–§599）：已翻譯並上傳。
+- [ ] 第 26 章（自 §601 起）：待翻譯。
