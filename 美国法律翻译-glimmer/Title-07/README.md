@@ -79,6 +79,7 @@
 | [`ch47-翻译.md`](ch47-翻译.md) | CHAPTER 47 — INTERCHANGE OF DEPARTMENT OF AGRICULTURE AND STATE EMPLOYEES（第 47 章 — 農業部與國務院雇員之交流），§1881–§1888（無正文條文） |
 | [`ch48-翻译.md`](ch48-翻译.md) | CHAPTER 48 — HUMANE METHODS OF LIVESTOCK SLAUGHTER（第 48 章 — 牲畜之人道屠宰方法），§1901–§1907（5 個正文條目，2 個狀態條目） |
 | [`ch49-翻译.md`](ch49-翻译.md) | CHAPTER 49 — CONSULTATION ON AGRICULTURAL PROGRAMS（第 49 章 — 農業計畫之諮詢），§1911–§1913 |
+| [`ch50-翻译.md`](ch50-翻译.md) | CHAPTER 50 — AGRICULTURAL CREDIT（第 50 章 — 農業信貸），§1921–§2009ee–3（164 個正文條目，21 個狀態條目） |
 
 ## 進度
 
@@ -143,4 +144,4 @@
 - [x] 第 47 章（§1881–§1888）：已翻譯並上傳（無正文條文）。
 - [x] 第 48 章（§1901–§1907）：已翻譯並上傳。
 - [x] 第 49 章（§1911–§1913）：已翻譯並上傳。
-- [ ] 第 50 章（自 §1921 起）：待翻譯。
+- [ ] 第 50 章（§1921–§2009ee–3）：已上傳 §1921–§1928，下一批自 §1929 起。
