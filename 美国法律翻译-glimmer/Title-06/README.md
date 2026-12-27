@@ -23,6 +23,7 @@
 | [`ch03-翻译.md`](ch03-翻译.md) | CHAPTER 3 — SECURITY AND ACCOUNTABILITY FOR EVERY PORT（第 3 章 — 各港口之安全及問責），§901–§1003（35 個正文條目，3 個狀態條目） |
 | [`ch04-翻译.md`](ch04-翻译.md) | CHAPTER 4 — TRANSPORTATION SECURITY（第 4 章 — 運輸安全），§1101–§1208 |
 | [`ch05-翻译.md`](ch05-翻译.md) | CHAPTER 5 — BORDER INFRASTRUCTURE AND TECHNOLOGY MODERNIZATION（第 5 章 — 邊境基礎設施及技術現代化），§1401–§1405（2 個正文條目，2 個狀態條目） |
+| [`ch06-翻译.md`](ch06-翻译.md) | CHAPTER 6 — CYBERSECURITY（第 6 章 — 網路安全），§1500–§1534 |
 
 ## 進度
 
@@ -31,4 +32,4 @@
 - [x] 第 3 章（§901–§1003）：已翻譯並上傳。
 - [x] 第 4 章（§1101–§1208）：已翻譯並上傳。
 - [x] 第 5 章（§1401–§1405）：已翻譯並上傳。
-- [ ] 第 6 章（自 §1500 起）：待翻譯。
+- [x] 第 6 章（§1500–§1534）：已翻譯並上傳。
