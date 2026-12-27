@@ -99,6 +99,10 @@
 | [`ch66-翻译.md`](ch66-翻译.md) | CHAPTER 66 — AGRICULTURAL FOREIGN INVESTMENT DISCLOSURE（第 66 章 — 農業外國投資之披露），§3501–§3508（7 個正文條目，1 個狀態條目） |
 | [`ch67-翻译.md`](ch67-翻译.md) | CHAPTER 67 — IMPLEMENTATION OF INTERNATIONAL SUGAR AGREEMENT, 1977（第 67 章 — 《1977 年國際糖協定》之執行），§3601–§3606（4 個正文條目，2 個狀態條目） |
 | [`ch68-翻译.md`](ch68-翻译.md) | CHAPTER 68 — AGRICULTURAL SUBTERMINAL FACILITIES（第 68 章 — 農產品中轉設施），§3701–§3703 |
+| [`ch69-翻译.md`](ch69-翻译.md) | CHAPTER 69 — SWINE HEALTH PROTECTION（第 69 章 — 豬隻健康保護），§3801–§3813（12 個正文條目，1 個狀態條目） |
+| [`ch70-翻译.md`](ch70-翻译.md) | CHAPTER 70 — ANIMAL CANCER RESEARCH（第 70 章 — 動物癌症研究），§3901–§3904 |
+| [`ch71-翻译.md`](ch71-翻译.md) | CHAPTER 71 — AGRICULTURAL TRADE SUSPENSION ADJUSTMENT（第 71 章 — 農業貿易中止之調整），§4001–§4005 |
+| [`ch72-翻译.md`](ch72-翻译.md) | CHAPTER 72 — NATIONAL AGRICULTURAL COST OF PRODUCTION STANDARDS REVIEW BOARD（第 72 章 — 全國農業生產成本標準審查委員會），§4101–§4110（無正文條文） |
 
 ## 進度
 
@@ -183,4 +187,8 @@
 - [x] 第 66 章（§3501–§3508）：已翻譯並上傳。
 - [x] 第 67 章（§3601–§3606）：已翻譯並上傳。
 - [x] 第 68 章（§3701–§3703）：已翻譯並上傳。
-- [ ] 第 69 章（自 §3801 起）：待翻譯。
+- [x] 第 69 章（§3801–§3813）：已翻譯並上傳。
+- [x] 第 70 章（§3901–§3904）：已翻譯並上傳。
+- [x] 第 71 章（§4001–§4005）：已翻譯並上傳。
+- [x] 第 72 章（§4101–§4110）：已翻譯並上傳（無正文條文）。
+- [ ] 第 73 章（自 §4201 起）：待翻譯。
