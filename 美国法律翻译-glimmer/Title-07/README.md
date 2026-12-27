@@ -96,6 +96,9 @@
 | [`ch63-翻译.md`](ch63-翻译.md) | CHAPTER 63 — FARMER–TO–CONSUMER DIRECT MARKETING（第 63 章 — 農民直接向消費者行銷），§3001–§3007（5 個正文條目，1 個狀態條目） |
 | [`ch64-翻译.md`](ch64-翻译.md) | CHAPTER 64 — AGRICULTURAL RESEARCH, EXTENSION, AND TEACHING（第 64 章 — 農業研究、推廣及教學），§3101–§3371（105 個正文條目，19 個狀態條目） |
 | [`ch65-翻译.md`](ch65-翻译.md) | CHAPTER 65 — WHEAT AND WHEAT FOODS RESEARCH AND NUTRITION EDUCATION（第 65 章 — 小麥及小麥食品研究與營養教育），§3401–§3417 |
+| [`ch66-翻译.md`](ch66-翻译.md) | CHAPTER 66 — AGRICULTURAL FOREIGN INVESTMENT DISCLOSURE（第 66 章 — 農業外國投資之披露），§3501–§3508（7 個正文條目，1 個狀態條目） |
+| [`ch67-翻译.md`](ch67-翻译.md) | CHAPTER 67 — IMPLEMENTATION OF INTERNATIONAL SUGAR AGREEMENT, 1977（第 67 章 — 《1977 年國際糖協定》之執行），§3601–§3606（4 個正文條目，2 個狀態條目） |
+| [`ch68-翻译.md`](ch68-翻译.md) | CHAPTER 68 — AGRICULTURAL SUBTERMINAL FACILITIES（第 68 章 — 農產品中轉設施），§3701–§3703 |
 
 ## 進度
 
@@ -177,4 +180,7 @@
 - [x] 第 63 章（§3001–§3007）：已翻譯並上傳。
 - [x] 第 64 章（§3101–§3371）：已翻譯並上傳。
 - [x] 第 65 章（§3401–§3417）：已翻譯並上傳。
-- [ ] 第 66 章（自 §3501 起）：待翻譯。
+- [x] 第 66 章（§3501–§3508）：已翻譯並上傳。
+- [x] 第 67 章（§3601–§3606）：已翻譯並上傳。
+- [x] 第 68 章（§3701–§3703）：已翻譯並上傳。
+- [ ] 第 69 章（自 §3801 起）：待翻譯。
