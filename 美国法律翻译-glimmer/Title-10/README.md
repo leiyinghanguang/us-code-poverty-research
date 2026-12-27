@@ -4,7 +4,7 @@
 
 本卷依倉庫所存 Public Law 119-149 發布版翻譯。保留條號、項號及法源引文。編輯注及法典附註不逐字翻譯。中文譯文僅供學習與檢索參考，不具法律效力，請以英文原文為準。
 
-已上傳 900 個條目（正文 796 個，狀態 104 個）。本卷目錄隨翻譯進度增列。相同條號及合併列示之狀態條目，均依英文底本逐項計算。
+已上傳 902 個條目（正文 798 個，狀態 104 個）。本卷目錄隨翻譯進度增列。相同條號及合併列示之狀態條目，均依英文底本逐項計算。
 
 ## 章目錄與翻譯進度
 
@@ -55,5 +55,5 @@
 | [第 51 章　後備部隊留任與晉升之標準及程序](ch51-翻译.md) | RESERVE COMPONENTS: STANDARDS AND PROCEDURES FOR RETENTION AND PROMOTION | §1001 | 已上傳 1 個條目（正文 1 個，狀態 0 個） |
 | [第 53 章　其他權利及給付](ch53-翻译.md) | MISCELLANEOUS RIGHTS AND BENEFITS | §1030–§1060c | 已上傳 44 個條目（正文 38 個，狀態 6 個） |
 | [第 54 章　軍需品商店及軍人福利社之福利](ch54-翻译.md) | COMMISSARY AND EXCHANGE BENEFITS | §1061–§1066 | 已上傳 7 個條目（正文 6 個，狀態 1 個） |
-| [第 55 章　醫療及牙科照護](ch55-翻译.md) | MEDICAL AND DENTAL CARE | §1071–§1110b | 翻譯中（9／96），下一條 §1074 |
+| [第 55 章　醫療及牙科照護](ch55-翻译.md) | MEDICAL AND DENTAL CARE | §1071–§1110b | 翻譯中（11／96），下一條 §1074b |
 | 第 56 章　國防部符合聯邦醫療保險資格之退役人員醫療照護基金 | DEPARTMENT OF DEFENSE MEDICARE-ELIGIBLE RETIREE HEALTH CARE FUND | §1111–§1117 | 待翻譯 |
