@@ -28,6 +28,9 @@
 | [`ch08-翻译.md`](ch08-翻译.md) | CHAPTER 8 — CONGRESSIONAL REVIEW OF AGENCY RULEMAKING（第 8 章 — 國會對機關規則制定之審查），§801–§808 |
 | [`ch09-翻译.md`](ch09-翻译.md) | CHAPTER 9 — EXECUTIVE REORGANIZATION（第 9 章 — 行政部門重組），§901–§913（12 個正文條目，1 個狀態條目） |
 | [`ch10-翻译.md`](ch10-翻译.md) | CHAPTER 10 — FEDERAL ADVISORY COMMITTEES（第 10 章 — 聯邦諮詢委員會），§1001–§1014 |
+| **第 II 編 — 文官體系之職能及責任（PART II—CIVIL SERVICE FUNCTIONS AND RESPONSIBILITIES）** | |
+| [`ch11-翻译.md`](ch11-翻译.md) | CHAPTER 11 — OFFICE OF PERSONNEL MANAGEMENT（第 11 章 — 人事管理局），§1101–§1105 |
+| [`ch12-翻译.md`](ch12-翻译.md) | CHAPTER 12 — MERIT SYSTEMS PROTECTION BOARD, OFFICE OF SPECIAL COUNSEL, AND EMPLOYEE RIGHT OF ACTION（第 12 章 — 功績制保護委員會、特別檢察官辦公室及雇員之訴權），§1201–§1222（17 個正文條目，2 個狀態條目） |
 
 ## 進度
 
@@ -40,4 +43,6 @@
 - [x] 第 8 章（§801–§808）：已翻譯並上傳。
 - [x] 第 9 章（§901–§913）：已翻譯並上傳。
 - [x] 第 10 章（§1001–§1014）：已翻譯並上傳。
-- [ ] 第 11 章（自 §1101 起）：待翻譯。
+- [x] 第 11 章（§1101–§1105）：已翻譯並上傳。
+- [x] 第 12 章（§1201–§1222）：已翻譯並上傳。
+- [ ] 第 13 章（自 §1301 起）：待翻譯。
