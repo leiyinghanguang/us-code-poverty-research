@@ -4,7 +4,7 @@
 
 本卷依倉庫所存 Public Law 119-149 發布版翻譯。保留條號、項號及法源引文。編輯注及法典附註不逐字翻譯。中文譯文僅供學習與檢索參考，不具法律效力，請以英文原文為準。
 
-已上傳 859 個條目（正文 761 個，狀態 98 個）。本卷目錄隨翻譯進度增列。相同條號及合併列示之狀態條目，均依英文底本逐項計算。
+已上傳 861 個條目（正文 763 個，狀態 98 個）。本卷目錄隨翻譯進度增列。相同條號及合併列示之狀態條目，均依英文底本逐項計算。
 
 ## 章目錄與翻譯進度
 
@@ -53,5 +53,5 @@
 | [第 49 章　其他禁止事項及處罰](ch49-翻译.md) | MISCELLANEOUS PROHIBITIONS AND PENALTIES | §971–§989 | 已上傳 18 個條目（正文 17 個，狀態 1 個） |
 | [第 50 章　其他指揮責任](ch50-翻译.md) | MISCELLANEOUS COMMAND RESPONSIBILITIES | §991–§997 | 已上傳 7 個條目（正文 7 個，狀態 0 個） |
 | [第 51 章　後備部隊留任與晉升之標準及程序](ch51-翻译.md) | RESERVE COMPONENTS: STANDARDS AND PROCEDURES FOR RETENTION AND PROMOTION | §1001 | 已上傳 1 個條目（正文 1 個，狀態 0 個） |
-| [第 53 章　其他權利及給付](ch53-翻译.md) | MISCELLANEOUS RIGHTS AND BENEFITS | §1030–§1060c | 翻譯中（19／44），下一條 §1044e |
+| [第 53 章　其他權利及給付](ch53-翻译.md) | MISCELLANEOUS RIGHTS AND BENEFITS | §1030–§1060c | 翻譯中（21／44），下一條 §1045 |
 | 第 54 章　軍需品商店及軍人福利社之福利 | COMMISSARY AND EXCHANGE BENEFITS | §1061–§1066 | 待翻譯 |
