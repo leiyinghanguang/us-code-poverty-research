@@ -131,6 +131,11 @@
 | [`ch98-翻译.md`](ch98-翻译.md) | CHAPTER 98 — DEPARTMENT OF AGRICULTURE REORGANIZATION（第 98 章 — 農業部改組），§6901–§7035（58 個正文條目，8 個狀態條目） |
 | [`ch99-翻译.md`](ch99-翻译.md) | CHAPTER 99 — SHEEP PROMOTION, RESEARCH, AND INFORMATION（第 99 章 — 綿羊推廣、研究及資訊），§7101–§7111 |
 | [`ch100-翻译.md`](ch100-翻译.md) | CHAPTER 100 — AGRICULTURAL MARKET TRANSITION（第 100 章 — 農業市場轉型），§7201–§7334（47 個正文條目，3 個狀態條目） |
+| [`ch101-翻译.md`](ch101-翻译.md) | CHAPTER 101 — AGRICULTURAL PROMOTION（第 101 章 — 農業推廣），§7401–§7491 |
+| [`ch102-翻译.md`](ch102-翻译.md) | CHAPTER 102 — EMERGENCY FOOD ASSISTANCE（第 102 章 — 緊急糧食援助），§7501–§7518 |
+| [`ch103-翻译.md`](ch103-翻译.md) | CHAPTER 103 — AGRICULTURAL RESEARCH, EXTENSION, AND EDUCATION REFORM（第 103 章 — 農業研究、推廣及教育改革），§7601–§7672（31 個正文條目，5 個狀態條目） |
+| [`ch104-翻译.md`](ch104-翻译.md) | CHAPTER 104 — PLANT PROTECTION（第 104 章 — 植物保護），§7701–§7786（38 個正文條目，1 個狀態條目） |
+| [`ch105-翻译.md`](ch105-翻译.md) | CHAPTER 105 — HASS AVOCADO PROMOTION, RESEARCH, AND INFORMATION（第 105 章 — 哈斯酪梨推廣、研究及資訊），§7801–§7813 |
 
 ## 進度
 
@@ -246,4 +251,10 @@
 - [x] 第 97 章（§6801–§6814）：已翻譯並上傳。
 - [x] 第 98 章（§6901–§7035）：已翻譯並上傳。
 - [x] 第 99 章（§7101–§7111）：已翻譯並上傳。
-- [ ] 第 100 章（§7201–§7334）：已上傳 §7201–§7318，下一批自 §7331 起。
+- [x] 第 100 章（§7201–§7334）：已翻譯並上傳。
+- [x] 第 101 章（§7401–§7491）：已翻譯並上傳。
+- [x] 第 102 章（§7501–§7518）：已翻譯並上傳。
+- [x] 第 103 章（§7601–§7672）：已翻譯並上傳。
+- [x] 第 104 章（§7701–§7786）：已翻譯並上傳。
+- [x] 第 105 章（§7801–§7813）：已翻譯並上傳。
+- [ ] 第 106 章（自 §7901 起）：待翻譯。
