@@ -109,6 +109,8 @@
 | [`ch76-翻译.md`](ch76-翻译.md) | CHAPTER 76 — DAIRY RESEARCH AND PROMOTION（第 76 章 — 乳品研究及推廣），§4501–§4553 |
 | [`ch77-翻译.md`](ch77-翻译.md) | CHAPTER 77 — HONEY RESEARCH, PROMOTION, AND CONSUMER INFORMATION（第 77 章 — 蜂蜜研究、推廣及消費者資訊），§4601–§4613 |
 | [`ch78-翻译.md`](ch78-翻译.md) | CHAPTER 78 — AGRICULTURAL PRODUCTIVITY RESEARCH（第 78 章 — 農業生產力研究），§4701–§4710（無正文條文） |
+| [`ch79-翻译.md`](ch79-翻译.md) | CHAPTER 79 — PORK PROMOTION, RESEARCH, AND CONSUMER INFORMATION（第 79 章 — 豬肉推廣、研究及消費者資訊），§4801–§4819 |
+| [`ch80-翻译.md`](ch80-翻译.md) | CHAPTER 80 — WATERMELON RESEARCH AND PROMOTION（第 80 章 — 西瓜研究及推廣），§4901–§4916 |
 
 ## 進度
 
@@ -203,4 +205,6 @@
 - [x] 第 76 章（§4501–§4553）：已翻譯並上傳。
 - [x] 第 77 章（§4601–§4613）：已翻譯並上傳。
 - [x] 第 78 章（§4701–§4710）：已翻譯並上傳（無正文條文）。
-- [ ] 第 79 章（自 §4801 起）：待翻譯。
+- [x] 第 79 章（§4801–§4819）：已翻譯並上傳。
+- [x] 第 80 章（§4901–§4916）：已翻譯並上傳。
+- [ ] 第 81 章（自 §5001 起）：待翻譯。
