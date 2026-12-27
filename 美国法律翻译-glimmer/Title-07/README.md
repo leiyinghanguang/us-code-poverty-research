@@ -43,6 +43,13 @@
 | [`ch19-翻译.md`](ch19-翻译.md) | CHAPTER 19 — COTTON STATISTICS AND ESTIMATES（第 19 章 — 棉花統計及估計），§471–§476（12 個正文條目，1 個狀態條目） |
 | [`ch20-翻译.md`](ch20-翻译.md) | CHAPTER 20 — DUMPING OR DESTRUCTION OF INTERSTATE PRODUCE（第 20 章 — 州際農產品之傾倒或銷毀），§491–§497（6 個正文條目，1 個狀態條目） |
 | [`ch20A-翻译.md`](ch20A-翻译.md) | CHAPTER 20A — PERISHABLE AGRICULTURAL COMMODITIES（第 20A 章 — 易腐農產品），§499a–§499t（19 個正文條目，2 個狀態條目） |
+| [`ch21-翻译.md`](ch21-翻译.md) | CHAPTER 21 — TOBACCO STATISTICS（第 21 章 — 菸草統計），§501–§509（8 個正文條目，1 個狀態條目） |
+| [`ch21A-翻译.md`](ch21A-翻译.md) | CHAPTER 21A — TOBACCO INSPECTION（第 21A 章 — 菸草檢驗），§511–§511s（19 個正文條目，1 個狀態條目） |
+| [`ch21B-翻译.md`](ch21B-翻译.md) | CHAPTER 21B — TOBACCO CONTROL（第 21B 章 — 菸草管制），§515–§517（無正文條文） |
+| [`ch21C-翻译.md`](ch21C-翻译.md) | CHAPTER 21C — TOBACCO REFORM（第 21C 章 — 菸草改革），§518–§519a |
+| [`ch22-翻译.md`](ch22-翻译.md) | CHAPTER 22 — AGRICULTURAL MARKETING（第 22 章 — 農產品行銷），§521–§535（無正文條文） |
+| [`ch23-翻译.md`](ch23-翻译.md) | CHAPTER 23 — FOREIGN AGRICULTURAL SERVICE（第 23 章 — 海外農業局），§541–§545（無正文條文） |
+| [`ch24-翻译.md`](ch24-翻译.md) | CHAPTER 24 — PERISHABLE AGRICULTURAL COMMODITIES（第 24 章 — 易腐農產品），§551–§568（無正文條文） |
 
 ## 進度
 
@@ -71,4 +78,11 @@
 - [x] 第 19 章（§471–§476）：已翻譯並上傳。
 - [x] 第 20 章（§491–§497）：已翻譯並上傳。
 - [x] 第 20A 章（§499a–§499t）：已翻譯並上傳。
-- [ ] 第 21 章（自 §501 起）：待翻譯。
+- [x] 第 21 章（§501–§509）：已翻譯並上傳。
+- [x] 第 21A 章（§511–§511s）：已翻譯並上傳。
+- [x] 第 21B 章（§515–§517）：已翻譯並上傳（無正文條文）。
+- [x] 第 21C 章（§518–§519a）：已翻譯並上傳。
+- [x] 第 22 章（§521–§535）：已翻譯並上傳（無正文條文）。
+- [x] 第 23 章（§541–§545）：已翻譯並上傳（無正文條文）。
+- [x] 第 24 章（§551–§568）：已翻譯並上傳（無正文條文）。
+- [ ] 第 25 章（自 §581 起）：待翻譯。
