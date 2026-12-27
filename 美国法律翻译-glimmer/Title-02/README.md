@@ -42,6 +42,8 @@
 | [`ch16-翻译.md`](ch16-翻译.md) | CHAPTER 16 — CONGRESSIONAL MAILING STANDARDS（第 16 章 — 國會郵寄標準），§501–§506 |
 | [`ch17-翻译.md`](ch17-翻译.md) | CHAPTER 17 — CONGRESSIONAL BUDGET OFFICE（第 17 章 — 國會預算辦公室），§601–§613（13 個正文條目，1 個狀態條目） |
 | [`ch17A-翻译.md`](ch17A-翻译.md) | CHAPTER 17A — CONGRESSIONAL BUDGET AND FISCAL OPERATIONS（第 17A 章 — 國會預算及財政運作），§621–§665e（39 個正文條目，2 個狀態條目） |
+| [`ch17B-翻译.md`](ch17B-翻译.md) | CHAPTER 17B — IMPOUNDMENT CONTROL（第 17B 章 — 撥款扣留之管制），§681–§692（8 個正文條目，1 個狀態條目） |
+| [`ch18-翻译.md`](ch18-翻译.md) | CHAPTER 18 — LEGISLATIVE PERSONNEL FINANCIAL DISCLOSURE REQUIREMENTS（第 18 章 — 立法部門人員財務揭露要求），§701–§709（無正文條文） |
 
 ## 進度
 
@@ -69,4 +71,6 @@
 - [x] 第 16 章（§501–§506）：已翻譯並上傳。
 - [x] 第 17 章（§601–§613）：已翻譯並上傳。
 - [x] 第 17A 章（§621–§665e）：已翻譯並上傳。
-- [ ] 第 17B 章（自 §681 起）：待翻譯。
+- [x] 第 17B 章（§681–§692）：已翻譯並上傳。
+- [x] 第 18 章（§701–§709）：已翻譯並上傳（無正文條文）。
+- [ ] 第 19 章（自 §801 起）：待翻譯。
