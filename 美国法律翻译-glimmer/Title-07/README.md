@@ -52,6 +52,7 @@
 | [`ch24-翻译.md`](ch24-翻译.md) | CHAPTER 24 — PERISHABLE AGRICULTURAL COMMODITIES（第 24 章 — 易腐農產品），§551–§568（無正文條文） |
 | [`ch25-翻译.md`](ch25-翻译.md) | CHAPTER 25 — EXPORT STANDARDS FOR APPLES（第 25 章 — 蘋果出口標準），§581–§590a |
 | [`ch25A-翻译.md`](ch25A-翻译.md) | CHAPTER 25A — EXPORT STANDARDS FOR GRAPES AND PLUMS（第 25A 章 — 葡萄及李子出口標準），§591–§599 |
+| [`ch26-翻译.md`](ch26-翻译.md) | CHAPTER 26 — AGRICULTURAL ADJUSTMENT（第 26 章 — 農業調整），§601–§659（35 個正文條目，13 個狀態條目） |
 
 ## 進度
 
@@ -89,4 +90,4 @@
 - [x] 第 24 章（§551–§568）：已翻譯並上傳（無正文條文）。
 - [x] 第 25 章（§581–§590a）：已翻譯並上傳。
 - [x] 第 25A 章（§591–§599）：已翻譯並上傳。
-- [ ] 第 26 章（自 §601 起）：待翻譯。
+- [ ] 第 26 章（§601–§659）：已上傳 §601–§608b，下一批自 §608c 起。
