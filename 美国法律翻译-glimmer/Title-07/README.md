@@ -35,6 +35,10 @@
 | [`ch11-翻译.md`](ch11-翻译.md) | CHAPTER 11 — HONEYBEES（第 11 章 — 蜜蜂），§281–§286 |
 | [`ch12-翻译.md`](ch12-翻译.md) | CHAPTER 12 — ASSOCIATIONS OF AGRICULTURAL PRODUCTS PRODUCERS（第 12 章 — 農產品生產者協會），§291–§292 |
 | [`ch13-翻译.md`](ch13-翻译.md) | CHAPTER 13 — AGRICULTURAL AND MECHANICAL COLLEGES（第 13 章 — 農工學院），§301–§349（26 個正文條目，9 個狀態條目） |
+| [`ch14-翻译.md`](ch14-翻译.md) | CHAPTER 14 — AGRICULTURAL EXPERIMENT STATIONS（第 14 章 — 農業試驗站），§361–§390d（23 個正文條目，15 個狀態條目） |
+| [`ch15-翻译.md`](ch15-翻译.md) | CHAPTER 15 — BUREAU OF ANIMAL INDUSTRY（第 15 章 — 畜牧局），§391–§399（7 個正文條目，3 個狀態條目） |
+| [`ch16-翻译.md`](ch16-翻译.md) | CHAPTER 16 — BUREAU OF DAIRY INDUSTRY（第 16 章 — 乳業局），§401–§404 |
+| [`ch17-翻译.md`](ch17-翻译.md) | CHAPTER 17 — MISCELLANEOUS MATTERS（第 17 章 — 雜項事務），§411–§450l（無正文條文） |
 
 ## 進度
 
@@ -55,4 +59,8 @@
 - [x] 第 11 章（§281–§286）：已翻譯並上傳。
 - [x] 第 12 章（§291–§292）：已翻譯並上傳。
 - [x] 第 13 章（§301–§349）：已翻譯並上傳。
-- [ ] 第 14 章（自 §361 起）：待翻譯。
+- [x] 第 14 章（§361–§390d）：已翻譯並上傳。
+- [x] 第 15 章（§391–§399）：已翻譯並上傳。
+- [x] 第 16 章（§401–§404）：已翻譯並上傳。
+- [x] 第 17 章（§411–§450l）：已翻譯並上傳（無正文條文）。
+- [ ] 第 18 章（自 §451 起）：待翻譯。
