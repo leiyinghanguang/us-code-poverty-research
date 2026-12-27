@@ -111,6 +111,9 @@
 | [`ch78-翻译.md`](ch78-翻译.md) | CHAPTER 78 — AGRICULTURAL PRODUCTIVITY RESEARCH（第 78 章 — 農業生產力研究），§4701–§4710（無正文條文） |
 | [`ch79-翻译.md`](ch79-翻译.md) | CHAPTER 79 — PORK PROMOTION, RESEARCH, AND CONSUMER INFORMATION（第 79 章 — 豬肉推廣、研究及消費者資訊），§4801–§4819 |
 | [`ch80-翻译.md`](ch80-翻译.md) | CHAPTER 80 — WATERMELON RESEARCH AND PROMOTION（第 80 章 — 西瓜研究及推廣），§4901–§4916 |
+| [`ch81-翻译.md`](ch81-翻译.md) | CHAPTER 81 — NATIONAL COMMISSION ON AGRICULTURE AND RURAL DEVELOPMENT POLICY（第 81 章 — 全國農業及農村發展政策委員會），§5001–§5007（無正文條文） |
+| [`ch82-翻译.md`](ch82-翻译.md) | CHAPTER 82 — STATE AGRICULTURAL LOAN MEDIATION PROGRAMS（第 82 章 — 州農業貸款調解計畫），§5101–§5106 |
+| [`ch83-翻译.md`](ch83-翻译.md) | CHAPTER 83 — AGRICULTURAL COMPETITIVENESS AND TRADE（第 83 章 — 農業競爭力及貿易），§5201–§5235（7 個正文條目，3 個狀態條目） |
 
 ## 進度
 
@@ -207,4 +210,7 @@
 - [x] 第 78 章（§4701–§4710）：已翻譯並上傳（無正文條文）。
 - [x] 第 79 章（§4801–§4819）：已翻譯並上傳。
 - [x] 第 80 章（§4901–§4916）：已翻譯並上傳。
-- [ ] 第 81 章（自 §5001 起）：待翻譯。
+- [x] 第 81 章（§5001–§5007）：已翻譯並上傳（無正文條文）。
+- [x] 第 82 章（§5101–§5106）：已翻譯並上傳。
+- [x] 第 83 章（§5201–§5235）：已翻譯並上傳。
+- [ ] 第 84 章（自 §5301 起）：待翻譯。
