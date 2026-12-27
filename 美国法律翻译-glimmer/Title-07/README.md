@@ -125,6 +125,9 @@
 | [`ch92-翻译.md`](ch92-翻译.md) | CHAPTER 92 — SOYBEAN PROMOTION, RESEARCH, AND CONSUMER INFORMATION（第 92 章 — 大豆推廣、研究及消費者資訊），§6301–§6311 |
 | [`ch93-翻译.md`](ch93-翻译.md) | CHAPTER 93 — PROCESSOR-FUNDED MILK PROMOTION PROGRAM（第 93 章 — 加工業者出資之牛乳推廣計畫），§6401–§6417 |
 | [`ch94-翻译.md`](ch94-翻译.md) | CHAPTER 94 — ORGANIC CERTIFICATION（第 94 章 — 有機認證），§6501–§6524 |
+| [`ch95-翻译.md`](ch95-翻译.md) | CHAPTER 95 — RURAL REVITALIZATION THROUGH FORESTRY（第 95 章 — 透過林業振興農村），§6601–§6617 |
+| [`ch96-翻译.md`](ch96-翻译.md) | CHAPTER 96 — GLOBAL CLIMATE CHANGE（第 96 章 — 全球氣候變遷），§6701–§6712（10 個正文條目，2 個狀態條目） |
+| [`ch97-翻译.md`](ch97-翻译.md) | CHAPTER 97 — FRESH CUT FLOWERS AND FRESH CUT GREENS PROMOTION AND INFORMATION（第 97 章 — 鮮切花及鮮切葉推廣及資訊），§6801–§6814 |
 
 ## 進度
 
@@ -235,4 +238,7 @@
 - [x] 第 92 章（§6301–§6311）：已翻譯並上傳。
 - [x] 第 93 章（§6401–§6417）：已翻譯並上傳。
 - [x] 第 94 章（§6501–§6524）：已翻譯並上傳。
-- [ ] 第 95 章（自 §6601 起）：待翻譯。
+- [x] 第 95 章（§6601–§6617）：已翻譯並上傳。
+- [x] 第 96 章（§6701–§6712）：已翻譯並上傳。
+- [x] 第 97 章（§6801–§6814）：已翻譯並上傳。
+- [ ] 第 98 章（自 §6901 起）：待翻譯。
