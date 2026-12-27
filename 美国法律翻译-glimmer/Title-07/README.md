@@ -106,6 +106,9 @@
 | [`ch73-翻译.md`](ch73-翻译.md) | CHAPTER 73 — FARMLAND PROTECTION POLICY（第 73 章 — 農地保護政策），§4201–§4209 |
 | [`ch74-翻译.md`](ch74-翻译.md) | CHAPTER 74 — FLORAL RESEARCH AND CONSUMER INFORMATION（第 74 章 — 花卉研究及消費者資訊），§4301–§4319 |
 | [`ch75-翻译.md`](ch75-翻译.md) | CHAPTER 75 — INTERNATIONAL CARRIAGE OF PERISHABLE FOODSTUFFS（第 75 章 — 易腐食品之國際運輸），§4401–§4406 |
+| [`ch76-翻译.md`](ch76-翻译.md) | CHAPTER 76 — DAIRY RESEARCH AND PROMOTION（第 76 章 — 乳品研究及推廣），§4501–§4553 |
+| [`ch77-翻译.md`](ch77-翻译.md) | CHAPTER 77 — HONEY RESEARCH, PROMOTION, AND CONSUMER INFORMATION（第 77 章 — 蜂蜜研究、推廣及消費者資訊），§4601–§4613 |
+| [`ch78-翻译.md`](ch78-翻译.md) | CHAPTER 78 — AGRICULTURAL PRODUCTIVITY RESEARCH（第 78 章 — 農業生產力研究），§4701–§4710（無正文條文） |
 
 ## 進度
 
@@ -197,4 +200,7 @@
 - [x] 第 73 章（§4201–§4209）：已翻譯並上傳。
 - [x] 第 74 章（§4301–§4319）：已翻譯並上傳。
 - [x] 第 75 章（§4401–§4406）：已翻譯並上傳。
-- [ ] 第 76 章（自 §4501 起）：待翻譯。
+- [x] 第 76 章（§4501–§4553）：已翻譯並上傳。
+- [x] 第 77 章（§4601–§4613）：已翻譯並上傳。
+- [x] 第 78 章（§4701–§4710）：已翻譯並上傳（無正文條文）。
+- [ ] 第 79 章（自 §4801 起）：待翻譯。
