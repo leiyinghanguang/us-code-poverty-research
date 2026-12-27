@@ -85,6 +85,8 @@
 | [`ch53-翻译.md`](ch53-翻译.md) | CHAPTER 53 — COTTON RESEARCH AND PROMOTION（第 53 章 — 棉花研究及推廣），§2101–§2122（21 個正文條目，1 個狀態條目） |
 | [`ch54-翻译.md`](ch54-翻译.md) | CHAPTER 54 — TRANSPORTATION, SALE, AND HANDLING OF CERTAIN ANIMALS（第 54 章 — 特定動物之運輸、出售及處理），§2131–§2160（29 個正文條目，2 個狀態條目） |
 | [`ch55-翻译.md`](ch55-翻译.md) | CHAPTER 55 — DEPARTMENT OF AGRICULTURE（第 55 章 — 農業部），§2201–§2279l（153 個正文條目，10 個狀態條目） |
+| [`ch55A-翻译.md`](ch55A-翻译.md) | CHAPTER 55A — DEPARTMENT OF AGRICULTURE ADVISORY COMMITTEES（第 55A 章 — 農業部諮詢委員會），§2281–§2289（5 個正文條目，2 個狀態條目） |
+| [`ch56-翻译.md`](ch56-翻译.md) | CHAPTER 56 — UNFAIR TRADE PRACTICES AFFECTING PRODUCERS OF AGRICULTURAL PRODUCTS（第 56 章 — 影響農產品生產者之不公平交易行為），§2301–§2306 |
 
 ## 進度
 
@@ -155,4 +157,6 @@
 - [x] 第 53 章（§2101–§2122）：已翻譯並上傳。
 - [x] 第 54 章（§2131–§2160）：已翻譯並上傳。
 - [x] 第 55 章（§2201–§2279l）：已翻譯並上傳。
-- [ ] 第 55A 章（自 §2281 起）：待翻譯。
+- [x] 第 55A 章（§2281–§2289）：已翻譯並上傳。
+- [x] 第 56 章（§2301–§2306）：已翻譯並上傳。
+- [ ] 第 57 章（自 §2321 起）：待翻譯。
