@@ -70,6 +70,7 @@
 | [`ch38-翻译.md`](ch38-翻译.md) | CHAPTER 38 — DISTRIBUTION AND MARKETING OF AGRICULTURAL PRODUCTS（第 38 章 — 農產品之分配及行銷），§1621–§1639s（58 個正文條目，5 個狀態條目） |
 | [`ch39-翻译.md`](ch39-翻译.md) | CHAPTER 39 — STABILIZATION OF INTERNATIONAL WHEAT MARKET（第 39 章 — 國際小麥市場之穩定），§1641–§1642 |
 | [`ch40-翻译.md`](ch40-翻译.md) | CHAPTER 40 — HALOGETON GLOMERATUS CONTROL（第 40 章 — 鹽生草（Halogeton glomeratus）之防治），§1651–§1656（無正文條文） |
+| [`ch41-翻译.md`](ch41-翻译.md) | CHAPTER 41 — FOOD FOR PEACE（第 41 章 — 糧食促進和平），§1691–§1738r（69 個正文條目，20 個狀態條目） |
 
 ## 進度
 
@@ -125,4 +126,4 @@
 - [x] 第 38 章（§1621–§1639s）：已翻譯並上傳。
 - [x] 第 39 章（§1641–§1642）：已翻譯並上傳。
 - [x] 第 40 章（§1651–§1656）：已翻譯並上傳（無正文條文）。
-- [ ] 第 41 章（自 §1691 起）：待翻譯。
+- [ ] 第 41 章（§1691–§1738r）：已上傳 §1691–§1728b，下一批自 §1731 起。
