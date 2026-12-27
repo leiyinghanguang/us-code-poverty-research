@@ -83,6 +83,7 @@
 | [`ch51-翻译.md`](ch51-翻译.md) | CHAPTER 51 — SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM（第 51 章 — 補充營養援助計畫），§2011–§2036d（32 個正文條目，2 個狀態條目） |
 | [`ch52-翻译.md`](ch52-翻译.md) | CHAPTER 52 — FARM LABOR CONTRACTOR REGISTRATION（第 52 章 — 農場勞務承包人登記），§2041–§2055（無正文條文） |
 | [`ch53-翻译.md`](ch53-翻译.md) | CHAPTER 53 — COTTON RESEARCH AND PROMOTION（第 53 章 — 棉花研究及推廣），§2101–§2122（21 個正文條目，1 個狀態條目） |
+| [`ch54-翻译.md`](ch54-翻译.md) | CHAPTER 54 — TRANSPORTATION, SALE, AND HANDLING OF CERTAIN ANIMALS（第 54 章 — 特定動物之運輸、出售及處理），§2131–§2160（29 個正文條目，2 個狀態條目） |
 
 ## 進度
 
@@ -151,4 +152,5 @@
 - [x] 第 51 章（§2011–§2036d）：已翻譯並上傳。
 - [x] 第 52 章（§2041–§2055）：已翻譯並上傳（無正文條文）。
 - [x] 第 53 章（§2101–§2122）：已翻譯並上傳。
-- [ ] 第 54 章（自 §2131 起）：待翻譯。
+- [x] 第 54 章（§2131–§2160）：已翻譯並上傳。
+- [ ] 第 55 章（自 §2201 起）：待翻譯。
