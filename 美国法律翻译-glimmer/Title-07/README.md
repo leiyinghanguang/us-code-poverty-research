@@ -130,6 +130,7 @@
 | [`ch97-翻译.md`](ch97-翻译.md) | CHAPTER 97 — FRESH CUT FLOWERS AND FRESH CUT GREENS PROMOTION AND INFORMATION（第 97 章 — 鮮切花及鮮切葉推廣及資訊），§6801–§6814 |
 | [`ch98-翻译.md`](ch98-翻译.md) | CHAPTER 98 — DEPARTMENT OF AGRICULTURE REORGANIZATION（第 98 章 — 農業部改組），§6901–§7035（58 個正文條目，8 個狀態條目） |
 | [`ch99-翻译.md`](ch99-翻译.md) | CHAPTER 99 — SHEEP PROMOTION, RESEARCH, AND INFORMATION（第 99 章 — 綿羊推廣、研究及資訊），§7101–§7111 |
+| [`ch100-翻译.md`](ch100-翻译.md) | CHAPTER 100 — AGRICULTURAL MARKET TRANSITION（第 100 章 — 農業市場轉型），§7201–§7334（47 個正文條目，3 個狀態條目） |
 
 ## 進度
 
@@ -245,4 +246,4 @@
 - [x] 第 97 章（§6801–§6814）：已翻譯並上傳。
 - [x] 第 98 章（§6901–§7035）：已翻譯並上傳。
 - [x] 第 99 章（§7101–§7111）：已翻譯並上傳。
-- [ ] 第 100 章（自 §7201 起）：待翻譯。
+- [ ] 第 100 章（§7201–§7334）：已上傳 §7201–§7218，下一批自 §7231 起。
