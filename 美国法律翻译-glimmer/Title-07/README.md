@@ -88,6 +88,8 @@
 | [`ch55A-翻译.md`](ch55A-翻译.md) | CHAPTER 55A — DEPARTMENT OF AGRICULTURE ADVISORY COMMITTEES（第 55A 章 — 農業部諮詢委員會），§2281–§2289（5 個正文條目，2 個狀態條目） |
 | [`ch56-翻译.md`](ch56-翻译.md) | CHAPTER 56 — UNFAIR TRADE PRACTICES AFFECTING PRODUCERS OF AGRICULTURAL PRODUCTS（第 56 章 — 影響農產品生產者之不公平交易行為），§2301–§2306 |
 | [`ch57-翻译.md`](ch57-翻译.md) | CHAPTER 57 — PLANT VARIETY PROTECTION（第 57 章 — 植物品種保護），§2321–§2583（62 個正文條目，4 個狀態條目） |
+| [`ch58-翻译.md`](ch58-翻译.md) | CHAPTER 58 — POTATO RESEARCH AND PROMOTION（第 58 章 — 馬鈴薯研究及推廣），§2611–§2627 |
+| [`ch59-翻译.md`](ch59-翻译.md) | CHAPTER 59 — RURAL FIRE PROTECTION, DEVELOPMENT, AND SMALL FARM RESEARCH AND EDUCATION（第 59 章 — 農村防火、發展及小型農場研究與教育），§2651–§2671（10 個正文條目，4 個狀態條目） |
 
 ## 進度
 
@@ -161,4 +163,6 @@
 - [x] 第 55A 章（§2281–§2289）：已翻譯並上傳。
 - [x] 第 56 章（§2301–§2306）：已翻譯並上傳。
 - [x] 第 57 章（§2321–§2583）：已翻譯並上傳。
-- [ ] 第 58 章（自 §2611 起）：待翻譯。
+- [x] 第 58 章（§2611–§2627）：已翻譯並上傳。
+- [x] 第 59 章（§2651–§2671）：已翻譯並上傳。
+- [ ] 第 60 章（自 §2701 起）：待翻譯。
