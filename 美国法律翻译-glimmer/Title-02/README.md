@@ -22,6 +22,7 @@
 | `ch02-翻译.md` | CHAPTER 2 — ORGANIZATION OF CONGRESS（第 2 章 — 國會之組織），§21–§30b（§25b 已廢止、§§29b、29c 遺漏、§29d 已移轉） |
 | `ch03-翻译.md` | CHAPTER 3 — COMPENSATION AND ALLOWANCES OF MEMBERS（第 3 章 — 國會議員之薪酬與津貼），§31–§59h（本章無正文條文，全為移轉、廢止或遺漏標記） |
 | `ch04-翻译.md` | CHAPTER 4 — OFFICERS AND EMPLOYEES OF SENATE AND HOUSE OF REPRESENTATIVES（第 4 章 — 參眾兩院之職員與雇員），§60–§130l（本章無正文條文，全為移轉、廢止或遺漏標記） |
+| [`ch05-翻译.md`](ch05-翻译.md) | CHAPTER 5 — LIBRARY OF CONGRESS（第 5 章 — 國會圖書館），§131–§140（分批上傳，20 個正文條目，5 個廢止或遺漏條目） |
 
 ## 進度
 
@@ -29,3 +30,4 @@
 - [x] 第 2 章（§21–§30b）：已翻譯並上傳。
 - [x] 第 3 章（§31–§59h）：已翻譯並上傳（無正文條文）。
 - [x] 第 4 章（§60–§130l）：已翻譯並上傳（無正文條文）。
+- [ ] 第 5 章（§131–§186）：已翻譯並上傳至 §140，下次自 §141 起。
