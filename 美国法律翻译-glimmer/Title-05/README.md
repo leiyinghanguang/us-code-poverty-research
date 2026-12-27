@@ -86,6 +86,8 @@
 | [`ch95-翻译.md`](ch95-翻译.md) | CHAPTER 95 — PERSONNEL FLEXIBILITIES RELATING TO THE INTERNAL REVENUE SERVICE（第 95 章 — 國內稅收署人事彈性措施），§9501–§9510 |
 | [`ch96-翻译.md`](ch96-翻译.md) | CHAPTER 96 — PERSONNEL FLEXIBILITIES RELATING TO LAND MANAGEMENT AGENCIES（第 96 章 — 土地管理機關人事彈性措施），§9601–§9602 |
 | [`ch97-翻译.md`](ch97-翻译.md) | CHAPTER 97 — DEPARTMENT OF HOMELAND SECURITY（第 97 章 — 國土安全部），§9701 |
+| [`ch98-翻译.md`](ch98-翻译.md) | CHAPTER 98 — NATIONAL AERONAUTICS AND SPACE ADMINISTRATION（第 98 章 — 國家航空暨太空總署），§9801–§9815 |
+| [`ch99-翻译.md`](ch99-翻译.md) | CHAPTER 99 — DEPARTMENT OF DEFENSE PERSONNEL AUTHORITIES（第 99 章 — 國防部人事權限），§9901–§9905 |
 
 ## 進度
 
@@ -145,4 +147,6 @@
 - [x] 第 95 章（§9501–§9510）：已翻譯並上傳。
 - [x] 第 96 章（§9601–§9602）：已翻譯並上傳。
 - [x] 第 97 章（§9701）：已翻譯並上傳。
-- [ ] 第 98 章（自 §9801 起）：待翻譯。
+- [x] 第 98 章（§9801–§9815）：已翻譯並上傳。
+- [x] 第 99 章（§9901–§9905）：已翻譯並上傳。
+- [ ] 第 101 章（自 §10101 起）：待翻譯。
