@@ -34,6 +34,11 @@
 | [`ch13-翻译.md`](ch13-翻译.md) | CHAPTER 13 — SPECIAL AUTHORITY（第 13 章 — 特別權限），§1301–§1308（7 個正文條目，1 個狀態條目） |
 | [`ch14-翻译.md`](ch14-翻译.md) | CHAPTER 14 — AGENCY CHIEF HUMAN CAPITAL OFFICERS（第 14 章 — 機關人力資本長），§1401–§1402 |
 | [`ch15-翻译.md`](ch15-翻译.md) | CHAPTER 15 — POLITICAL ACTIVITY OF CERTAIN STATE AND LOCAL EMPLOYEES（第 15 章 — 若干州及地方雇員之政治活動），§1501–§1508 |
+| **第 III 編 — 雇員（PART III—EMPLOYEES）** | |
+| **A 分編　一般規定** | |
+| [`ch21-翻译.md`](ch21-翻译.md) | CHAPTER 21 — DEFINITIONS（第 21 章 — 定義），§2101–§2109 |
+| [`ch23-翻译.md`](ch23-翻译.md) | CHAPTER 23 — MERIT SYSTEM PRINCIPLES（第 23 章 — 功績制原則），§2301–§2307（6 個正文條目，1 個狀態條目） |
+| [`ch29-翻译.md`](ch29-翻译.md) | CHAPTER 29 — COMMISSIONS, OATHS, RECORDS, AND REPORTS（第 29 章 — 任命狀、宣誓、紀錄及報告），§2901–§2954 |
 
 ## 進度
 
@@ -51,4 +56,7 @@
 - [x] 第 13 章（§1301–§1308）：已翻譯並上傳。
 - [x] 第 14 章（§1401–§1402）：已翻譯並上傳。
 - [x] 第 15 章（§1501–§1508）：已翻譯並上傳。
-- [ ] 第 21 章（自 §2101 起）：待翻譯。
+- [x] 第 21 章（§2101–§2109）：已翻譯並上傳。
+- [x] 第 23 章（§2301–§2307）：已翻譯並上傳。
+- [x] 第 29 章（§2901–§2954）：已翻譯並上傳。
+- [ ] 第 31 章（自 §3101 起）：待翻譯。
