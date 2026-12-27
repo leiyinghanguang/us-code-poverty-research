@@ -4,7 +4,7 @@
 
 本卷依倉庫所存 Public Law 119-149 發布版翻譯。保留條號、項號及法源引文。編輯注及法典附註不逐字翻譯。中文譯文僅供學習與檢索參考，不具法律效力，請以英文原文為準。
 
-已上傳 832 個條目（正文 735 個，狀態 97 個）。本卷目錄隨翻譯進度增列。相同條號及合併列示之狀態條目，均依英文底本逐項計算。
+已上傳 839 個條目（正文 742 個，狀態 97 個）。本卷目錄隨翻譯進度增列。相同條號及合併列示之狀態條目，均依英文底本逐項計算。
 
 ## 章目錄與翻譯進度
 
@@ -51,4 +51,5 @@
 | [第 47A 章　軍事委員會](ch47A-翻译.md) | MILITARY COMMISSIONS | §948a–§950t | 已上傳 53 個條目（正文 53 個，狀態 0 個） |
 | [第 48 章　軍事矯正設施](ch48-翻译.md) | MILITARY CORRECTIONAL FACILITIES | §951–§956 | 已上傳 6 個條目（正文 6 個，狀態 0 個） |
 | [第 49 章　其他禁止事項及處罰](ch49-翻译.md) | MISCELLANEOUS PROHIBITIONS AND PENALTIES | §971–§989 | 已上傳 18 個條目（正文 17 個，狀態 1 個） |
-| 第 50 章　其他指揮責任 | MISCELLANEOUS COMMAND RESPONSIBILITIES | §991–§997 | 待翻譯 |
+| [第 50 章　其他指揮責任](ch50-翻译.md) | MISCELLANEOUS COMMAND RESPONSIBILITIES | §991–§997 | 已上傳 7 個條目（正文 7 個，狀態 0 個） |
+| 第 51 章　後備部隊留任與晉升之標準及程序 | RESERVE COMPONENTS: STANDARDS AND PROCEDURES FOR RETENTION AND PROMOTION | §1001 | 待翻譯 |
