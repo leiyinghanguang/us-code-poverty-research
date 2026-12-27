@@ -21,7 +21,7 @@
 | [第 9 章　雜項規定](ch09-翻译.md) | MISCELLANEOUS PROVISIONS | §351–§416 | 已上傳 1 個狀態條目，無正文條文 |
 | [第 10 章　外國人登記](ch10-翻译.md) | ALIEN REGISTRATION | §451–§460 | 已上傳 1 個狀態條目，無正文條文 |
 | [第 11 章　國籍](ch11-翻译.md) | NATIONALITY | §501–§1006 | 已上傳 15 個狀態條目，無正文條文 |
-| [第 12 章　移民與國籍](ch12-翻译.md) | IMMIGRATION AND NATIONALITY | §1101–§1537 | 已至 §1181（22／232），下一條 §1182 |
+| [第 12 章　移民與國籍](ch12-翻译.md) | IMMIGRATION AND NATIONALITY | §1101–§1537 | 已至 §1182（23／232），下一條 §1182a to 1182c |
 | 第 13 章　移民歸化局 | IMMIGRATION AND NATURALIZATION SERVICE | §1551–§1574 | 待翻譯 |
 | 第 14 章　對外國人享有福利及公共給付之限制 | RESTRICTING WELFARE AND PUBLIC BENEFITS FOR ALIENS | §1601–§1646 | 待翻譯 |
 | 第 15 章　加強邊境安全及簽證入境改革 | ENHANCED BORDER SECURITY AND VISA ENTRY REFORM | §1701–§1778 | 待翻譯 |
