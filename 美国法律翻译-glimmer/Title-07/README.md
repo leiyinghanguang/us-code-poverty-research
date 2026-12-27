@@ -39,6 +39,9 @@
 | [`ch15-翻译.md`](ch15-翻译.md) | CHAPTER 15 — BUREAU OF ANIMAL INDUSTRY（第 15 章 — 畜牧局），§391–§399（7 個正文條目，3 個狀態條目） |
 | [`ch16-翻译.md`](ch16-翻译.md) | CHAPTER 16 — BUREAU OF DAIRY INDUSTRY（第 16 章 — 乳業局），§401–§404 |
 | [`ch17-翻译.md`](ch17-翻译.md) | CHAPTER 17 — MISCELLANEOUS MATTERS（第 17 章 — 雜項事務），§411–§450l（無正文條文） |
+| [`ch18-翻译.md`](ch18-翻译.md) | CHAPTER 18 — COOPERATIVE MARKETING（第 18 章 — 合作行銷），§451–§457 |
+| [`ch19-翻译.md`](ch19-翻译.md) | CHAPTER 19 — COTTON STATISTICS AND ESTIMATES（第 19 章 — 棉花統計及估計），§471–§476（12 個正文條目，1 個狀態條目） |
+| [`ch20-翻译.md`](ch20-翻译.md) | CHAPTER 20 — DUMPING OR DESTRUCTION OF INTERSTATE PRODUCE（第 20 章 — 州際農產品之傾倒或銷毀），§491–§497（6 個正文條目，1 個狀態條目） |
 
 ## 進度
 
@@ -63,4 +66,7 @@
 - [x] 第 15 章（§391–§399）：已翻譯並上傳。
 - [x] 第 16 章（§401–§404）：已翻譯並上傳。
 - [x] 第 17 章（§411–§450l）：已翻譯並上傳（無正文條文）。
-- [ ] 第 18 章（自 §451 起）：待翻譯。
+- [x] 第 18 章（§451–§457）：已翻譯並上傳。
+- [x] 第 19 章（§471–§476）：已翻譯並上傳。
+- [x] 第 20 章（§491–§497）：已翻譯並上傳。
+- [ ] 第 20A 章（自 §499a 起）：待翻譯。
