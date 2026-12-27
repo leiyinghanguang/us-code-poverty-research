@@ -32,6 +32,12 @@
 | [`ch09B-翻译.md`](ch09B-翻译.md) | CHAPTER 9B — LEGISLATIVE CLASSIFICATION OFFICE（第 9B 章 — 立法分類辦公室），§286–§286g（無正文條文） |
 | [`ch09C-翻译.md`](ch09C-翻译.md) | CHAPTER 9C — OFFICE OF PARLIAMENTARIAN OF HOUSE OF REPRESENTATIVES（第 9C 章 — 眾議院議事顧問辦公室），§287–§287d |
 | [`ch09D-翻译.md`](ch09D-翻译.md) | CHAPTER 9D — OFFICE OF SENATE LEGAL COUNSEL（第 9D 章 — 參議院法律顧問辦公室），§288–§288n |
+| [`ch10-翻译.md`](ch10-翻译.md) | CHAPTER 10 — CLASSIFICATION OF EMPLOYEES OF HOUSE OF REPRESENTATIVES（第 10 章 — 眾議院雇員之職位分類），§291–§303（12 個正文條目，2 個狀態條目） |
+| [`ch10A-翻译.md`](ch10A-翻译.md) | CHAPTER 10A — PAYROLL ADMINISTRATION IN HOUSE OF REPRESENTATIVES（第 10A 章 — 眾議院薪資管理），§331–§336（無正文條文） |
+| [`ch11-翻译.md`](ch11-翻译.md) | CHAPTER 11 — CITIZENS' COMMISSION ON PUBLIC SERVICE AND COMPENSATION（第 11 章 — 公共服務與薪酬公民委員會），§351–§364（14 個正文條目，1 個狀態條目） |
+| [`ch12-翻译.md`](ch12-翻译.md) | CHAPTER 12 — CONTESTED ELECTIONS（第 12 章 — 選舉爭訟），§381–§396 |
+| [`ch13-翻译.md`](ch13-翻译.md) | CHAPTER 13 — JOINT COMMITTEE ON CONGRESSIONAL OPERATIONS（第 13 章 — 國會運作聯席委員會），§411–§417（無正文條文） |
+| [`ch14-翻译.md`](ch14-翻译.md) | CHAPTER 14 — FEDERAL ELECTION CAMPAIGNS（第 14 章 — 聯邦選舉競選活動），§431–§457（無正文條文） |
 
 ## 進度
 
@@ -49,4 +55,10 @@
 - [x] 第 9B 章（§286–§286g）：已翻譯並上傳（無正文條文）。
 - [x] 第 9C 章（§287–§287d）：已翻譯並上傳。
 - [x] 第 9D 章（§288–§288n）：已翻譯並上傳。
-- [ ] 第 10 章（自 §291 起）：待翻譯。
+- [x] 第 10 章（§291–§303）：已翻譯並上傳。
+- [x] 第 10A 章（§331–§336）：已翻譯並上傳（無正文條文）。
+- [x] 第 11 章（§351–§364）：已翻譯並上傳。
+- [x] 第 12 章（§381–§396）：已翻譯並上傳。
+- [x] 第 13 章（§411–§417）：已翻譯並上傳（無正文條文）。
+- [x] 第 14 章（§431–§457）：已翻譯並上傳（無正文條文）。
+- [ ] 第 15 章（自 §471 起）：待翻譯。
