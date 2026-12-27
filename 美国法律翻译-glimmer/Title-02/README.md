@@ -23,6 +23,10 @@
 | `ch03-翻译.md` | CHAPTER 3 — COMPENSATION AND ALLOWANCES OF MEMBERS（第 3 章 — 國會議員之薪酬與津貼），§31–§59h（本章無正文條文，全為移轉、廢止或遺漏標記） |
 | `ch04-翻译.md` | CHAPTER 4 — OFFICERS AND EMPLOYEES OF SENATE AND HOUSE OF REPRESENTATIVES（第 4 章 — 參眾兩院之職員與雇員），§60–§130l（本章無正文條文，全為移轉、廢止或遺漏標記） |
 | [`ch05-翻译.md`](ch05-翻译.md) | CHAPTER 5 — LIBRARY OF CONGRESS（第 5 章 — 國會圖書館），§131–§186（全章，108 個正文條目，12 個廢止或遺漏條目） |
+| [`ch06-翻译.md`](ch06-翻译.md) | CHAPTER 6 — CONGRESSIONAL AND COMMITTEE PROCEDURE; INVESTIGATIONS（第 6 章 — 國會與委員會程序及調查），§190–§199（17 個正文條目，8 個狀態條目） |
+| [`ch07-翻译.md`](ch07-翻译.md) | CHAPTER 7 — CONTESTED ELECTIONS（第 7 章 — 選舉爭訟），§201–§226（無正文條文） |
+| [`ch08-翻译.md`](ch08-翻译.md) | CHAPTER 8 — FEDERAL CORRUPT PRACTICES（第 8 章 — 聯邦選舉舞弊行為），§241–§256（無正文條文） |
+| [`ch08A-翻译.md`](ch08A-翻译.md) | CHAPTER 8A — REGULATION OF LOBBYING（第 8A 章 — 遊說之規範），§261–§270（無正文條文） |
 
 ## 進度
 
@@ -31,4 +35,8 @@
 - [x] 第 3 章（§31–§59h）：已翻譯並上傳（無正文條文）。
 - [x] 第 4 章（§60–§130l）：已翻譯並上傳（無正文條文）。
 - [x] 第 5 章（§131–§186）：已翻譯並上傳。
-- [ ] 第 6 章（自 §190 起）：待翻譯。
+- [x] 第 6 章（§190–§199）：已翻譯並上傳。
+- [x] 第 7 章（§201–§226）：已翻譯並上傳（無正文條文）。
+- [x] 第 8 章（§241–§256）：已翻譯並上傳（無正文條文）。
+- [x] 第 8A 章（§261–§270）：已翻譯並上傳（無正文條文）。
+- [ ] 第 9 章（自 §271 起）：待翻譯。
