@@ -25,6 +25,8 @@
 | [`ch05-翻译.md`](ch05-翻译.md) | CHAPTER 5 — ADMINISTRATIVE PROCEDURE（第 5 章 — 行政程序），§500–§596（46 個正文條目，1 個狀態條目） |
 | [`ch06-翻译.md`](ch06-翻译.md) | CHAPTER 6 — THE ANALYSIS OF REGULATORY FUNCTIONS（第 6 章 — 規管職能之分析），§601–§612 |
 | [`ch07-翻译.md`](ch07-翻译.md) | CHAPTER 7 — JUDICIAL REVIEW（第 7 章 — 司法審查），§701–§706 |
+| [`ch08-翻译.md`](ch08-翻译.md) | CHAPTER 8 — CONGRESSIONAL REVIEW OF AGENCY RULEMAKING（第 8 章 — 國會對機關規則制定之審查），§801–§808 |
+| [`ch09-翻译.md`](ch09-翻译.md) | CHAPTER 9 — EXECUTIVE REORGANIZATION（第 9 章 — 行政部門重組），§901–§913（12 個正文條目，1 個狀態條目） |
 
 ## 進度
 
@@ -34,4 +36,6 @@
 - [x] 第 5 章（§500–§596）：已翻譯並上傳。
 - [x] 第 6 章（§601–§612）：已翻譯並上傳。
 - [x] 第 7 章（§701–§706）：已翻譯並上傳。
-- [ ] 第 8 章（自 §801 起）：待翻譯。
+- [x] 第 8 章（§801–§808）：已翻譯並上傳。
+- [x] 第 9 章（§901–§913）：已翻譯並上傳。
+- [ ] 第 10 章（自 §1001 起）：待翻譯。
