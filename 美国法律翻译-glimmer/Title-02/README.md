@@ -27,6 +27,11 @@
 | [`ch07-翻译.md`](ch07-翻译.md) | CHAPTER 7 — CONTESTED ELECTIONS（第 7 章 — 選舉爭訟），§201–§226（無正文條文） |
 | [`ch08-翻译.md`](ch08-翻译.md) | CHAPTER 8 — FEDERAL CORRUPT PRACTICES（第 8 章 — 聯邦選舉舞弊行為），§241–§256（無正文條文） |
 | [`ch08A-翻译.md`](ch08A-翻译.md) | CHAPTER 8A — REGULATION OF LOBBYING（第 8A 章 — 遊說之規範），§261–§270（無正文條文） |
+| [`ch09-翻译.md`](ch09-翻译.md) | CHAPTER 9 — OFFICE OF LEGISLATIVE COUNSEL（第 9 章 — 立法顧問辦公室），§271–§282e（17 個正文條目，1 個狀態條目） |
+| [`ch09A-翻译.md`](ch09A-翻译.md) | CHAPTER 9A — OFFICE OF LAW REVISION COUNSEL（第 9A 章 — 法律修訂顧問辦公室），§285–§285g |
+| [`ch09B-翻译.md`](ch09B-翻译.md) | CHAPTER 9B — LEGISLATIVE CLASSIFICATION OFFICE（第 9B 章 — 立法分類辦公室），§286–§286g（無正文條文） |
+| [`ch09C-翻译.md`](ch09C-翻译.md) | CHAPTER 9C — OFFICE OF PARLIAMENTARIAN OF HOUSE OF REPRESENTATIVES（第 9C 章 — 眾議院議事顧問辦公室），§287–§287d |
+| [`ch09D-翻译.md`](ch09D-翻译.md) | CHAPTER 9D — OFFICE OF SENATE LEGAL COUNSEL（第 9D 章 — 參議院法律顧問辦公室），§288–§288n |
 
 ## 進度
 
@@ -39,4 +44,9 @@
 - [x] 第 7 章（§201–§226）：已翻譯並上傳（無正文條文）。
 - [x] 第 8 章（§241–§256）：已翻譯並上傳（無正文條文）。
 - [x] 第 8A 章（§261–§270）：已翻譯並上傳（無正文條文）。
-- [ ] 第 9 章（自 §271 起）：待翻譯。
+- [x] 第 9 章（§271–§282e）：已翻譯並上傳。
+- [x] 第 9A 章（§285–§285g）：已翻譯並上傳。
+- [x] 第 9B 章（§286–§286g）：已翻譯並上傳（無正文條文）。
+- [x] 第 9C 章（§287–§287d）：已翻譯並上傳。
+- [x] 第 9D 章（§288–§288n）：已翻譯並上傳。
+- [ ] 第 10 章（自 §291 起）：待翻譯。
