@@ -29,6 +29,7 @@
 | [`ch07A-翻译.md`](ch07A-翻译.md) | CHAPTER 7A — GOLDEN NEMATODE（第 7A 章 — 馬鈴薯金線蟲），§150–§150g（無正文條文） |
 | [`ch07B-翻译.md`](ch07B-翻译.md) | CHAPTER 7B — PLANT PESTS（第 7B 章 — 植物有害生物），§150aa–§150jj（無正文條文） |
 | [`ch08-翻译.md`](ch08-翻译.md) | CHAPTER 8 — NURSERY STOCK AND OTHER PLANTS AND PLANT PRODUCTS（第 8 章 — 苗木及其他植物與植物產品），§151–§167（無正文條文） |
+| [`ch08A-翻译.md`](ch08A-翻译.md) | CHAPTER 8A — RUBBER AND OTHER CRITICAL AGRICULTURAL MATERIALS（第 8A 章 — 橡膠及其他關鍵農業原料），§171–§178n（20 個正文條目，1 個狀態條目） |
 
 ## 進度
 
@@ -43,4 +44,5 @@
 - [x] 第 7A 章（§150–§150g）：已翻譯並上傳（無正文條文）。
 - [x] 第 7B 章（§150aa–§150jj）：已翻譯並上傳（無正文條文）。
 - [x] 第 8 章（§151–§167）：已翻譯並上傳（無正文條文）。
-- [ ] 第 8A 章（自 §171 起）：待翻譯。
+- [x] 第 8A 章（§171–§178n）：已翻譯並上傳。
+- [ ] 第 9 章（自 §181 起）：待翻譯。
