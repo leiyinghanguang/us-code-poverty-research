@@ -63,6 +63,7 @@
 | [`ch31-翻译.md`](ch31-翻译.md) | CHAPTER 31 — CAPITOL VISITOR CENTER（第 31 章 — 國會大廈訪客中心），§2201–§2281 |
 | [`ch41-翻译.md`](ch41-翻译.md) | CHAPTER 41 — CONGRESSIONAL OFFICERS AND ADMINISTRATION（第 41 章 — 國會職員及行政事務），§4101–§4132 |
 | [`ch43-翻译.md`](ch43-翻译.md) | CHAPTER 43 — CONGRESSIONAL COMMITTEES（第 43 章 — 國會委員會），§4301–§4338 |
+| [`ch45-翻译.md`](ch45-翻译.md) | CHAPTER 45 — CONGRESSIONAL PAY AND BENEFITS（第 45 章 — 國會薪酬與福利），§4501–§4595 |
 
 ## 進度
 
@@ -111,4 +112,5 @@
 - [x] 第 31 章（§2201–§2281）：已翻譯並上傳。
 - [x] 第 41 章（§4101–§4132）：已翻譯並上傳。
 - [x] 第 43 章（§4301–§4338）：已翻譯並上傳。
-- [ ] 第 45 章（自 §4501 起）：待翻譯。
+- [x] 第 45 章（§4501–§4595）：已翻譯並上傳。
+- [ ] 第 47 章（自 §4701 起）：待翻譯。
