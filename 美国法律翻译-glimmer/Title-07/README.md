@@ -124,6 +124,7 @@
 | [`ch91-翻译.md`](ch91-翻译.md) | CHAPTER 91 — LIME PROMOTION, RESEARCH, AND CONSUMER INFORMATION（第 91 章 — 萊姆推廣、研究及消費者資訊），§6201–§6212 |
 | [`ch92-翻译.md`](ch92-翻译.md) | CHAPTER 92 — SOYBEAN PROMOTION, RESEARCH, AND CONSUMER INFORMATION（第 92 章 — 大豆推廣、研究及消費者資訊），§6301–§6311 |
 | [`ch93-翻译.md`](ch93-翻译.md) | CHAPTER 93 — PROCESSOR-FUNDED MILK PROMOTION PROGRAM（第 93 章 — 加工業者出資之牛乳推廣計畫），§6401–§6417 |
+| [`ch94-翻译.md`](ch94-翻译.md) | CHAPTER 94 — ORGANIC CERTIFICATION（第 94 章 — 有機認證），§6501–§6524 |
 
 ## 進度
 
@@ -233,4 +234,5 @@
 - [x] 第 91 章（§6201–§6212）：已翻譯並上傳。
 - [x] 第 92 章（§6301–§6311）：已翻譯並上傳。
 - [x] 第 93 章（§6401–§6417）：已翻譯並上傳。
-- [ ] 第 94 章（自 §6501 起）：待翻譯。
+- [x] 第 94 章（§6501–§6524）：已翻譯並上傳。
+- [ ] 第 95 章（自 §6601 起）：待翻譯。
