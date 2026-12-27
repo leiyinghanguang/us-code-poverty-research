@@ -129,6 +129,7 @@
 | [`ch96-翻译.md`](ch96-翻译.md) | CHAPTER 96 — GLOBAL CLIMATE CHANGE（第 96 章 — 全球氣候變遷），§6701–§6712（10 個正文條目，2 個狀態條目） |
 | [`ch97-翻译.md`](ch97-翻译.md) | CHAPTER 97 — FRESH CUT FLOWERS AND FRESH CUT GREENS PROMOTION AND INFORMATION（第 97 章 — 鮮切花及鮮切葉推廣及資訊），§6801–§6814 |
 | [`ch98-翻译.md`](ch98-翻译.md) | CHAPTER 98 — DEPARTMENT OF AGRICULTURE REORGANIZATION（第 98 章 — 農業部改組），§6901–§7035（58 個正文條目，8 個狀態條目） |
+| [`ch99-翻译.md`](ch99-翻译.md) | CHAPTER 99 — SHEEP PROMOTION, RESEARCH, AND INFORMATION（第 99 章 — 綿羊推廣、研究及資訊），§7101–§7111 |
 
 ## 進度
 
@@ -243,4 +244,5 @@
 - [x] 第 96 章（§6701–§6712）：已翻譯並上傳。
 - [x] 第 97 章（§6801–§6814）：已翻譯並上傳。
 - [x] 第 98 章（§6901–§7035）：已翻譯並上傳。
-- [ ] 第 99 章（自 §7101 起）：待翻譯。
+- [x] 第 99 章（§7101–§7111）：已翻譯並上傳。
+- [ ] 第 100 章（自 §7201 起）：待翻譯。
