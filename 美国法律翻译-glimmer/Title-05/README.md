@@ -31,6 +31,9 @@
 | **第 II 編 — 文官體系之職能及責任（PART II—CIVIL SERVICE FUNCTIONS AND RESPONSIBILITIES）** | |
 | [`ch11-翻译.md`](ch11-翻译.md) | CHAPTER 11 — OFFICE OF PERSONNEL MANAGEMENT（第 11 章 — 人事管理局），§1101–§1105 |
 | [`ch12-翻译.md`](ch12-翻译.md) | CHAPTER 12 — MERIT SYSTEMS PROTECTION BOARD, OFFICE OF SPECIAL COUNSEL, AND EMPLOYEE RIGHT OF ACTION（第 12 章 — 功績制保護委員會、特別檢察官辦公室及雇員之訴權），§1201–§1222（17 個正文條目，2 個狀態條目） |
+| [`ch13-翻译.md`](ch13-翻译.md) | CHAPTER 13 — SPECIAL AUTHORITY（第 13 章 — 特別權限），§1301–§1308（7 個正文條目，1 個狀態條目） |
+| [`ch14-翻译.md`](ch14-翻译.md) | CHAPTER 14 — AGENCY CHIEF HUMAN CAPITAL OFFICERS（第 14 章 — 機關人力資本長），§1401–§1402 |
+| [`ch15-翻译.md`](ch15-翻译.md) | CHAPTER 15 — POLITICAL ACTIVITY OF CERTAIN STATE AND LOCAL EMPLOYEES（第 15 章 — 若干州及地方雇員之政治活動），§1501–§1508 |
 
 ## 進度
 
@@ -45,4 +48,7 @@
 - [x] 第 10 章（§1001–§1014）：已翻譯並上傳。
 - [x] 第 11 章（§1101–§1105）：已翻譯並上傳。
 - [x] 第 12 章（§1201–§1222）：已翻譯並上傳。
-- [ ] 第 13 章（自 §1301 起）：待翻譯。
+- [x] 第 13 章（§1301–§1308）：已翻譯並上傳。
+- [x] 第 14 章（§1401–§1402）：已翻譯並上傳。
+- [x] 第 15 章（§1501–§1508）：已翻譯並上傳。
+- [ ] 第 21 章（自 §2101 起）：待翻譯。
