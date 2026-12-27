@@ -21,10 +21,11 @@
 | [`ch01-翻译.md`](ch01-翻译.md) | CHAPTER 1 — HOMELAND SECURITY ORGANIZATION（第 1 章 — 國土安全組織），§101–§681g（384 個正文條目，11 個狀態條目） |
 | [`ch02-翻译.md`](ch02-翻译.md) | CHAPTER 2 — NATIONAL EMERGENCY MANAGEMENT（第 2 章 — 國家緊急事務管理），§701–§825（50 個正文條目，1 個狀態條目） |
 | [`ch03-翻译.md`](ch03-翻译.md) | CHAPTER 3 — SECURITY AND ACCOUNTABILITY FOR EVERY PORT（第 3 章 — 各港口之安全及問責），§901–§1003（35 個正文條目，3 個狀態條目） |
+| [`ch04-翻译.md`](ch04-翻译.md) | CHAPTER 4 — TRANSPORTATION SECURITY（第 4 章 — 運輸安全），§1101–§1208 |
 
 ## 進度
 
 - [x] 第 1 章（§101–§681g）：已翻譯並上傳。
 - [x] 第 2 章（§701–§825）：已翻譯並上傳。
 - [x] 第 3 章（§901–§1003）：已翻譯並上傳。
-- [ ] 第 4 章（自 §1101 起）：待翻譯。
+- [ ] 第 4 章（§1101–§1208）：已上傳 §1101–§1119，下一批自 §1131 起。
