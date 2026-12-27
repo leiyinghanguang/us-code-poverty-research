@@ -43,6 +43,7 @@
 | [`ch31-翻译.md`](ch31-翻译.md) | CHAPTER 31 — AUTHORITY FOR EMPLOYMENT（第 31 章 — 雇用權限），§3101–§3172（27 個正文條目，1 個狀態條目） |
 | [`ch33-翻译.md`](ch33-翻译.md) | CHAPTER 33 — EXAMINATION, SELECTION, AND PLACEMENT（第 33 章 — 考試、甄選及任用），§3301–§3397（76 個正文條目，5 個狀態條目） |
 | [`ch34-翻译.md`](ch34-翻译.md) | CHAPTER 34 — PART-TIME CAREER EMPLOYMENT OPPORTUNITIES（第 34 章 — 部分工時之常任職位雇用機會），§3401–§3408（7 個正文條目，1 個狀態條目） |
+| [`ch35-翻译.md`](ch35-翻译.md) | CHAPTER 35 — RETENTION PREFERENCE, VOLUNTARY SEPARATION INCENTIVE PAYMENTS, RESTORATION, AND REEMPLOYMENT（第 35 章 — 留用優先權、自願離職獎勵金、復職及再雇用），§3501–§3598 |
 
 ## 進度
 
@@ -66,4 +67,5 @@
 - [x] 第 31 章（§3101–§3172）：已翻譯並上傳。
 - [x] 第 33 章（§3301–§3397）：已翻譯並上傳。
 - [x] 第 34 章（§3401–§3408）：已翻譯並上傳。
-- [ ] 第 35 章（自 §3501 起）：待翻譯。
+- [x] 第 35 章（§3501–§3598）：已翻譯並上傳。
+- [ ] 第 37 章（自 §3701 起）：待翻譯。
