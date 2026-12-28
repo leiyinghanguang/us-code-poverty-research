@@ -276,3 +276,4 @@
 | [第 893 章　國家海洋學夥伴計畫](ch893-翻译.md) | NATIONAL OCEANOGRAPHIC PARTNERSHIP PROGRAM | §8931–§8933 | 已上傳 3 個條目（正文 3 個，狀態 0 個） |
 | [第 895 章　除武裝部隊外之可用物資發放](ch895-翻译.md) | ISSUE OF SERVICEABLE MATERIAL OTHER THAN TO ARMED FORCES | §8942–§8943 | 已上傳 2 個條目（正文 2 個，狀態 0 個） |
 | [第 897 章　部隊海上安全](ch897-翻译.md) | MARITIME SAFETY OF FORCES | §8951 | 已上傳 1 個條目（正文 1 個，狀態 0 個） |
+| [第 901 章　定義](ch901-翻译.md) | DEFINITIONS | 無條文 | 已上傳 0 個條目（正文 0 個，狀態 0 個） |
