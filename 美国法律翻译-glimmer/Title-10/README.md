@@ -4,7 +4,7 @@
 
 本卷依倉庫所存 Public Law 119-149 發布版翻譯。保留條號、項號及法源引文。編輯注及法典附註不逐字翻譯。中文譯文僅供學習與檢索參考，不具法律效力，請以英文原文為準。
 
-已上傳 3203 個條目（正文 2719 個，狀態 484 個）。本卷目錄隨翻譯進度增列。相同條號及合併列示之狀態條目，均依英文底本逐項計算。
+已上傳 3211 個條目（正文 2727 個，狀態 484 個）。本卷目錄隨翻譯進度增列。相同條號及合併列示之狀態條目，均依英文底本逐項計算。
 
 ## 章目錄與翻譯進度
 
@@ -255,3 +255,4 @@
 | [第 852 章　一般訓練](ch852-翻译.md) | TRAINING GENERALLY | §8431–§8432 | 已上傳 2 個條目（正文 2 個，狀態 0 個） |
 | [第 853 章　美國海軍學院](ch853-翻译.md) | UNITED STATES NAVAL ACADEMY | §8451–§8481 | 已上傳 34 個條目（正文 34 個，狀態 0 個） |
 | [第 855 章　美國海軍研究生院（UNITED STATES NAVAL POSTGRADUATE SCHOOL）](ch855-翻译.md) | UNITED STATES NAVAL POSTGRADUATE SCHOOL | §8541–§8551 | 已上傳 11 個條目（正文 11 個，狀態 0 個） |
+| [第 857 章　美國海軍學院與美國海軍研究生院文職教職員之退休](ch857-翻译.md) | RETIREMENT OF CIVILIAN MEMBERS OF THE TEACHING STAFFS OF THE UNITED STATES NAVAL ACADEMY AND UNITED STATES NAVAL POSTGRADUATE SCHOOL | §8581–§8588 | 已上傳 8 個條目（正文 8 個，狀態 0 個） |
