@@ -4,7 +4,7 @@
 
 本卷依倉庫所存 Public Law 119-149 發布版翻譯。保留條號、項號及法源引文。編輯注及法典附註不逐字翻譯。中文譯文僅供學習與檢索參考，不具法律效力，請以英文原文為準。
 
-已上傳 2344 個條目（正文 1883 個，狀態 461 個）。本卷目錄隨翻譯進度增列。相同條號及合併列示之狀態條目，均依英文底本逐項計算。
+已上傳 2353 個條目（正文 1892 個，狀態 461 個）。本卷目錄隨翻譯進度增列。相同條號及合併列示之狀態條目，均依英文底本逐項計算。
 
 ## 章目錄與翻譯進度
 
@@ -148,3 +148,4 @@
 | [第 255 章　與其他機關簽約或透過其他機關簽約](ch255-翻译.md) | CONTRACTING WITH OR THROUGH OTHER AGENCIES | §3651 | 已上傳 1 個條目（正文 0 個，狀態 1 個） |
 | [第 257 章　船舶、飛機及戰鬥車輛長期租賃或租用契約](ch257-翻译.md) | CONTRACTS FOR LONG-TERM LEASE OR CHARTER OF VESSELS, AIRCRAFT, AND COMBAT VEHICLES | §3671–§3678 | 已上傳 8 個條目（正文 7 個，狀態 1 個） |
 | [第 258 章　其他用於特定目的採購之合約類型](ch258-翻译.md) | OTHER TYPES OF CONTRACTS USED FOR PROCUREMENTS FOR PARTICULAR PURPOSES | §3681 | 已上傳 1 個條目（正文 1 個，狀態 0 個） |
+| [第 271 章　誠實成本或定價資料（誠實談判）](ch271-翻译.md) | TRUTHFUL COST OR PRICING DATA (TRUTH IN NEGOTIATIONS) | §3701–§3709 | 已上傳 9 個條目（正文 9 個，狀態 0 個） |
