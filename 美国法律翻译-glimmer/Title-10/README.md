@@ -4,7 +4,7 @@
 
 本卷依倉庫所存 Public Law 119-149 發布版翻譯。保留條號、項號及法源引文。編輯注及法典附註不逐字翻譯。中文譯文僅供學習與檢索參考，不具法律效力，請以英文原文為準。
 
-已上傳 3241 個條目（正文 2757 個，狀態 484 個）。本卷目錄隨翻譯進度增列。相同條號及合併列示之狀態條目，均依英文底本逐項計算。
+已上傳 3285 個條目（正文 2798 個，狀態 487 個）。本卷目錄隨翻譯進度增列。相同條號及合併列示之狀態條目，均依英文底本逐項計算。
 
 ## 章目錄與翻譯進度
 
@@ -258,3 +258,4 @@
 | [第 857 章　美國海軍學院與美國海軍研究生院文職教職員之退休](ch857-翻译.md) | RETIREMENT OF CIVILIAN MEMBERS OF THE TEACHING STAFFS OF THE UNITED STATES NAVAL ACADEMY AND UNITED STATES NAVAL POSTGRADUATE SCHOOL | §8581–§8588 | 已上傳 8 個條目（正文 8 個，狀態 0 個） |
 | [第 859 章　專業軍事教育學校](ch859-翻译.md) | PROFESSIONAL MILITARY EDUCATION SCHOOLS | §8591–§8595 | 已上傳 5 個條目（正文 5 個，狀態 0 個） |
 | [第 861 章　海軍部長：雜項權限與職責](ch861-翻译.md) | SECRETARY OF THE NAVY: MISCELLANEOUS POWERS AND DUTIES | §8604–§8635 | 已上傳 25 個條目（正文 25 個，狀態 0 個） |
+| [第 863 章　海軍艦艇](ch863-翻译.md) | NAVAL VESSELS | §8661–§8698 | 已上傳 44 個條目（正文 41 個，狀態 3 個） |
