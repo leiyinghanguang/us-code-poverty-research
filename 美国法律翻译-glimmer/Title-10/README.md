@@ -168,3 +168,4 @@
 | [第 325 章　成本成長——單位成本報告（NUNN-MCCURDY）](ch325-翻译.md) | COST GROWTH—UNIT COST REPORTS (NUNN-MCCURDY) | §4371–§4377 | 已上傳 7 個條目（正文 7 個，狀態 0 個） |
 | [第 327 章　武器系統發展及相關事項](ch327-翻译.md) | WEAPON SYSTEMS DEVELOPMENT AND RELATED MATTERS | §4401–§4425 | 已上傳 8 個條目（正文 7 個，狀態 1 個） |
 | [第 341 章　一般服務之取得](ch341-翻译.md) | ACQUISITION OF SERVICES GENERALLY | §4501–§4509 | 已上傳 7 個條目（正文 7 個，狀態 0 個） |
+| [第 343 章　保留](ch343-翻译.md) | RESERVED | 無條文 | 已上傳 0 個條目（正文 0 個，狀態 0 個） |
