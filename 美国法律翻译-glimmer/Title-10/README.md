@@ -135,3 +135,4 @@
 | [第 221 章　一般規劃與招攬](ch221-翻译.md) | PLANNING AND SOLICITATION GENERALLY | §3201–§3208 | 已上傳 7 個條目（正文 7 個，狀態 0 個） |
 | [第 222 章　獨立成本估算與成本分析](ch222-翻译.md) | INDEPENDENT COST ESTIMATION AND COST ANALYSIS | §3221–§3227 | 已上傳 7 個條目（正文 7 個，狀態 0 個） |
 | [第 223 章　其他有關規劃與招標之一般規定](ch223-翻译.md) | OTHER PROVISIONS RELATING TO PLANNING AND SOLICITATION GENERALLY | §3241–§3252 | 已上傳 6 個條目（正文 6 個，狀態 0 個） |
+| [第 225 章　保留](ch225-翻译.md) | Reserved | 無條文 | 已上傳 0 個條目（正文 0 個，狀態 0 個） |
